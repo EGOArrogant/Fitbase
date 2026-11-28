@@ -1,6 +1,6 @@
 {
-  "version": "2.5.0",
-  "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/versiones/fitapp-2.5.0.zip",
-  "sha256": "d6c29e4fd45a6cb253b5635991d625fe1b7333b034042d028b9bbeb2455e9916",
-  "notas": "Auditoría y correcciones críticas: reporte diario de 14 días reales, sondeo con historial inmutable, cambiar plantilla/días/equipo con vista previa y deshacer, ¿Qué entrenamos hoy? y Mi plan inteligente rediseñados, porciones caseras completas, menú sin recetas duplicadas e hidratación por vasos."
+  "version": "2.6.0",
+  "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/versiones/fitapp-2.6.0.zip",
+  "sha256": "3150bfa46a69b4be7908f87b1a218bed14440586b36415f93b785cc42a8eb98a",
+  "notas": "Fase 2: multideporte, Zen, sondeo v2, favoritos adaptativos con alertas por condición, micronutrientes USDA, síntomas con señales de alarma, fatiga y motivación, biblioteca de conocimiento con versiones y nivel de evidencia."
 }
