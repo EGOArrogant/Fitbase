@@ -1,6 +1,6 @@
 {
-  "version": "2.7.0",
-  "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/versiones/fitapp-2.7.0.zip",
-  "sha256": "7187481ac526d3e35c92c08289402760bb0d147ffd6017b56fcf13e2ada44d04",
-  "notas": "Fase 3: equipo multidisciplinario (nutriólogo, fisioterapeuta, médico, psicólogo) con consentimiento y permisos por área, auditoría de accesos, notas clínicas SOAP, restricciones de movimiento, perfil profesional con cédula, ISAK 1-2 con tomas repetidas y error técnico de medición."
+  "version": "2.8.0",
+  "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/versiones/fitapp-2.8.0.zip",
+  "sha256": "c460446a2dada41aeb7afde0ed8d5feef09323644bdda7d7f51b6ffb51c26b08",
+  "notas": "Fase 4: importa datos de Apple Salud, Google Fit, Garmin/Strava/Polar (GPX/TCX) y Excel/CSV sin sobrescribir lo manual y con deshacer; API para Atajos de iPhone; lectura de FC en reposo y variabilidad cardiaca; catálogo de máquinas con identificación por foto."
 }
