@@ -1,6 +1,6 @@
 {
-  "version": "2.6.0",
-  "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/versiones/fitapp-2.6.0.zip",
-  "sha256": "3150bfa46a69b4be7908f87b1a218bed14440586b36415f93b785cc42a8eb98a",
-  "notas": "Fase 2: multideporte, Zen, sondeo v2, favoritos adaptativos con alertas por condición, micronutrientes USDA, síntomas con señales de alarma, fatiga y motivación, biblioteca de conocimiento con versiones y nivel de evidencia."
+  "version": "2.7.0",
+  "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/versiones/fitapp-2.7.0.zip",
+  "sha256": "7187481ac526d3e35c92c08289402760bb0d147ffd6017b56fcf13e2ada44d04",
+  "notas": "Fase 3: equipo multidisciplinario (nutriólogo, fisioterapeuta, médico, psicólogo) con consentimiento y permisos por área, auditoría de accesos, notas clínicas SOAP, restricciones de movimiento, perfil profesional con cédula, ISAK 1-2 con tomas repetidas y error técnico de medición."
 }
