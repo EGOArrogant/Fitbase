@@ -1,6 +1,6 @@
 {
-  "version": "2.9.0",
-  "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/versiones/fitapp-2.9.0.zip",
-  "sha256": "e15b9713b413c0f39ba08d2c0b06389daf750b116a21b622ddd132000ade060e",
-  "notas": "Fase 5a: marca del profesional con paletas y contraste, estudio de contenido con plantillas para redes y revisor de anuncios, agenda de citas con videollamada dentro de la app, logros e insignias con premios del entrenador (sin premiar el peso)."
+  "version": "2.10.0",
+  "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/versiones/fitapp-2.10.0.zip",
+  "sha256": "0988c386b765f680d57f64aa4bf104cb7eeddbf6ffa5489a7e7d83ead0b83f43",
+  "notas": "Fase 5b: gimnasios, empresas, clínicas y equipos con sedes, coaches y código de invitación; panel de bienestar agregado con privacidad (mínimo 5 personas, consentimiento por miembro); retos internos con ranking anónimo por defecto; reporte PDF."
 }
