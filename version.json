@@ -1,6 +1,6 @@
 {
-  "version": "2.11.0",
-  "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/versiones/fitapp-2.11.0.zip",
-  "sha256": "a3e8e165a57bbc2cc6537bb60260a44579c8676473ab60cf9ef372cb845be8c9",
-  "notas": "Fase 6: la app funciona con y sin internet (páginas guardadas en el dispositivo, registros sin conexión que se envían solos al reconectar con su fecha), base de datos en modo WAL para varias personas a la vez y respaldos consistentes."
+  "version": "2.12.0",
+  "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/versiones/fitapp-2.12.0.zip",
+  "sha256": "9df0dd6a2380aba6667d07d64d54fa78773e9ebe961cd50e7e6edfc64e5ae60a",
+  "notas": "Optimización de recursos: menos RAM al arrancar, respuestas hasta 4 veces más rápidas con varias personas a la vez y 16 % menos CPU; piloto en Go medido (de 4 a 6 veces menos RAM) y migración por etapas aprobada."
 }
