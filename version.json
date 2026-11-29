@@ -1,6 +1,6 @@
 {
-  "version": "2.10.0",
-  "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/versiones/fitapp-2.10.0.zip",
-  "sha256": "0988c386b765f680d57f64aa4bf104cb7eeddbf6ffa5489a7e7d83ead0b83f43",
-  "notas": "Fase 5b: gimnasios, empresas, clínicas y equipos con sedes, coaches y código de invitación; panel de bienestar agregado con privacidad (mínimo 5 personas, consentimiento por miembro); retos internos con ranking anónimo por defecto; reporte PDF."
+  "version": "2.11.0",
+  "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/versiones/fitapp-2.11.0.zip",
+  "sha256": "a3e8e165a57bbc2cc6537bb60260a44579c8676473ab60cf9ef372cb845be8c9",
+  "notas": "Fase 6: la app funciona con y sin internet (páginas guardadas en el dispositivo, registros sin conexión que se envían solos al reconectar con su fecha), base de datos en modo WAL para varias personas a la vez y respaldos consistentes."
 }
