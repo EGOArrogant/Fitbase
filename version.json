@@ -1,6 +1,36 @@
 {
-  "version": "2.13.0",
-  "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/versiones/fitapp-2.13.0.zip",
-  "sha256": "21164f1b84183124deca75561a1718460687c0f6a094b4c0d66737d640864f91",
-  "notas": "Migración a Go, etapa 1 de 8: núcleo verificado contra Python (30 de 30 respuestas idénticas) y corrección de accesibilidad en el selector de idioma."
+  "version": "2.14.0",
+  "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/versiones/fitapp-2.14.0.zip",
+  "sha256": "24aaf6d944a6cfda8c43d9ba2afbdff88fcfc73244373efc88d56d47ceed05eb",
+  "notas": "Modo híbrido: el servidor Go atiende siempre y Python se enciende solo para las secciones aún no migradas (17 MB de RAM en reposo en lugar de 76 MB).",
+  "go": {
+    "version": "2.14.0",
+    "archivos": {
+      "windows-amd64": {
+        "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/binarios/fitbase-go-windows-amd64.gz",
+        "sha256": "cc514df80056caf7d9f4a2cd9c11330549fd2c7b5abb00e128d7aceefac092d4",
+        "bytes": 5772025
+      },
+      "linux-amd64": {
+        "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/binarios/fitbase-go-linux-amd64.gz",
+        "sha256": "eae7254182667db44aa1c1b3870b10f42b4824d35ea408b637b8e0ff524a0c0f",
+        "bytes": 5735735
+      },
+      "linux-arm64": {
+        "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/binarios/fitbase-go-linux-arm64.gz",
+        "sha256": "790e72a6cac020eeeba6385acb34ad37c7676b3dacdd55c993dbede7fcaef6d5",
+        "bytes": 5239886
+      },
+      "darwin-arm64": {
+        "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/binarios/fitbase-go-darwin-arm64.gz",
+        "sha256": "ad3474c2e56ac3c897b237a4b91d8f29dc7bf73bd499b1369374a332fe7b5d58",
+        "bytes": 5339055
+      },
+      "darwin-amd64": {
+        "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/binarios/fitbase-go-darwin-amd64.gz",
+        "sha256": "632746251f18e9bbb4bb5c6a11b170a9da2f8f89fe069bd6b198b1b0a46484c2",
+        "bytes": 5725071
+      }
+    }
+  }
 }
