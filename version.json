@@ -1,6 +1,6 @@
 {
-  "version": "2.12.0",
-  "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/versiones/fitapp-2.12.0.zip",
-  "sha256": "9df0dd6a2380aba6667d07d64d54fa78773e9ebe961cd50e7e6edfc64e5ae60a",
-  "notas": "Optimización de recursos: menos RAM al arrancar, respuestas hasta 4 veces más rápidas con varias personas a la vez y 16 % menos CPU; piloto en Go medido (de 4 a 6 veces menos RAM) y migración por etapas aprobada."
+  "version": "2.13.0",
+  "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/versiones/fitapp-2.13.0.zip",
+  "sha256": "21164f1b84183124deca75561a1718460687c0f6a094b4c0d66737d640864f91",
+  "notas": "Migración a Go, etapa 1 de 8: núcleo verificado contra Python (30 de 30 respuestas idénticas) y corrección de accesibilidad en el selector de idioma."
 }
