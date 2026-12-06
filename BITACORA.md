@@ -1,0 +1,79 @@
+# Bitácora de avances de FitBase
+
+Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
+
+## 6 de diciembre de 2026
+
+### Decisiones del dueño
+- **Primero se termina la migración a Go** (resto de la etapa 7 y la etapa 8, que retira Python). Después viene la **reestructuración total de la web con sesión**: más intuitiva, simple y completa, hecha una sola vez y solo en Go. El diseño se presenta antes para su aprobación.
+- **IA:**
+  - Se **elimina el chat Coach IA**.
+  - Se **mantienen las fotos** de comida (para calcular macros) y de máquinas.
+  - **Las rutinas y las dietas sí las puede generar la IA**, a partir del sondeo inicial y siempre ceñidas a criterios profesionales (ver `docs/20_CONOCIMIENTO_PROFESIONAL.md`). Las reglas validan cada propuesta.
+- **Mejoras pedidas (después de la migración):**
+  - Elegir el músculo protagonista.
+  - Registro de pesos completo para avanzados.
+  - Guías por nivel.
+  - Subir una hoja de medidas.
+  - Pausar un periodo (vacaciones, lesión, descanso).
+  - Ilustraciones propias de cada ejercicio en dos posiciones (inicio y final), hechas con el modelo 3D de FitBase y con estilo propio.
+  - **No** poner la lista de músculos en una columna lateral.
+- **Al terminar** se le entrega al dueño la forma de abrir FitBase para revisar los cambios.
+- Todos los avances se entregan en español y se anotan en esta bitácora.
+
+### Análisis y estudio
+- **Competencia (IronFit):** `docs/19_ANALISIS_COMPETENCIA.md`. Ellos son mejores en el registro rápido de series en el celular, las superseries, la app nativa y en cómo venden. FitBase es más completo en nutrición, entrenadores, gimnasios, relojes, mediciones y la parte legal. Trae una lista para revisar la competencia cada trimestre.
+- **Ilustraciones de ejercicios:**
+  - Las imágenes de *free-exercise-db* no tienen procedencia clara (su autor lo reconoce) y las de *RepDB* no tienen una licencia clara.
+  - Las de *wger* son CC-BY-SA, con atribución.
+  - **Decisión:** generar ilustraciones propias con el modelo 3D de FitBase.
+- **Libros y documentos del dueño (10 materiales, ~1,700 páginas):** el texto ya se extrajo y el estudio va por capítulos hacia `docs/20_CONOCIMIENTO_PROFESIONAL.md`. No se copian textos ni tablas completas y no se suben al repositorio.
+- **Caso real «paciente A»** (dieta de un nutriólogo y dos mesociclos de entrenamiento): analizado en `docs/20_CONOCIMIENTO_PROFESIONAL.md`, sección 2.
+  - **Dieta:** Mifflin × 1.4 + 300 kcal = 2,200 kcal. Proteína 2.0 g/kg, grasa 1.0 g/kg e hidratos como resto. 5 tiempos con equivalentes SMAE y ~40 g de proteína por comida principal. 3 menús alternativos y lista de frutas intercambiables.
+  - **Entrenamiento:** progresión de 8–15 a 6–10 repeticiones, biseries, trabajo unilateral, prioridad a pierna y glúteo, tempo 3-1, 1–2 repeticiones antes del fallo y sesión de 75 min como máximo.
+  - **Lo que FitBase debe mejorar:**
+    - Una sola fuente de verdad en los equivalentes.
+    - Grasa por g/kg o por %.
+    - Superávit en kcal fijas o en ritmo.
+    - Proteína editable de 1.6 a 2.2.
+    - Cuadro dietosintético por tiempo con la colación de después de entrenar.
+    - Mesociclos.
+    - Prioridad muscular.
+    - Biseries donde convienen.
+    - Descanso según el ejercicio.
+    - Notas de técnica visibles.
+
+### Versiones publicadas hoy (migración a Go, etapa 7)
+
+Todas pasaron el diagnóstico (30/30), la prueba de actualización y están en GitHub.
+
+| Versión | Qué pasó a Go | Comparador Python ↔ Go |
+|---|---|---|
+| 2.66.0 | Comida por foto, alimentos no reconocidos con IA, máquina por foto; análisis de competencia | 5513/5513 |
+| 2.65.0 | Coach IA con el SDK oficial de Anthropic (se eliminará por decisión del dueño) | 5461/5461 |
+| 2.64.0 | Libros de Excel en la importación; **toda la importación de archivos ya corre en Go** | 5398/5398 |
+| 2.63.0 | Hojas CSV en la importación (detección de separador como Python) | 5390/5390 |
+| 2.62.0 | Importar Apple Salud, Google Fit, GPX y TCX | 5379/5379 |
+| 2.61.0 | Subir el video de técnica de los ejercicios | 5351/5351 |
+| 2.60.0 | Invitar clientes con código QR; código de barras y captura de productos (Open Food Facts) | 5325/5325 |
+
+**Hallazgos y correcciones del día:**
+- **Diagnóstico:** importaba la base antes de apuntar a la copia de prueba y podía escribir en una base real. Se corrigió.
+- **Pruebas:** se corrigieron varios fallos de las propias pruebas, que no eran de la app.
+- **Ficha del ejercicio:** ante un `enlaces.json` dañado, Go ahora responde igual que Python.
+
+### Lo que sigue
+1. **2.67.0:** quitar el chat Coach IA y pasar a Go Administración → IA (guardar, borrar y probar la clave).
+2. **2.68.0:** traducción con IA en Idiomas, leer el código de barras desde una foto y el logo de la marca.
+3. **Etapa 8:** actualizador, diagnóstico, Stripe, migraciones de la base y siembra de la biblioteca en Go; un solo programa; retirar Python.
+4. **En paralelo:** estudio de los libros del dueño y diseño de la nueva web para su aprobación.
+5. **Después de la etapa 8:** reestructuración de la web e IA de rutinas y dietas con reglas profesionales.
+
+### Pendientes del dueño (no se simulan)
+- Precios.
+- Datos legales.
+- Hosting con HTTPS para abrir FitBase desde internet.
+- Servidor TURN para videollamadas.
+- Claves de Meta y TikTok.
+- Claves OAuth de Strava, Garmin, Fitbit y Google.
+- Cuentas de desarrollador para App Store y Google Play (si se decide la app nativa).

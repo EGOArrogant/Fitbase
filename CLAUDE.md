@@ -4,6 +4,10 @@
 - **Todo se escribe en español (México):** respuestas, instrucciones, descripciones de cada paso o comando que se ejecuta, comentarios en el código, mensajes de commit, documentación, notas de versión y textos de la app.
 - Las descripciones de las herramientas (lo que aparece junto a cada comando o archivo) también van en español.
 - Solo se permite inglés en nombres técnicos que no tienen traducción (por ejemplo, `service worker`, `WebRTC` o nombres de librerías) y en las traducciones de la app al inglés.
+- **Avances siempre en español y por escrito (regla del dueño, 6 de diciembre de 2026):**
+  - Todos los datos, resultados y avances del trabajo se entregan al dueño en español.
+  - Se registran en la bitácora `docs/21_BITACORA_AVANCES.md`, que se actualiza al terminar cada versión, análisis o decisión.
+  - Al cerrar cada etapa se le da al dueño un resumen de lo hecho y de lo que sigue.
 
 ## Recordatorio permanente del dueño (migración a Go)
 - Cada vez que termines una etapa o fase, publícala (diagnóstico, prueba de actualización, GitHub) y continúa con la siguiente sin esperar confirmación.
