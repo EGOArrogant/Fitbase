@@ -49,6 +49,7 @@ Todas pasaron el diagnóstico (30/30), la prueba de actualización y están en G
 
 | Versión | Qué pasó a Go | Comparador Python ↔ Go |
 |---|---|---|
+| 2.67.0 | **Se eliminó el chat Coach IA** (decisión del dueño); Administración → IA en Go | 5480/5480 |
 | 2.66.0 | Comida por foto, alimentos no reconocidos con IA, máquina por foto; análisis de competencia | 5513/5513 |
 | 2.65.0 | Coach IA con el SDK oficial de Anthropic (se eliminará por decisión del dueño) | 5461/5461 |
 | 2.64.0 | Libros de Excel en la importación; **toda la importación de archivos ya corre en Go** | 5398/5398 |
@@ -63,11 +64,14 @@ Todas pasaron el diagnóstico (30/30), la prueba de actualización y están en G
 - **Ficha del ejercicio:** ante un `enlaces.json` dañado, Go ahora responde igual que Python.
 
 ### Lo que sigue
-1. **2.67.0:** quitar el chat Coach IA y pasar a Go Administración → IA (guardar, borrar y probar la clave).
+1. ✅ **2.67.0 publicada:** sin chat Coach IA y Administración → IA en Go.
 2. **2.68.0:** traducción con IA en Idiomas, leer el código de barras desde una foto y el logo de la marca.
 3. **Etapa 8:** actualizador, diagnóstico, Stripe, migraciones de la base y siembra de la biblioteca en Go; un solo programa; retirar Python.
 4. **En paralelo:** estudio de los libros del dueño y diseño de la nueva web para su aprobación.
 5. **Después de la etapa 8:** reestructuración de la web e IA de rutinas y dietas con reglas profesionales.
+
+### Pendiente legal
+- El aviso de privacidad y el consentimiento «ia» aún mencionan el Coach IA: actualizarlos en la próxima revisión del abogado.
 
 ### Pendientes del dueño (no se simulan)
 - Precios.
