@@ -16,3 +16,20 @@
 - Secretos (Claude, Stripe, GitHub, redes sociales) nunca se piden por chat ni se suben al repositorio.
 - No incluir datos personales del dueño ni de los usuarios en peticiones a servicios externos.
 - Cada versión pasa el bot de diagnóstico y una prueba de actualización desde la versión anterior antes de publicarse.
+
+## Decisiones del dueño (6 de diciembre de 2026)
+- **Orden de trabajo:** primero terminar la migración a Go (resto de G7 y G8, retirar Python); después, la reestructuración total de la web con sesión (más intuitiva, simple y completa) se hace una sola vez y solo en Go. Mientras tanto se estudian los libros y se prepara el diseño para su aprobación.
+- **IA:**
+  - Se **elimina el chat Coach IA**.
+  - Se **mantienen las fotos** de comida (para calcular macros) y las de máquinas.
+  - Las **rutinas y las dietas sí las puede generar la IA**, pero a partir del sondeo inicial y siempre ceñidas a los criterios profesionales: diseño correcto de la rutina, distribución de macros, sintomatología y patologías, superseries, biseries, triseries y circuitos solo cuando se recomiendan, isometría, tensión muscular y el glosario de los documentos del dueño. Las reglas profesionales validan lo que proponga la IA.
+- **Mejoras pedidas (después de G8):**
+  - Elegir el músculo a desarrollar o al que se le da protagonismo en la rutina.
+  - Registro de pesos completo también para avanzados.
+  - Guías por nivel (principiante, intermedio y avanzado).
+  - Subir una hoja con medidas.
+  - Pausar un periodo (vacaciones, lesión, descanso).
+  - Ilustraciones de ejercicios propias en dos posiciones (inicio y final, con transición), hechas con el modelo 3D de FitBase y con un estilo distinto al de IronFit.
+  - **No** poner la lista de músculos en una columna lateral como IronFit.
+- **Libros del dueño:** se estudian y se resumen en `docs/20_CONOCIMIENTO_PROFESIONAL.md` (fórmulas, criterios y citas). No se copian textos ni tablas completas a la app (derechos de autor) y no se suben al repositorio.
+- **Al terminar** se le entrega al dueño la forma de abrir FitBase para revisar los cambios.
