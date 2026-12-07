@@ -49,6 +49,7 @@ Todas pasaron el diagnóstico (30/30), la prueba de actualización y están en G
 
 | Versión | Qué pasó a Go | Comparador Python ↔ Go |
 |---|---|---|
+| 2.74.0 | Etapa 8 (5.ª parte): actualizaciones en Go; Python ya no responde ninguna página | 5921/5921 |
 | 2.73.0 | Etapa 8 (4.ª parte): Administración → Diagnóstico y el bot de diagnóstico en Go | 5900/5900 |
 | 2.72.0 | Etapa 8 (3.ª parte): los últimos casos raros; Go ya no delega ninguna página de la app | 5888/5888 |
 | 2.71.0 | Etapa 8 (2.ª parte): pagos con tarjeta y OXXO (Stripe) en Go, probados con un Stripe falso | 5724/5724 |
@@ -101,9 +102,10 @@ Después se entrega un solo programa y se retira Python.
 5. ✅ **2.71.0 (etapa 8, 2.ª parte):** pagos con Stripe en Go (probados con un Stripe falso; faltan las claves reales del dueño para cobrar).
 6. ✅ **2.72.0 (etapa 8, 3.ª parte):** los últimos casos raros; Go ya no delega ninguna página de la app.
 7. ✅ **2.73.0 (etapa 8, 4.ª parte):** Diagnóstico y su bot en Go (mismas 30 pruebas, en la mitad del tiempo).
-8. **Etapa 8, lo que falta:** Actualizaciones en Go (2.74.0); después, un solo programa y retirar Python (2.75.0).
-9. **En paralelo:** estudio de los libros del dueño y diseño de la nueva web para su aprobación.
-10. **Después de la etapa 8:** reestructuración de la web e IA de rutinas y dietas con reglas profesionales.
+8. ✅ **2.74.0 (etapa 8, 5.ª parte):** actualizaciones en Go. Además se corrigió que Go no creaba la clave de sesiones en una instalación nueva.
+9. **Etapa 8, lo que falta (2.75.0):** un solo programa y retirar Python. Los scripts de inicio arrancan solo Go y la instalación ya no necesita Python; su código se conserva en el paquete para las computadoras con versiones viejas.
+10. **En paralelo:** estudio de los libros del dueño y diseño de la nueva web para su aprobación.
+11. **Después de la etapa 8:** reestructuración de la web e IA de rutinas y dietas con reglas profesionales.
 
 ### Pendiente legal
 - El aviso de privacidad y el consentimiento «ia» aún mencionan el Coach IA: actualizarlos en la próxima revisión del abogado.
