@@ -48,9 +48,27 @@ Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al ter
   - Factores de retención USDA (de dominio público).
 - Las 14 propuestas están en la sección 10. Se incluirán en la reestructuración y servirán de reglas para validar lo que proponga la IA.
 
+### Diseño de la nueva web con sesión (presentado para aprobación)
+- Lienzo con 7 pantallas: https://claude.ai/artifact/63tY6NN2xNtpPv6acfT3uG
+  - El resumen.
+  - En el celular: Hoy, Entrenar, Sesión, Comer y Progreso.
+  - Hoy en la computadora.
+- **Propuesta:**
+  - El menú pasa de 66 opciones en 8 grupos a **5 secciones**: Hoy, Entrenar, Comer, Progreso y Yo, más «Profesional» para entrenadores y nutriólogos.
+  - Un botón «+» para registrar cualquier cosa.
+  - Pestañas dentro de cada sección y un buscador que también funciona como menú.
+  - Sin columna lateral.
+- Incluye las mejoras pedidas y lo aprendido de los libros.
+- **Decisiones pendientes del dueño:**
+  1. Aprobar las 5 secciones y sus nombres.
+  2. «Profesional» como sexta pestaña o como modo aparte.
+  3. Valencia como ecuación por omisión.
+  4. Adecuación de 95–105 % o la actual de 90–110 %.
+- No se programa nada hasta la aprobación.
+
 ### Lo que sigue
 1. ✅ **Estudiar los libros del dueño** (ver arriba).
-2. **Diseño de la nueva web con sesión** para la aprobación del dueño, antes de programarla (solo en Go), junto con las mejoras pedidas: músculo protagonista, registro de pesos para avanzados, guías por nivel, hoja de medidas, pausar un periodo e ilustraciones propias en dos posiciones.
+2. ⏳ **Diseño de la nueva web con sesión** para la aprobación del dueño, antes de programarla (solo en Go), junto con las mejoras pedidas: músculo protagonista, registro de pesos para avanzados, guías por nivel, hoja de medidas, pausar un periodo e ilustraciones propias en dos posiciones.
 3. **IA de rutinas y dietas** desde el sondeo, validada por las reglas profesionales.
 
 ## 6 de diciembre de 2026
