@@ -19,6 +19,7 @@ Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al ter
   - Actualización desde la 2.74.0: aprobada.
   - Actualizador en carpeta aislada: 33/33.
   - Instalador de Linux probado de verdad con la versión publicada: descarga, huella y respaldo cuando la descarga falla.
+  - Instalación nueva desde GitHub, ya publicada la 2.75.0: el instalador descargó el programa, no creó `.venv`, FitBase abrió como «servidor Go» y no se encendió ningún proceso de Python.
 - **Sin probar en Windows:** el instalador y el script de inicio de Windows se revisaron a mano, pero en este entorno no hay Windows ni PowerShell. Conviene probarlos en una PC con Windows.
 
 ### Lo que sigue
