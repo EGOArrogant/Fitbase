@@ -22,8 +22,34 @@ Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al ter
   - Instalación nueva desde GitHub, ya publicada la 2.75.0: el instalador descargó el programa, no creó `.venv`, FitBase abrió como «servidor Go» y no se encendió ningún proceso de Python.
 - **Sin probar en Windows:** el instalador y el script de inicio de Windows se revisaron a mano, pero en este entorno no hay Windows ni PowerShell. Conviene probarlos en una PC con Windows.
 
+### Estudio de los libros del dueño (terminado)
+- Se estudiaron los 9 materiales pendientes y se resumieron en `docs/20_CONOCIMIENTO_PROFESIONAL.md` (secciones 5 a 10).
+  - Ascencio.
+  - *Manual de fórmulas y tablas*.
+  - Requerimientos nutricionales.
+  - Gasto energético.
+  - Billat.
+  - Somatotipo.
+  - FODMAP.
+  - Higiene.
+  - Retención USDA.
+- *Composición de alimentos* queda solo de consulta.
+- Se registraron solo fórmulas con su autor y criterios en palabras propias. No se copiaron textos ni tablas, y los libros no se suben al repositorio.
+- **Hallazgos más útiles para FitBase:**
+  - **Fórmula de Valencia**, hecha con mexicanos.
+  - **Método del nutriólogo** (basal × factor de actividad).
+  - **Peso ajustado** para obesidad.
+  - **Adecuación de 95 a 105 %** (FitBase usa hoy 90–110 %).
+  - Reparto en el día por fracciones, con la alerta de tiempos de comida con un solo grupo.
+  - Lógica EAR/RDA/AI/UL para «Qué te falta».
+  - Grasa por cintura (Lean).
+  - Somatotipo con nombre.
+  - Sesiones de VMA de Billat.
+  - Factores de retención USDA (de dominio público).
+- Las 14 propuestas están en la sección 10. Se incluirán en la reestructuración y servirán de reglas para validar lo que proponga la IA.
+
 ### Lo que sigue
-1. **Estudiar los libros del dueño** y completar `docs/20_CONOCIMIENTO_PROFESIONAL.md`.
+1. ✅ **Estudiar los libros del dueño** (ver arriba).
 2. **Diseño de la nueva web con sesión** para la aprobación del dueño, antes de programarla (solo en Go), junto con las mejoras pedidas: músculo protagonista, registro de pesos para avanzados, guías por nivel, hoja de medidas, pausar un periodo e ilustraciones propias en dos posiciones.
 3. **IA de rutinas y dietas** desde el sondeo, validada por las reglas profesionales.
 
