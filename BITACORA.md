@@ -49,6 +49,7 @@ Todas pasaron el diagnóstico (30/30), la prueba de actualización y están en G
 
 | Versión | Qué pasó a Go | Comparador Python ↔ Go |
 |---|---|---|
+| 2.72.0 | Etapa 8 (3.ª parte): los últimos casos raros; Go ya no delega ninguna página de la app | 5888/5888 |
 | 2.71.0 | Etapa 8 (2.ª parte): pagos con tarjeta y OXXO (Stripe) en Go, probados con un Stripe falso | 5724/5724 |
 | 2.70.0 | Etapa 8 (1.ª parte): el arranque de la base, los datos de demostración y la biblioteca en Go | 5646/5646 |
 | 2.69.0 | El logo de la marca y sus colores (como Pillow); **fin de la etapa 7** | 5550/5550 |
@@ -97,9 +98,10 @@ Después se entrega un solo programa y se retira Python.
 3. ✅ **2.69.0 publicada: termina la etapa 7.** El logo de la marca y sus colores ya los procesa Go.
 4. ✅ **2.70.0 (etapa 8, 1.ª parte):** el arranque de la base (tablas, migraciones, datos de demostración, retos y biblioteca) ya lo hace Go.
 5. ✅ **2.71.0 (etapa 8, 2.ª parte):** pagos con Stripe en Go (probados con un Stripe falso; faltan las claves reales del dueño para cobrar).
-6. **Etapa 8, lo que falta:** diagnóstico, actualizador, casos raros que aún pasan a Python, un solo programa y retirar Python.
-7. **En paralelo:** estudio de los libros del dueño y diseño de la nueva web para su aprobación.
-8. **Después de la etapa 8:** reestructuración de la web e IA de rutinas y dietas con reglas profesionales.
+6. ✅ **2.72.0 (etapa 8, 3.ª parte):** los últimos casos raros; Go ya no delega ninguna página de la app.
+7. **Etapa 8, lo que falta:** diagnóstico y actualizador en Go, un solo programa y retirar Python.
+8. **En paralelo:** estudio de los libros del dueño y diseño de la nueva web para su aprobación.
+9. **Después de la etapa 8:** reestructuración de la web e IA de rutinas y dietas con reglas profesionales.
 
 ### Pendiente legal
 - El aviso de privacidad y el consentimiento «ia» aún mencionan el Coach IA: actualizarlos en la próxima revisión del abogado.
