@@ -49,6 +49,7 @@ Todas pasaron el diagnóstico (30/30), la prueba de actualización y están en G
 
 | Versión | Qué pasó a Go | Comparador Python ↔ Go |
 |---|---|---|
+| 2.69.0 | El logo de la marca y sus colores (como Pillow); **fin de la etapa 7** | 5550/5550 |
 | 2.68.0 | Administración → Idiomas (traducción con IA) y código de barras desde una foto | 5524/5524 |
 | 2.67.0 | **Se eliminó el chat Coach IA** (decisión del dueño); Administración → IA en Go | 5480/5480 |
 | 2.66.0 | Comida por foto, alimentos no reconocidos con IA, máquina por foto; análisis de competencia | 5513/5513 |
@@ -64,10 +65,34 @@ Todas pasaron el diagnóstico (30/30), la prueba de actualización y están en G
 - **Pruebas:** se corrigieron varios fallos de las propias pruebas, que no eran de la app.
 - **Ficha del ejercicio:** ante un `enlaces.json` dañado, Go ahora responde igual que Python.
 
+### Cierre de la etapa 7 (7 de diciembre de 2026)
+
+**Lo que se hizo:** todo lo que dependía de librerías especiales de Python ya corre en Go.
+- Invitaciones con QR y productos por código de barras (Open Food Facts).
+- Videos de técnica.
+- Importación de Apple Salud, Google Fit, GPX, TCX, CSV y Excel.
+- Fotos de comida y de máquinas con IA.
+- Administración → IA.
+- Traducción con IA.
+- Código de barras desde una foto.
+- Logo de la marca.
+
+**Por decisión del dueño, se eliminó el chat Coach IA.**
+
+**Cómo se verificó:** cada versión se comparó con Python en más de 5,500 casos, con servidores falsos de Claude y Open Food Facts para no usar servicios reales. Las únicas diferencias aceptadas son los píxeles de un logo en JPEG (imperceptibles).
+
+**Lo que sigue: etapa 8.** Llevar a Go lo último que responde Python:
+- Actualizaciones.
+- Diagnóstico.
+- Stripe: se probará con un Stripe falso, porque faltan las claves del dueño.
+- Migraciones de la base y siembra de la biblioteca.
+
+Después se entrega un solo programa y se retira Python.
+
 ### Lo que sigue
 1. ✅ **2.67.0 publicada:** sin chat Coach IA y Administración → IA en Go.
 2. ✅ **2.68.0 publicada:** traducción con IA en Idiomas y lectura del código de barras desde una foto, ya en Go.
-3. **2.69.0:** el logo de la marca en Go (mismo redimensionado y mismos colores dominantes que Pillow). Con eso termina la etapa 7.
+3. ✅ **2.69.0 publicada: termina la etapa 7.** El logo de la marca y sus colores ya los procesa Go.
 4. **Etapa 8:** actualizador, diagnóstico, Stripe, migraciones de la base y siembra de la biblioteca en Go; un solo programa; retirar Python.
 5. **En paralelo:** estudio de los libros del dueño y diseño de la nueva web para su aprobación.
 6. **Después de la etapa 8:** reestructuración de la web e IA de rutinas y dietas con reglas profesionales.
