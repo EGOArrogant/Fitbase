@@ -2,6 +2,30 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 7 de diciembre de 2026
+
+### Versión 2.75.0: termina la migración a Go (etapa 8, 6.ª parte)
+
+| Versión | Qué pasó a Go | Comparador Python ↔ Go |
+|---|---|---|
+| 2.75.0 | **Un solo programa: Python retirado.** Scripts de inicio e instaladores solo con Go; `crear-admin` en Go | 5929/5929 |
+
+- **FitBase ya es un solo programa.** Se abre sin Python, sin `.venv` y sin instalar componentes en cada arranque.
+- **Instalación:** el instalador descarga el programa de la computadora y comprueba su huella SHA-256. Si falla, usa la instalación con Python de antes.
+- **Instalaciones que ya existen:** al actualizarse cambian solas a los scripts nuevos. La base de datos no se toca.
+- **Recuperar el administrador:** `fitbase-go crear-admin`.
+- **Pruebas:**
+  - Diagnóstico: 30/30 con el bot de Python y con el de Go.
+  - Actualización desde la 2.74.0: aprobada.
+  - Actualizador en carpeta aislada: 33/33.
+  - Instalador de Linux probado de verdad con la versión publicada: descarga, huella y respaldo cuando la descarga falla.
+- **Sin probar en Windows:** el instalador y el script de inicio de Windows se revisaron a mano, pero en este entorno no hay Windows ni PowerShell. Conviene probarlos en una PC con Windows.
+
+### Lo que sigue
+1. **Estudiar los libros del dueño** y completar `docs/20_CONOCIMIENTO_PROFESIONAL.md`.
+2. **Diseño de la nueva web con sesión** para la aprobación del dueño, antes de programarla (solo en Go), junto con las mejoras pedidas: músculo protagonista, registro de pesos para avanzados, guías por nivel, hoja de medidas, pausar un periodo e ilustraciones propias en dos posiciones.
+3. **IA de rutinas y dietas** desde el sondeo, validada por las reglas profesionales.
+
 ## 6 de diciembre de 2026
 
 ### Decisiones del dueño
@@ -103,7 +127,7 @@ Después se entrega un solo programa y se retira Python.
 6. ✅ **2.72.0 (etapa 8, 3.ª parte):** los últimos casos raros; Go ya no delega ninguna página de la app.
 7. ✅ **2.73.0 (etapa 8, 4.ª parte):** Diagnóstico y su bot en Go (mismas 30 pruebas, en la mitad del tiempo).
 8. ✅ **2.74.0 (etapa 8, 5.ª parte):** actualizaciones en Go. Además se corrigió que Go no creaba la clave de sesiones en una instalación nueva.
-9. **Etapa 8, lo que falta (2.75.0):** un solo programa y retirar Python. Los scripts de inicio arrancan solo Go y la instalación ya no necesita Python; su código se conserva en el paquete para las computadoras con versiones viejas.
+9. ✅ **2.75.0 (etapa 8, 6.ª parte):** un solo programa y Python retirado (ver 7 de diciembre). Los scripts de inicio arrancan solo Go y la instalación ya no necesita Python; su código se conserva en el paquete para las computadoras con versiones viejas.
 10. **En paralelo:** estudio de los libros del dueño y diseño de la nueva web para su aprobación.
 11. **Después de la etapa 8:** reestructuración de la web e IA de rutinas y dietas con reglas profesionales.
 
