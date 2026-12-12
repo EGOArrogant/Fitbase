@@ -2,6 +2,37 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 8 de diciembre de 2026
+
+### Decisiones del dueño sobre la nueva web («toma la mejor opción tú»)
+1. **Las 5 secciones (Hoy, Entrenar, Comer, Progreso y Yo): aprobadas.**
+2. **«Profesional» va como modo aparte**, con un interruptor arriba.
+   - En el celular no cabe una sexta pestaña.
+   - Quien es entrenador también entrena: así cambia entre «lo mío» y «mis clientes» sin mezclar las dos cosas.
+3. **Valencia por omisión en adultos** cuando no hay masa magra medida. Si la hay, sigue Cunningham. El profesional puede elegir otra fórmula.
+4. **Adecuación con semáforo:** verde de 95 a 105 % (Ascencio), ámbar de 90 a 110 % y rojo fuera de ese rango.
+
+### Versión 2.76.0 publicada: R1, la navegación nueva
+- 5 secciones con pestañas, botón «+», buscador que también es menú, página «Yo» y modo profesional. Sin columna lateral.
+- **Pruebas:**
+  - Diagnóstico de Go: 30/30.
+  - Prueba nueva de la navegación con navegador real: 339/339.
+  - Actualización desde la 2.75.0: aprobada.
+  - Actualizador en carpeta aislada: 33/33.
+
+### Plan de la reestructuración (una versión por etapa, cada una con diagnóstico, prueba de actualización y GitHub)
+- **R1 (2.76.0):** navegación nueva.
+  - 5 secciones arriba (computadora) o abajo (celular), con pestañas dentro de cada una.
+  - Botón «+» para registrar y buscador que también sirve de menú.
+  - Página «Yo» y modo profesional.
+  - Sin columna lateral.
+- **R2:** página Hoy nueva.
+- **R3:** Entrenar: músculo protagonista, registro de pesos completo e ilustraciones en dos posiciones.
+- **R4:** Comer: Valencia, método del nutriólogo, peso ajustado, semáforo de adecuación y reparto por tiempos.
+- **R5:** Progreso: hoja de medidas, pausar un periodo, grasa por cintura y somatotipo con nombre.
+- **R6:** guías por nivel e IA de rutinas y dietas validada por las reglas profesionales.
+- **Pruebas:** el comparador con Python queda como referencia de la 2.75.0. Desde R1 las páginas cambian a propósito, así que se prueba con el bot de diagnóstico de Go, la prueba de actualización, la del actualizador y pruebas nuevas de cada etapa.
+
 ## 7 de diciembre de 2026
 
 ### Versión 2.75.0: termina la migración a Go (etapa 8, 6.ª parte)
