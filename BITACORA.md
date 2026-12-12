@@ -2,6 +2,28 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 12 de diciembre de 2026
+
+### Versión 2.82.0 publicada: R6c, rutinas y dietas propuestas por la IA
+- **Decisión del dueño cumplida:** la IA propone rutinas y dietas desde el sondeo inicial y las reglas profesionales las validan.
+  - La IA solo elige ejercicios de la biblioteca y grupos del SMAE.
+  - Si la revisión marca errores, la IA tiene un segundo intento con esos errores. Lo que siga con errores no se puede aplicar.
+  - La persona ve la propuesta y su revisión antes de aceptarla; queda en el historial del programa.
+  - No se envían nombre ni correo.
+- **Pendiente del dueño:** la clave de Claude (Administración → IA) para usarlo de verdad. Se probó con un Claude de prueba local, sin simular nada en la app.
+- **Pruebas:**
+  - Diagnóstico: 30/30.
+  - Navegación: 347/347.
+  - Hoy: 48/48.
+  - Entrenar: 21/21.
+  - Comer: 14/14.
+  - Progreso: 21/21.
+  - Guías y revisión: 23/23.
+  - IA: 19/19.
+  - Actualización desde la 2.81.0: aprobada.
+  - Actualizador: 33/33.
+- **Sigue:** R3b, ilustraciones propias de ejercicios en dos posiciones con el modelo 3D.
+
 ## 8 de diciembre de 2026
 
 ### Decisiones del dueño sobre la nueva web («toma la mejor opción tú»)
