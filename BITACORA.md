@@ -12,6 +12,18 @@ Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al ter
 3. **Valencia por omisión en adultos** cuando no hay masa magra medida. Si la hay, sigue Cunningham. El profesional puede elegir otra fórmula.
 4. **Adecuación con semáforo:** verde de 95 a 105 % (Ascencio), ámbar de 90 a 110 % y rojo fuera de ese rango.
 
+### Versión 2.78.0 publicada: R3, Entrenar
+- **Músculo protagonista** (mejora pedida): sus ejercicios van primero y con una serie más, su tope de volumen sube 4 series, y se puede deshacer.
+- **Registro de pesos completo** para todos los niveles: tipo de serie y tempo; el calentamiento no cuenta para el tonelaje.
+- **Pruebas:**
+  - Diagnóstico: 30/30.
+  - Navegación: 339/339.
+  - Hoy: 48/48.
+  - Entrenar: 21/21.
+  - Actualización desde la 2.77.0: aprobada.
+  - Actualizador: 33/33.
+- **Sigue:** R3b, ilustraciones propias en dos posiciones con el modelo 3D. Luego R4 (Comer).
+
 ### Versión 2.77.0 publicada: R2, la página Hoy
 - Tres tarjetas arriba del inicio: entrenamiento de hoy, comidas de hoy y pendientes (con el mensaje del entrenador). El panel completo sigue abajo.
 - **Pruebas:**
