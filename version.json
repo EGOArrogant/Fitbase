@@ -1,35 +1,35 @@
 {
-  "version": "2.85.0",
-  "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/versiones/fitapp-2.85.0.zip",
-  "sha256": "f5d89b5f8512af877532eaccfecff7bd0c8bdbd533e53014b74451ecb66c843f",
-  "notas": "610 alimentos nuevos de USDA FoodData Central (dominio público) con porciones caseras, micronutrientes y equivalente SMAE",
+  "version": "2.86.0",
+  "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/versiones/fitapp-2.86.0.zip",
+  "sha256": "e5ee7df9c2521d72806e641543c67913b15418956a53efa976d9e5ca45bcc82e",
+  "notas": "397 alimentos más de USDA FoodData Central: enlatados, embutidos, platillos mexicanos, verduras cocidas, caldos, panadería, botanas y bebidas (1,007 nuevos en total)",
   "go": {
-    "version": "2.85.0",
+    "version": "2.86.0",
     "archivos": {
       "windows-amd64": {
         "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/binarios/fitbase-go-windows-amd64.gz",
-        "sha256": "56beeae87ad3094e6e09f4c3c311b1e266fb6118206851ca9c69126a36ab01cc",
-        "bytes": 11957262
+        "sha256": "5cdb60a4cc01520cc751b0d2a8d38d71f11b6cb342a91ba22bb21aeca6d88e81",
+        "bytes": 12004753
       },
       "linux-amd64": {
         "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/binarios/fitbase-go-linux-amd64.gz",
-        "sha256": "426aeda607b63082fec21411208a9969834aaacd7efbe361d9b889dfb1be1744",
-        "bytes": 11825765
+        "sha256": "02212063047663defc34ec3c0d4e2123209a60e986aad99e418d175d0d855727",
+        "bytes": 11871889
       },
       "linux-arm64": {
         "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/binarios/fitbase-go-linux-arm64.gz",
-        "sha256": "a2c897451d2c8583938d253d614e0517614a3d6ed759d299a9c0dda8e53b9b67",
-        "bytes": 10813451
+        "sha256": "6ee40fa030d660b093b9c78c271c512663476be1bf8ee7bc6ac81b0609fcec18",
+        "bytes": 10861100
       },
       "darwin-arm64": {
         "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/binarios/fitbase-go-darwin-arm64.gz",
-        "sha256": "41fa9a21f093463e11abb08056d4f1d02816b05e9f4942f047487f366eeaf843",
-        "bytes": 11200462
+        "sha256": "c3f0361ddde1b60beb49cbf22ea78e9d957b86ecb82790348c6cf1ba6e3e0010",
+        "bytes": 11252255
       },
       "darwin-amd64": {
         "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/binarios/fitbase-go-darwin-amd64.gz",
-        "sha256": "0272816791cf7af524a1bf0e2a542c62292626c023ce2957fd593eab6685981c",
-        "bytes": 11932104
+        "sha256": "eebb1e9e3a0c83d140785eb0e5e62ca5ebcfd7809970d382da5f391775c8b888",
+        "bytes": 11979974
       }
     }
   }

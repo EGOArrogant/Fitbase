@@ -4,6 +4,23 @@ Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al ter
 
 ## 12 de diciembre de 2026
 
+### Decisión del dueño (12 de diciembre de 2026)
+- **El dominio y los pagos (Stripe) quedan para el final.**
+- La prioridad es que el dueño pueda instalar FitBase y probarlo en su computadora (`localhost`). La migración a Go ya está completa desde la 2.75.0.
+
+### Versión 2.86.0 publicada: alimentos, segunda parte
+- **397 alimentos más.** Con estos, los nuevos de la USDA suman 1,007 y se cumple la meta de más de 1,000. La base queda en 2,504.
+- **Lo que se agregó:** enlatados, embutidos, platillos mexicanos y latinos, verduras cocidas, caldos, panadería, botanas, bebidas y carnes como borrego, cabrito y venado.
+- **Pruebas:**
+  - Diagnóstico: 30/30.
+  - Pruebas de la web: todas sin fallas.
+  - Alimentos: 17/17.
+  - Actualización desde la 2.85.0: aprobada.
+  - Actualizador: 33/33.
+- **Sigue:**
+  - Prueba de instalación limpia desde GitHub en `localhost`.
+  - Recetas y artículos.
+
 ### Versión 2.85.0 publicada: 610 alimentos nuevos (contenido, primera parte)
 - **Fuente:** USDA FoodData Central, SR Legacy. Es de dominio público, y cada alimento lleva su número FDC.
 - **No se inventó ningún valor nutrimental.**
