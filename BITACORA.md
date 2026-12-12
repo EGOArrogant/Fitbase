@@ -12,6 +12,24 @@ Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al ter
 3. **Valencia por omisión en adultos** cuando no hay masa magra medida. Si la hay, sigue Cunningham. El profesional puede elegir otra fórmula.
 4. **Adecuación con semáforo:** verde de 95 a 105 % (Ascencio), ámbar de 90 a 110 % y rojo fuera de ese rango.
 
+### Versión 2.80.0 publicada: R5, Progreso
+- **Pausar un periodo** (mejora pedida): las rachas no se rompen, el entrenador ve el motivo y no recibe avisos de «días sin registrar».
+- **Subir una hoja de medidas** (mejora pedida): CSV, Excel o foto (con IA); siempre se revisa antes de guardar.
+- **Grasa por cintura (Lean).**
+- **Pruebas:**
+  - Diagnóstico: 30/30.
+  - Navegación: 343/343.
+  - Hoy: 48/48.
+  - Entrenar: 21/21.
+  - Comer: 14/14.
+  - Progreso: 21/21.
+  - Además, las barras quedan fijas en las transiciones entre páginas y las pruebas ignoran un aviso propio del navegador al navegar muy rápido.
+  - Actualización desde la 2.79.0: aprobada.
+  - Actualizador: 33/33.
+- **Sigue:**
+  - R6: guías por nivel e IA de rutinas y dietas validada por las reglas profesionales.
+  - R3b: ilustraciones en dos posiciones.
+
 ### Versión 2.79.0 publicada: R4, Comer (criterios de los libros)
 - Valencia por omisión en adultos sin MLG (decisión del dueño) y FAO/OMS.
 - Peso ajustado con obesidad y método del nutriólogo (reposo × factor de actividad).
