@@ -12,6 +12,20 @@ Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al ter
 3. **Valencia por omisión en adultos** cuando no hay masa magra medida. Si la hay, sigue Cunningham. El profesional puede elegir otra fórmula.
 4. **Adecuación con semáforo:** verde de 95 a 105 % (Ascencio), ámbar de 90 a 110 % y rojo fuera de ese rango.
 
+### Versión 2.79.0 publicada: R4, Comer (criterios de los libros)
+- Valencia por omisión en adultos sin MLG (decisión del dueño) y FAO/OMS.
+- Peso ajustado con obesidad y método del nutriólogo (reposo × factor de actividad).
+- Semáforo de adecuación 95–105 / 90–110 (decisión del dueño) y aviso de un tiempo de comida con un solo grupo.
+- **Aviso para los usuarios:** las calorías objetivo pueden cambiar un poco por la ecuación nueva.
+- **Pruebas:**
+  - Diagnóstico: 30/30.
+  - Navegación: 339/339.
+  - Hoy: 48/48.
+  - Entrenar: 21/21.
+  - Comer: 14/14.
+  - Actualización desde la 2.78.0: aprobada.
+  - Actualizador: 33/33.
+
 ### Versión 2.78.0 publicada: R3, Entrenar
 - **Músculo protagonista** (mejora pedida): sus ejercicios van primero y con una serie más, su tope de volumen sube 4 series, y se puede deshacer.
 - **Registro de pesos completo** para todos los niveles: tipo de serie y tempo; el calentamiento no cuenta para el tonelaje.
