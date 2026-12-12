@@ -4,6 +4,29 @@ Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al ter
 
 ## 12 de diciembre de 2026
 
+### Versión 2.85.0 publicada: 610 alimentos nuevos (contenido, primera parte)
+- **Fuente:** USDA FoodData Central, SR Legacy. Es de dominio público, y cada alimento lleva su número FDC.
+- **No se inventó ningún valor nutrimental.**
+  - Los nombres están traducidos y revisados a mano.
+  - Las porciones son las de la USDA.
+  - El grupo SMAE lo asigna FitBase con reglas explícitas, y así se indica en cada ficha.
+- **La base pasa de 1,497 a 2,107 alimentos.** Los ids anteriores no cambian, así que los diarios y las dietas guardadas quedan iguales.
+- **Se omitieron:**
+  - 55 que ya existían;
+  - 3 casi repetidos;
+  - 11 sin medida casera en la USDA.
+- **El proceso se puede repetir** con `scripts/usda/`.
+- **Pruebas:**
+  - Diagnóstico: 30/30.
+  - Pruebas de la web: todas sin fallas.
+  - Alimentos: 17/17.
+  - Actualización desde la 2.84.0: aprobada.
+  - Actualizador: 33/33.
+- **Sigue el contenido, segunda parte:**
+  - unos 400 alimentos más, para llegar a +1000;
+  - recetas;
+  - artículos con evidencia.
+
 ### Versión 2.84.0 publicada: 59 ejercicios más con animación e ilustración
 - **138 de 150 ejercicios** tienen animación 3D e ilustración en dos posiciones; antes eran 79.
   - Se agregaron 43 poses nuevas para máquinas, poleas, TRX, bosu, balón, cardio, estiramientos, yoga y pilates.
