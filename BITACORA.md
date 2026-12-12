@@ -12,6 +12,23 @@ Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al ter
 3. **Valencia por omisión en adultos** cuando no hay masa magra medida. Si la hay, sigue Cunningham. El profesional puede elegir otra fórmula.
 4. **Adecuación con semáforo:** verde de 95 a 105 % (Ascencio), ámbar de 90 a 110 % y rojo fuera de ese rango.
 
+### Versión 2.81.0 publicada: R6a y R6b, guías por nivel y revisión profesional
+- **Guías por nivel** (mejora pedida): principiante, intermedio y avanzado.
+- **Revisión profesional** de rutinas y dietas con las reglas de los libros. Es la base para validar lo que proponga la IA (decisión del dueño).
+- **Pruebas:**
+  - Diagnóstico: 30/30.
+  - Navegación: 347/347.
+  - Hoy: 48/48.
+  - Entrenar: 21/21.
+  - Comer: 14/14.
+  - Progreso: 21/21.
+  - Guías y revisión: 23/23.
+  - Actualización desde la 2.80.0: aprobada.
+  - Actualizador: 33/33.
+- **Sigue:**
+  - R6c: rutinas y dietas propuestas por la IA desde el sondeo y validadas por estas reglas. Necesita la clave de Claude del dueño para usarse de verdad.
+  - R3b: ilustraciones en dos posiciones.
+
 ### Versión 2.80.0 publicada: R5, Progreso
 - **Pausar un periodo** (mejora pedida): las rachas no se rompen, el entrenador ve el motivo y no recibe avisos de «días sin registrar».
 - **Subir una hoja de medidas** (mejora pedida): CSV, Excel o foto (con IA); siempre se revisa antes de guardar.
