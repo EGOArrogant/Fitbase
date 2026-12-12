@@ -12,6 +12,15 @@ Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al ter
 3. **Valencia por omisión en adultos** cuando no hay masa magra medida. Si la hay, sigue Cunningham. El profesional puede elegir otra fórmula.
 4. **Adecuación con semáforo:** verde de 95 a 105 % (Ascencio), ámbar de 90 a 110 % y rojo fuera de ese rango.
 
+### Versión 2.77.0 publicada: R2, la página Hoy
+- Tres tarjetas arriba del inicio: entrenamiento de hoy, comidas de hoy y pendientes (con el mensaje del entrenador). El panel completo sigue abajo.
+- **Pruebas:**
+  - Diagnóstico de Go: 30/30.
+  - Navegación: 339/339.
+  - Página Hoy: 48/48.
+  - Actualización desde la 2.76.0: aprobada.
+  - Actualizador: 33/33.
+
 ### Versión 2.76.0 publicada: R1, la navegación nueva
 - 5 secciones con pestañas, botón «+», buscador que también es menú, página «Yo» y modo profesional. Sin columna lateral.
 - **Pruebas:**
