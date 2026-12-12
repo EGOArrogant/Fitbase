@@ -4,6 +4,33 @@ Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al ter
 
 ## 12 de diciembre de 2026
 
+### Versión 2.83.0 publicada: R3b, ilustraciones propias en dos posiciones
+- **Mejora pedida cumplida:** ilustraciones de ejercicios propias, en dos posiciones (inicio y final) y con transición.
+  - Se hicieron con el modelo 3D de FitBase.
+  - El estilo es distinto al de IronFit: trazo plano con contorno y el músculo principal en morado.
+- **Alcance:**
+  - Hay 79 ejercicios ilustrados, con cuerpo de hombre y de mujer: 316 imágenes que pesan 2.4 MB.
+  - Aparecen en la ficha del ejercicio, en la sesión de hoy y en la biblioteca.
+  - Los otros 71 ejercicios necesitan poses nuevas en el visor. Quedan para otra etapa.
+- **Error encontrado y corregido:** el visor 3D de las fichas no cargaba desde el paso a Go.
+- **Pruebas:**
+  - Diagnóstico: 30/30.
+  - Navegación: 347/347.
+  - Hoy: 48/48.
+  - Entrenar: 21/21.
+  - Comer: 14/14.
+  - Progreso: 21/21.
+  - Guías y revisión: 23/23.
+  - IA: 19/19.
+  - Ilustraciones: 27/27.
+  - Actualización desde la 2.82.0: aprobada.
+  - Actualizador: 33/33.
+- **Con esto quedan hechas las etapas R1 a R6 de la nueva web.**
+- **Sigue:**
+  - Poses para los 71 ejercicios que faltan.
+  - Contenido continuo.
+  - Los pendientes del dueño: claves de Claude y Stripe, precios, datos legales, hospedaje con HTTPS y revisión del abogado.
+
 ### Versión 2.82.0 publicada: R6c, rutinas y dietas propuestas por la IA
 - **Decisión del dueño cumplida:** la IA propone rutinas y dietas desde el sondeo inicial y las reglas profesionales las validan.
   - La IA solo elige ejercicios de la biblioteca y grupos del SMAE.
