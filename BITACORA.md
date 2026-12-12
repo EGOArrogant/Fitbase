@@ -4,6 +4,24 @@ Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al ter
 
 ## 12 de diciembre de 2026
 
+### Versión 2.84.0 publicada: 59 ejercicios más con animación e ilustración
+- **138 de 150 ejercicios** tienen animación 3D e ilustración en dos posiciones; antes eran 79.
+  - Se agregaron 43 poses nuevas para máquinas, poleas, TRX, bosu, balón, cardio, estiramientos, yoga y pilates.
+  - Las posturas en el piso se ven de perfil.
+- **Quedan 12 sin animación.** Se documentan como pendientes, sin simular nada. Necesitan que el maniquí 3D pueda:
+  - girar el tronco y elevar las escápulas;
+  - mover la muñeca;
+  - acostarse de lado;
+  - encadenar más de dos fases (burpees, levantamiento turco).
+  También quedan fuera los de recuperación con rodillo, pelota o respiración.
+- **Pruebas:**
+  - Diagnóstico: 30/30.
+  - Pruebas de la web: todas sin fallas (ilustraciones 27/27).
+  - Visor 3D en vivo: 138/138 sin errores.
+  - Actualización desde la 2.83.0: aprobada.
+  - Actualizador: 33/33.
+- **Sigue:** contenido continuo (alimentos, recetas y artículos).
+
 ### Versión 2.83.0 publicada: R3b, ilustraciones propias en dos posiciones
 - **Mejora pedida cumplida:** ilustraciones de ejercicios propias, en dos posiciones (inicio y final) y con transición.
   - Se hicieron con el modelo 3D de FitBase.
