@@ -4,6 +4,33 @@ Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al ter
 
 ## 12 de diciembre de 2026
 
+### Versión 2.87.0 publicada: módulo para dueños de gimnasios (pedido del dueño)
+- **Qué incluye:**
+  - Socios y membresías: cobro, renovación sin perder días, congelar, cancelar con reembolso, paquetes de visitas e inscripción.
+  - Recepción: entrada con código y pases de visita.
+  - Tienda con inventario: ventas, compras de mercancía y cancelaciones.
+  - Finanzas: gastos por categoría, utilidad, margen, periodos y exportación a Excel.
+  - Corte de caja y tablero con ingreso recurrente y avisos por WhatsApp.
+  - Rol de **Recepción** para el personal, que no ve el dinero.
+- **Diseño:**
+  - Nada se borra: todo se anula con motivo.
+  - Los montos se guardan en centavos.
+  - Cada consulta se limita al gimnasio que corresponde.
+- **Pruebas:**
+  - Gimnasio: 72/72 (dueño, recepción, montos verificados en la base, seguridad y celular).
+  - Diagnóstico: 30/30.
+  - Las demás pruebas de la web: sin fallas.
+  - Actualización desde la 2.86.1: aprobada.
+  - Actualizador: 33/33.
+- **Ilustraciones de ejercicios tipo IronFit:**
+  - Se encontró un modelo anatómico abierto que encaja: **human-muscle-rig** (CC BY 4.0, basado en BodyParts3D, también CC BY 4.0). Tiene 261 músculos, huesos y tendones, se posa por ángulos de cada articulación, permite resaltar músculos y tiene modo rayos X (figura translúcida), como la vista de IronFit.
+  - Para usarlo hay que construir el modelo con su propio proceso (Blender como librería de Python). Esa ejecución de código externo quedó **pendiente de la aprobación del dueño**.
+  - Otras opciones revisadas:
+    - CoachKova Motion: CC BY-SA, obligaría a compartir con la misma licencia.
+    - MoveKit, Gym Animations y Vital Animations: de pago.
+    - Mixamo: no permite redistribuir los archivos.
+    - Base de captura de movimiento de CMU: sin los ejercicios de gimnasio.
+
 ### Decisión del dueño (12 de diciembre de 2026)
 - **El dominio y los pagos (Stripe) quedan para el final.**
 - La prioridad es que el dueño pueda instalar FitBase y probarlo en su computadora (`localhost`). La migración a Go ya está completa desde la 2.75.0.
