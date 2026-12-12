@@ -8,6 +8,20 @@ Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al ter
 - **El dominio y los pagos (Stripe) quedan para el final.**
 - La prioridad es que el dueño pueda instalar FitBase y probarlo en su computadora (`localhost`). La migración a Go ya está completa desde la 2.75.0.
 
+### Versión 2.86.1 publicada: lista para probar en localhost
+- **Prueba de instalación limpia desde GitHub,** igual que la haría el dueño:
+  - descarga del ZIP público;
+  - instalador sin Python;
+  - arranque con el acceso directo;
+  - en `http://localhost:5000` abrieron bien 421 páginas (cliente, entrenador y celular), sin errores de JavaScript;
+  - el administrador se creó desde la computadora y Administración y Actualizaciones funcionaron.
+- **Mejora encontrada en esa prueba:** una instalación nueva ya trae configurado el repositorio de actualizaciones. Antes había que escribirlo a mano.
+- **Pruebas:**
+  - Diagnóstico: 30/30.
+  - Pruebas de la web: todas sin fallas.
+  - Actualización desde la 2.86.0: aprobada.
+  - Actualizador: 33/33.
+
 ### Versión 2.86.0 publicada: alimentos, segunda parte
 - **397 alimentos más.** Con estos, los nuevos de la USDA suman 1,007 y se cumple la meta de más de 1,000. La base queda en 2,504.
 - **Lo que se agregó:** enlatados, embutidos, platillos mexicanos y latinos, verduras cocidas, caldos, panadería, botanas, bebidas y carnes como borrego, cabrito y venado.
