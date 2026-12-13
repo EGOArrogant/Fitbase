@@ -2,6 +2,57 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 13 de diciembre de 2026 (noche): versión 2.100.0, la página ya no se bloquea al entrar, portada minimalista y videos de ejercicios
+El dueño avisó que al entrar no podía mover ni tocar nada, y pidió terminar el diseño y hacer la página de inicio más minimalista, conservando el estilo de marketing.
+
+**Causa del bloqueo (encontrada con una prueba que entra como cliente y como cuenta nueva):**
+- La guía de uso se abría sola al entrar y ponía una capa encima de toda la página.
+- Los clics fuera de su burbuja no hacían nada.
+- Desde el segundo paso esa capa era transparente, así que la página se veía normal pero no respondía.
+
+**Lo que se hizo:**
+- **Guía que no bloquea:**
+  - Al entrar solo aparece una tarjeta pequeña, «¿Primera vez en FitBase?», con «Ver la guía» y «Ahora no». No tapa nada.
+  - El recorrido completo empieza solo si la persona lo pide (o desde Yo → Guía de uso).
+  - Durante la guía, un clic fuera de la burbuja, la tecla Esc o el nuevo botón × la cierran.
+  - Se comprobó en computadora y celular: después de entrar no queda ninguna capa encima, se puede desplazar y los menús responden.
+- **Página de inicio minimalista** (mismo mensaje de marketing en menos espacio):
+  - Pasó de 12,141 px a unos 5,700 px de alto en computadora y de 16,827 a 8,219 en celular.
+  - Secciones: portada con computadora y celular, cifras, cómo funciona en 3 pasos, 6 funciones, para entrenadores, planes, preguntas y llamada final.
+  - Fondo claro u oscuro según el tema, un solo color de acento, íconos de línea en lugar de emojis.
+  - Capturas nuevas con el diseño actual. Las anteriores mostraban el diseño oscuro viejo y el chat Coach IA, que ya no existe.
+  - Se quitó el anuncio «Coach con inteligencia artificial».
+  - Se respaldó la versión anterior fuera del paquete.
+- **Videos cortos en bucle por ejercicio** (punto pendiente de la investigación de imágenes):
+  - 300 videos MP4 de 150 ejercicios (uno por tema, claro y oscuro), con un promedio de 22 KB y 6.5 MB en total.
+  - Usan el estilo limpio de las ilustraciones y las mismas fases y pausas del visor 3D.
+  - Las fases ahora viven en una sola función (`movimiento`), que comparten el visor y el generador.
+  - En la ficha, la vista «Anatomía» empieza con el movimiento en bucle; «Ver inicio y final» muestra las dos imágenes.
+  - Con «reducir movimiento» empiezan las imágenes fijas y el video no se descarga.
+  - El video solo se reproduce mientras se ve. Tocarlo lo pausa o lo reanuda.
+- **Pruebas:** todas sin fallas.
+
+  | Prueba | Correctas |
+  |---|---|
+  | Navegación | 464 |
+  | Hoy | 48 |
+  | Gestión de clientes | 31 |
+  | Gimnasio | 72 |
+  | Entrenar | 21 |
+  | Comer | 14 |
+  | Progreso | 21 |
+  | Recetas | 26 |
+  | Alimentos | 17 |
+  | Artículos | 13 |
+  | Guías y revisión profesional | 23 |
+  | IA | 19 |
+  | Ilustraciones (con 7 comprobaciones nuevas del video) | 51 |
+
+**Lo que sigue:**
+1. Hacer más visuales la Guía de uso, Mi programa y Planes.
+2. Contenido verificado (recetas y artículos).
+3. Opcional: fases en los 10 ejercicios candidatos que siguen con dos posiciones.
+
 ## 13 de diciembre de 2026 (tarde): versión 2.99.0, fases técnicas en 28 movimientos más
 La tarea programada pidió seguir con lo pendiente: pasar más ejercicios a fases técnicas en la animación 3D.
 
