@@ -2,6 +2,62 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 13 de diciembre de 2026 (madrugada): versión 2.101.0, la web ya no se traba, revisión completa y 10 bocetos de portada
+**Lo que pidió el dueño:**
+- Optimizar la página, porque se llegaba a trabar.
+- Revisar con el agente de revisión toda la web: marcos, apartados que no abren contenido, colores e imágenes.
+- Diez bocetos de portada para marketing digital (directos, minimalistas y profesionales), con medidas exactas de iPhone 18 Pro Max, laptop, monitor grande y tableta.
+- Que los módulos en computadora sean tan visuales como en el celular. Esto se analizó en esta versión y el rediseño va en la siguiente.
+
+**Rendimiento** (lo hizo un agente en segundo plano; medido antes y después en computadora y en celular con la CPU frenada 4×):
+- **La traba principal era la transición entre páginas:** capturaba la página entera. Durante 0.45 a 0.6 s después de cada cambio, entre 80 y 100 % de los clics no llegaban a su destino.
+  - Se quitó la transición entre documentos.
+  - La página ahora responde en 82 ms en computadora (antes 698) y en 238 ms en celular (antes 822).
+- **Ejercicios:** se muestran primero 40 y un botón «Ver los 150 ejercicios». Al desplazarse va a 59–60 cuadros por segundo (antes 31–49) y pesa 1.3 MB (antes 2.5).
+- **Visor 3D:** solo se carga cuando se va a ver y se detiene cuando no está a la vista. La ficha en reposo bajó de 431–567 a 11–13 ms de CPU por segundo en celular.
+- **Otras correcciones:**
+  - el punto «En vivo» del panel de entrenador ya no repinta sin parar;
+  - las barras de recetas solo se animan al principio;
+  - hay menos desenfoque de vidrio en las barras;
+  - los contadores de la portada ya no obligan a recalcular la página;
+  - se quitó una fuente que se descargaba dos veces;
+  - el carrusel de artículos se pausa con la pestaña oculta.
+- **Miniaturas de ejercicios:** antes se mostraban imágenes de 480 px a 56 px. Ahora hay 300 miniaturas de 120 × 100 (2.5 KB cada una), generadas con `scripts/anatomia/miniaturas.py`.
+
+**Revisión visual:**
+- `revisar_todo.sh` dio 0 hallazgos en 6 combinaciones.
+- Se probaron 592 controles (menús plegables, pestañas, ventanas y filtros) y ninguno queda vacío.
+- 2,682 enlaces internos: todos funcionan.
+- Colores: cada sección tiene el suyo en claro y oscuro.
+- Imágenes: se corrigió el logo roto de «Mi marca»; ahora avisa si falta el archivo.
+- Ningún error de JavaScript.
+
+**Bocetos de portada:**
+- 10 propuestas en un lienzo de diseño (ver el enlace entregado al dueño):
+  1. directo;
+  2. calculadora como gancho;
+  3. antes y después del método;
+  4. editorial oscuro;
+  5. el ejercicio en movimiento;
+  6. dos públicos;
+  7. embudo por objetivo;
+  8. prueba social;
+  9. producto en todas las pantallas;
+  10. hecho para México.
+- **Dispositivos con medidas exactas:**
+  - **iPhone 18 Pro Max:** 6.9″, 2868 × 1320 px, 440 × 956 pt y cuerpo de 163.4 × 78.0 mm, según la ficha técnica de Apple. Las capturas se tomaron a 1320 × 2868 px.
+  - **Tableta 13″:** 1032 × 1376 px.
+  - **Laptop 15″:** 1440 × 900 px.
+  - **Monitor 27″:** 2560 × 1440 px.
+- Los testimonios, las fotos de antes y después y la calificación en tiendas quedaron como espacios para llenar con material real; no se inventaron datos.
+- Falta que el dueño elija uno o una combinación.
+
+**Análisis de computadora contra celular:**
+- En 52 páginas el contenido es el mismo y casi ninguna tiene imágenes en ninguno de los dos tamaños.
+- El celular se siente más visual por la letra más grande, las tarjetas de ancho completo y la barra de íconos de color.
+- En computadora la letra es chica, la barra lateral es solo texto y en un monitor de 27″ la página usa poco más de la mitad del ancho.
+- Eso es lo que corrige el rediseño de la siguiente versión.
+
 ## 13 de diciembre de 2026 (noche): versión 2.100.0, la página ya no se bloquea al entrar, portada minimalista y videos de ejercicios
 El dueño avisó que al entrar no podía mover ni tocar nada, y pidió terminar el diseño y hacer la página de inicio más minimalista, conservando el estilo de marketing.
 
