@@ -2,6 +2,48 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 13 de diciembre de 2026 (mañana): versión 2.98.0, orden, revisión completa e ilustraciones limpias
+El dueño mandó capturas del panel de notificaciones recortado y de la barra lateral. Pidió:
+- revisar toda la página;
+- ordenar los submódulos por importancia y con menos texto;
+- subir la campana junto a FitBase;
+- investigar imágenes de ejercicios más limpias.
+
+**Lo que se hizo:**
+- **Barra lateral:**
+  - submódulos agrupados del más usado al menos usado y con nombres cortos («Registro diario y hábitos» → «Registro diario», «Zen: yoga, pilates y meditación» → «Zen»);
+  - la campana arriba, junto a la marca;
+  - las vistas en un selector compacto.
+- **Panel de notificaciones:** siempre cabe en la pantalla.
+- **Revisión completa:** un revisor automático recorrió 436 páginas (cliente, profesional y administración, en computadora y celular, en tema claro y oscuro).
+  - Pasó de 124 hallazgos a 0.
+  - Además se revisaron a ojo todas las ventanas que se abren encima del contenido.
+  - Se corrigieron contrastes, desbordes en el celular, el menú «Más» recortado y «Cambiar mi programa», que se abría detrás de la tabla.
+- **Imágenes de ejercicios:**
+  - Un agente investigó estilos limpios y fuentes con licencia: MakeHuman y Quaternius son CC0; wger es casi todo CC-BY-SA; las imágenes de free-exercise-db no tienen licencia clara y no se deben usar.
+  - Recomendó renderizar fuera de línea con el modelo propio, en un estilo plano de tonos.
+  - Con eso se generaron de nuevo las 300 imágenes con figura limpia, músculo principal en color, contorno y fondo liso, y una transición con pausas.
+- **Pendiente propuesto** (de la misma investigación): generar también un video corto en bucle por ejercicio y completar las fases de técnica de los 136 ejercicios que faltan.
+- **Pruebas:**
+
+  | Prueba | Correctas |
+  |---|---|
+  | Navegación | 464 |
+  | Hoy | 48 |
+  | Gestión | 31 |
+  | Gimnasio | 72 |
+  | Entrenar | 21 |
+  | Comer | 14 |
+  | Progreso | 21 |
+  | Recetas | 26 |
+  | Alimentos | 17 |
+  | Artículos | 13 |
+  | Guías | 23 |
+  | IA | 19 |
+
+  - Todas sin fallas.
+  - Ilustraciones dio 44 correctas en tres repeticiones seguidas. Falló una vez, sin repetirse, al correr detrás de las demás: un clic que no esperó a que el visor 3D se acomodara. Queda anotado como prueba intermitente.
+
 ## 13 de diciembre de 2026 (madrugada): versión 2.97.0, páginas con mucho texto más visuales
 Siguiente paso de la tarea programada: pulir las páginas con más texto con el estilo 2.96.0.
 
