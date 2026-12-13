@@ -4,6 +4,34 @@ Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al ter
 
 ## 13 de diciembre de 2026
 
+### Versión 2.91.0: los 150 ejercicios ya tienen animación e ilustraciones
+- **Qué incluye:** los 12 ejercicios que no tenían animación 3D ni ilustraciones ya las tienen:
+  - encogimientos con mancuernas, curl de muñeca, levantamiento turco, giro ruso con balón;
+  - halo con disco, pinza con discos, burpees, patada lateral acostado (pilates);
+  - rodillo de espuma en cuádriceps y en espalda alta, pelota de masaje en glúteo y respiración diafragmática.
+- **Cada uno tiene:**
+  - animación en el visor 3D de la ficha;
+  - ilustración con contorno (hombre y mujer, inicio y final);
+  - ilustración anatómica (inicio y final).
+- **Movimientos nuevos del motor 3D**, en el visor (`visor3d.js`) y en el generador anatómico (`scripts/anatomia/pagina.js`):
+  - giro del tronco;
+  - flexión de muñeca;
+  - elevación de hombros (en el modelo anatómico, con la clavícula);
+  - giro lateral del cuerpo (acostado de lado).
+- **Accesorios nuevos:**
+  - pesa rusa en una sola mano;
+  - discos tomados de pinza;
+  - rodillo de espuma y pelota de masaje que se colocan solos bajo el muslo, la espalda alta o el glúteo.
+- **Revisión visual:** se revisaron las 72 imágenes y se ajustaron:
+  - los encogimientos, para que la elevación se note;
+  - el curl de muñeca, con los antebrazos apoyados en los muslos;
+  - el giro ruso, con las manos juntas sosteniendo el balón.
+  - La animación en vivo se probó en la ficha de 4 ejercicios nuevos, sin errores.
+- **Pruebas:**
+  - Ilustraciones: 43 de 43, con la nueva comprobación «todos los ejercicios tienen animación».
+  - Diagnóstico: 30 pruebas, 0 fallas.
+  - Navegación: 351. Entrenar: 21. Hoy: 48.
+
 ### Revisión de los 8 ingredientes de recetas que no coincidían con la base (pendiente de la 2.89.0)
 Se consultó la base FoodData Central de USDA (SR Legacy) por su API pública. Resultado: **no hay errores**, sino variantes distintas del mismo alimento.
 
