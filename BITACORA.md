@@ -13,6 +13,13 @@ Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al ter
 - El dueño no aprobó ninguna de las 5 propuestas ni la 5B.
 - Pidió que la página se inspire en el macOS más reciente, en Apple Health y en otras apps de Apple, con transiciones suaves a 60 cuadros por segundo y los marcos de cada módulo bien ordenados.
 - Se prepara un prototipo navegable con diseño propio, sin copiar íconos, logotipos ni pantallas de Apple, para que lo apruebe antes de aplicarlo.
+- El dueño pidió además usar al inicio el modelo anatómico del mapa muscular (hombre o mujer según el sexo del cliente).
+- **Prototipo entregado:**
+  - Barra lateral translúcida en computadora y barra de pestañas en celular.
+  - Al inicio, el modelo anatómico real de FitBase con los músculos de la sesión del día en naranja, rodeado de anillos de entrenamiento, comida, agua y sueño.
+  - Tarjetas de resumen en los 8 módulos.
+  - Animaciones solo de opacidad y posición, para mantener 60 cuadros por segundo; se apagan si el sistema pide reducir el movimiento.
+  - Espera la aprobación del dueño antes de aplicarlo a la app.
 
 ## 13 de diciembre de 2026 (noche, 2): propuesta 5B minimalista
 - El dueño eligió la propuesta 5 (cuerpo al centro) como la más cercana y pidió algo más minimalista y visual, con un inicio que se entienda de entrada.
