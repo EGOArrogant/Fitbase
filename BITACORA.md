@@ -15,6 +15,43 @@ Plan por etapas:
 3. Herramientas para muchos clientes.
 4. Animación 3D.
 
+### Versión 2.94.0: herramientas para atender a más de 300 clientes
+- **Por qué:** el panel de tarjetas calcula el score de cada cliente con varias consultas y dibuja una tarjeta por persona. Con cientos de clientes se vuelve lento y difícil de recorrer, así que se agregó una página nueva sin quitar las tarjetas.
+- **Gestión de clientes** (Profesional · Clientes, segunda pestaña):
+  - Una tabla compacta que sale de una sola consulta, con búsqueda por nombre, correo o etiqueta, orden y 50 clientes por página.
+  - **Filtros rápidos con conteo:** necesitan atención, sin registrar 3+ días, sin evaluación, nuevos (30 días), constantes, en pausa y sin etiqueta.
+  - **Cola de atención por prioridad:**
+    - alta: sin evaluación, sin registros o 7+ días sin registrar;
+    - media: 3–6 días;
+    - baja: poca constancia o cliente nuevo.
+    - Las pausas y los clientes marcados como atendidos no cuentan.
+  - **Etiquetas para agrupar**, por ejemplo por empresa, grupo, horario o condición, con filtro por etiqueta.
+  - **Acciones en bloque**, para los marcados o para todos los del filtro:
+    - enviar un mensaje (llega a las notificaciones de cada cliente);
+    - agregar o quitar una etiqueta;
+    - marcar como atendido por 3–30 días;
+    - volver a la cola.
+    - Pide confirmación con más de 20 personas.
+  - **Exportar a Excel (CSV)** la lista filtrada.
+  - En el celular, la tabla se ve como tarjetas.
+- **Invitar por lista:**
+  - se pega una lista (nombre y teléfono o correo, hasta 500) y se crea una invitación personal por renglón, con su enlace de WhatsApp y un botón para copiar todos;
+  - la etiqueta del grupo se aplica sola cuando la persona se registra;
+  - FitBase no envía mensajes por su cuenta.
+- **Datos:** tablas nuevas `coach_etiquetas` y `coach_atencion`, e índice de `usuarios.coach_id`. No se borra nada del cliente.
+- **Pruebas:**
+  - Gestión (nueva, `qa/prueba_gestion.js`, con 355 clientes simulados): 31 de 31. Cubre:
+    - rendimiento menor a 2.5 s, páginas y orden por prioridad;
+    - búsqueda y filtros;
+    - las pausas fuera de la cola;
+    - etiquetas, mensaje a todo el filtro, marcar atendido y quitar etiqueta;
+    - CSV;
+    - invitar por lista;
+    - que no se pueda etiquetar a quien no es su cliente y que un cliente no entre;
+    - celular.
+  - Diagnóstico: 30 pruebas, 0 fallas.
+  - Navegación: 417. Gimnasio: 72.
+
 ### Versión 2.93.0: roles unificados y administrador con todo desbloqueado
 - **Un solo selector de vista** arriba, en lugar del botón «Profesional/Lo mío» y del ícono de administración. Cada vista tiene su color y una descripción:
 
