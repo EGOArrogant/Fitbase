@@ -2,6 +2,24 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 13 de diciembre de 2026 (noche, 4): versión 2.96.0, rediseño aprobado y aplicado a toda la app
+El dueño aprobó el prototipo y pidió terminar todos los módulos con marcos, pestañas y ventanas bien diseñados.
+
+- **Computadora:**
+  - barra lateral translúcida con cada sección en su color y todos sus submódulos a la vista (sin menú «Más»);
+  - abajo de la barra: Registrar, tema, Yo y notificaciones;
+  - vistas para profesionales y un bloque de Administración con sus 10 páginas.
+- **Tableta y celular:** las barras de arriba y de abajo, ahora de vidrio; en tableta las pestañas son más compactas para que no se corten.
+- **Tema claro, oscuro o automático:** en la barra lateral, Ajustes y Yo.
+- **Inicio:**
+  - modelo anatómico de FitBase según el sexo del sondeo, con los músculos de la sesión del día;
+  - anillos de entrenamiento (sesiones de la semana), comida, agua y sueño, más el porcentaje del día.
+- **Transiciones suaves entre páginas** y entrada escalonada de tarjetas, solo con opacidad y posición (60 cuadros por segundo).
+- **Revisión visual de todas las páginas:**
+  - 60 del cliente en computadora (tema claro) y en celular (tema oscuro), 12 del profesional, 10 de administración y 7 de gimnasio;
+  - se corrigieron los filtros de Zen, Calentamiento y Artículos, la tarjeta «Entrenamiento de hoy», el contraste de los botones grises de Yo y los de color en el tema oscuro.
+- **Prueba de navegación:** 457 correctas y 0 fallas.
+
 ## 13 de diciembre de 2026 (noche, 3): purga de versiones y nueva dirección de diseño
 **Purga:**
 - El repositorio tenía 93 paquetes zip en `versiones/` (620 MB). Se retiraron todos menos el más reciente (2.95.0).
