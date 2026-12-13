@@ -4,6 +4,21 @@ Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al ter
 
 ## 13 de diciembre de 2026
 
+### Revisión de los 8 ingredientes de recetas que no coincidían con la base (pendiente de la 2.89.0)
+Se consultó la base FoodData Central de USDA (SR Legacy) por su API pública. Resultado: **no hay errores**, sino variantes distintas del mismo alimento.
+
+- **Coinciden exactamente con un registro de USDA:**
+
+  | Ingrediente | Recetas | Base de alimentos |
+  |---|---|---|
+  | Arroz integral cocido | USDA FDC 169704 (grano largo) | otra variedad de arroz integral |
+  | Chayote cocido | USDA FDC 170403 (cocido sin sal) | USDA FDC 169344 (con sal) |
+  | Elote desgranado | USDA FDC 169998 (crudo) | USDA FDC 169999 (cocido); diferencia de ~10 % |
+
+- **Chile poblano:** las recetas usan el chile verde picante de USDA (40 kcal por 100 g); la base, un valor de tablas mexicanas (25 kcal). Se usa en cantidades pequeñas, así que el efecto en una receta es de unas pocas kcal.
+- **Productos que cambian según la marca** (jamón de pavo, queso panela, salsa verde y tostada horneada): no tienen un valor único de referencia. Se dejan como están y se recomienda revisar la etiqueta. Esta advertencia ya aparece en los tips de las recetas.
+- **Decisión:** no se cambian los valores de las 312 recetas anteriores, porque son datos reales y cambiarlos movería sus macros sin necesidad. Las recetas nuevas (desde la 2.89.0) usan siempre el alimento exacto de la base.
+
 ### Versión 2.90.0: 20 artículos nuevos con evidencia verificada (contenido #52)
 - **Qué incluye:** 20 artículos de investigación; el total sube de 260 a 280. Van en las categorías que tenían menos:
 
