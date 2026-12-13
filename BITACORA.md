@@ -2,6 +2,37 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 13 de diciembre de 2026 (noche): versión 2.103.0, portada con la esencia de la primera, más minimalista y persuasiva
+**Lo que pidió el dueño:** le gustaba más la primera portada, porque atraía a la gente nueva y a la vez dejaba claro que también entrenamos a profesionales. Pidió mejorar el marketing y la persuasión, recalcar lo mejor de FitBase y hacerla más minimalista y actualizada, conservando la esencia de la primera.
+
+**Lo que se conservó de la primera portada:**
+- portada oscura con brillo violeta y el titular «Tu mejor versión empieza con un plan que sí entiendes»;
+- las palabras que rotan («ti que empiezas, ti que ya entrenas, ti que compites, entrenadores»);
+- el celular con tarjetas flotantes;
+- la cinta «Desde tu primer día en el gym hasta la tarima»;
+- la sección oscura para entrenadores y la llamada final.
+
+**Lo que se hizo más minimalista:**
+- se quitaron la retícula y los orbes, el teléfono fijo por pasos, el mosaico de 8 funciones, el selector de dos caminos y los dispositivos con vista en vivo (la demo sigue en «Explorar la demo»);
+- mide unos 6,900 px de alto en computadora, frente a 12,141 de la primera.
+
+**Mensajes que venden** (solo datos reales; sin testimonios ni cifras inventadas):
+- en la portada: «Sin tarjeta · Sin anuncios · Listo en 2 minutos»;
+- **«Por qué FitBase»**, en tres bloques:
+  - «Cada ejercicio, bien hecho», con cuatro ejercicios en movimiento (videos propios);
+  - «Un plan con criterio profesional»: la IA propone y las reglas profesionales revisan, y las calorías y los pesos se ajustan solos;
+  - «Comida de aquí, sin contar a mano»: 353 recetas, equivalentes del SMAE y lista del súper;
+- bloque nuevo **«Para quien ya compite»**: registro de series con RIR, fuerza estimada (e1RM), plan por semanas hasta la competencia y medidas ISAK;
+- entrenadores y gimnasios: alertas, expedientes con su marca, retos con premios, socios y cobros, gratis hasta 3 clientes;
+- planes y preguntas frecuentes, con la respuesta para quien ya compite.
+
+**Capturas y cambios técnicos:**
+- capturas nuevas a medida exacta: celular de 440 × 956 pt a 2× (iPhone 18 Pro Max) y computadora de 1440 × 900;
+- se retiraron 13 capturas sin uso (respaldadas fuera del paquete);
+- la barra superior enlaza a Por qué FitBase, Para competidores, Para entrenadores, Planes y Preguntas;
+- los videos y las palabras que rotan se detienen fuera de vista o con la pestaña oculta, y respetan «reducir movimiento».
+- **Revisión en el navegador:** en computadora y celular las palabras rotan, los 4 videos se reproducen, las 5 imágenes cargan y no hay errores de JavaScript.
+
 ## 13 de diciembre de 2026 (noche): versión 2.102.0, catálogo de ejercicios en tarjetas con movimiento, computadora más visual y técnica 3D corregida
 **Lo que pidió el dueño:**
 - Que los módulos de la web en computadora tengan más diseño, imágenes e ilustraciones, como se ven en el celular.
