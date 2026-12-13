@@ -2,6 +2,43 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 13 de diciembre de 2026
+
+### Versión 2.88.0: ilustraciones anatómicas de los ejercicios (pedido del dueño)
+- **Qué pidió el dueño:** buscar en internet modelos o renders 3D, mostrar cómo se hace bien cada ejercicio y lograr un estilo parecido a las imágenes de IronFit (figura translúcida con los músculos trabajados resaltados), sin copiar su forma y sin la lista de músculos en una columna lateral.
+- **Búsqueda (resultado):**
+  - Solo un modelo cumple las tres condiciones (anatomía muscular completa, esqueleto articulado para poner poses y licencia que permite usarlo en un producto con pagos): **human-muscle-rig** de Robin Neubauer. Su código tiene licencia MIT y el modelo, CC BY 4.0. Está hecho con BodyParts3D (CC BY 4.0).
+  - Descartados:
+    - CoachKova, porque es CC BY-SA y obligaría a compartir con la misma licencia;
+    - MoveKit, Gym Animations y Vital Animations, porque son de pago;
+    - Mixamo, porque no permite redistribuir los archivos;
+    - CMU mocap, porque no tiene levantamientos de gimnasio;
+    - SFU y NUS mocap, porque son de uso no comercial.
+  - Open-anatomy (Apache/CC BY) se queda como alternativa.
+- **Qué se hizo:**
+  - Con ese modelo se generaron **276 imágenes**: los 138 ejercicios con animación, en posición inicial y final.
+  - Estilo propio de FitBase: figura translúcida azul gris, esqueleto marfil y músculos trabajados en morado (principal intenso y secundario claro), sobre fondo oscuro.
+  - Las poses salen de la técnica ya validada en el visor 3D de FitBase, con sus aparatos (barra, mancuernas, poleas, bancos, Smith, TRX, bosu, caminadora, agua).
+  - Se revisaron las 7 hojas a ojo y se corrigieron 13 ejercicios cuyo patrón compartido no los representaba bien:
+    - sentadillas goblet y con pesa al pecho: manos juntas y codos abajo;
+    - puente de glúteo y puente de hombros: en el piso;
+    - plancha lateral;
+    - lagartija inclinada: manos sobre el banco;
+    - hiperextensiones: en su banco a 45°;
+    - elevación de talones sentado.
+- **En la app:**
+  - La ficha de cada ejercicio muestra primero la vista **«Anatomía»**, con un selector **«Anatomía | Figura»** que el dispositivo recuerda. La ilustración con contorno (hombre o mujer) sigue disponible en «Figura».
+  - La transición entre inicio y final funciona en las dos vistas. Las miniaturas de la biblioteca y de la sesión usan la vista anatómica.
+  - No hay lista lateral de músculos.
+- **Licencia:**
+  - El crédito obligatorio (CC BY) aparece al pie de cada ilustración y en la nueva página **«Créditos y licencias»** (`/creditos`), enlazada en el pie de página público, en «Yo» y en el centro de privacidad. También queda en `static/ilustraciones/anat/CREDITOS.txt`.
+  - El modelo 3D no se incluye en FitBase: solo las imágenes (3.6 MB).
+- **Pruebas:**
+  - Diagnóstico: 30 pruebas, 0 fallas.
+  - Ilustraciones: 43 de 43, incluye las comprobaciones nuevas de la vista anatómica, el selector, la memoria de la elección y los créditos.
+  - Navegación: 351. Hoy: 48. Entrenar: 21. Gimnasio: 72.
+- **Pendiente opcional:** mostrar la silueta de la posición inicial en la imagen final; ilustrar los 12 ejercicios que aún no tienen animación.
+
 ## 12 de diciembre de 2026
 
 ### Versión 2.87.0 publicada: módulo para dueños de gimnasios (pedido del dueño)
