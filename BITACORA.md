@@ -15,6 +15,34 @@ Plan por etapas:
 3. Herramientas para muchos clientes.
 4. Animación 3D.
 
+### Versión 2.95.0: animación 3D por fases (técnica más realista)
+- **Qué cambió en el motor:**
+  - Antes, cada ejercicio iba en línea recta entre dos posiciones (inicio y final). Eso se veía robótico: todas las articulaciones llegaban a la vez.
+  - Ahora un ejercicio puede tener varias fases (fotogramas clave) unidas con una curva suave (Hermite). El movimiento no se detiene en las fases intermedias; solo se detiene al inicio, en el punto de giro y donde hay pausa.
+  - Cada fase tiene su tiempo: la bajada (excéntrica) es más lenta que la subida, con pausas cortas abajo o arriba según el ejercicio.
+  - El mismo dato del punto final (`pico`) lo usan la animación, las ilustraciones con contorno y las anatómicas.
+- **14 ejercicios principales con sus fases**, según criterios técnicos consultados:
+  - **sentadilla (barra atrás y frontal):** cadera y rodillas se flexionan a la vez, el tronco se inclina más con la barra atrás que con la frontal, y la subida va con el pecho arriba;
+  - **peso muerto:** al subir, cadera y hombros juntos hasta pasar la rodilla y luego termina la cadera; al bajar, primero la cadera atrás;
+  - **peso muerto rumano:** bisagra con rodillas casi fijas;
+  - **press de banca:** baja controlada al pecho bajo y sube en «J» hacia los hombros, con pausa breve en el pecho;
+  - **press militar:** sube rápido junto a la cara y baja más lento;
+  - **remo y jalón:** tirar y apretar arriba, bajar controlado;
+  - **dominada:** primero bajan las escápulas y luego se flexionan los codos hasta la barbilla sobre la barra;
+  - **curl:** codo fijo, sube en ~1 s y baja en ~2 s;
+  - **también:** elevación lateral, zancada, lagartija y hip thrust (pausa de 0.5 s arriba).
+- **Fuentes consultadas.** No se pueden ver videos de YouTube desde aquí, así que se usaron descripciones técnicas escritas:
+  - revisiones biomecánicas de la sentadilla: barra alta frente a baja (PubMed 28570490) y cinemática y cinética (PubMed 20182386);
+  - trayectoria de la barra en press de banca: Stronger by Science y el estudio clásico de cinemática (PubMed 6493018);
+  - guías técnicas del peso muerto: barra sobre el medio del pie, cadera y hombros juntos.
+  - Algunas fuentes son de entrenadores y no estudios controlados; se usaron solo los criterios en los que coinciden.
+- **Ilustraciones:** el inicio y el final no cambian (son las mismas posiciones), así que las imágenes siguen iguales. Se comprobó regenerando algunas: idénticas, salvo ruido de compresión (3 píxeles).
+- **Pruebas:**
+  - Ilustraciones: 44 de 44, con la comprobación nueva de que la animación por fases avanza sin errores.
+  - Navegación: 417. Entrenar: 21.
+  - Se grabaron cuadros de la sentadilla, el press de banca y la dominada en vivo.
+- **Lo que sigue:** pasar a fases los demás ejercicios (hoy 14 de 150 las tienen; el resto sigue con 2 posiciones y su tempo).
+
 ### Versión 2.94.0: herramientas para atender a más de 300 clientes
 - **Por qué:** el panel de tarjetas calcula el score de cada cliente con varias consultas y dibuja una tarjeta por persona. Con cientos de clientes se vuelve lento y difícil de recorrer, así que se agregó una página nueva sin quitar las tarjetas.
 - **Gestión de clientes** (Profesional · Clientes, segunda pestaña):
