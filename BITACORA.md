@@ -15,6 +15,28 @@ Plan por etapas:
 3. Herramientas para muchos clientes.
 4. Animación 3D.
 
+### Versión 2.93.0: roles unificados y administrador con todo desbloqueado
+- **Un solo selector de vista** arriba, en lugar del botón «Profesional/Lo mío» y del ícono de administración. Cada vista tiene su color y una descripción:
+
+  | Vista | Contenido | Color |
+  |---|---|---|
+  | Mi cuenta | entrenamiento, comidas y progreso | morado |
+  | Clientes | clientes, equipo, marca y contenido | verde azulado |
+  | Gimnasio | socios, recepción, tienda y finanzas | ámbar |
+  | Administración | usuarios, planes, legal y actualizaciones | rojo |
+
+  Cada persona ve solo las vistas que le corresponden: un cliente no ve el selector; un dueño de gimnasio ve Mi cuenta y Gimnasio; un entrenador ve Mi cuenta y Clientes; el administrador ve las cuatro.
+- **El administrador tiene todo gratis:** ya tenía el plan «todo desbloqueado», pero 27 revisiones del código exigían literalmente el rol «entrenador» y lo rechazaban. Ahora una sola regla (`esEntrenador`) lo reconoce como profesional en:
+  - clientes, actividad en vivo e invitaciones (con su propio código, que se crea solo);
+  - equipo, feedback, retos, logros y premios;
+  - marca y estudio de contenido;
+  - agenda, dietas de clientes, videos de ejercicios, fotos y reportes PDF.
+- **Alta del gimnasio:** quien tiene vista profesional abre la página para dar de alta su gimnasio dentro de la vista Gimnasio, con su color. Ya no aparece dentro de «Yo».
+- **Pruebas:**
+  - Navegación: 413 de 413. Las nuevas cubren las 4 vistas, el cambio entre ellas con su color, 8 páginas profesionales abiertas por el administrador y un administrador que no es entrenador, con su código para invitar.
+  - Diagnóstico: 30 pruebas, 0 fallas.
+  - Gimnasio: 72. Reglas: 23. IA: 19. Comer: 14. Progreso: 21. Entrenar: 21. Hoy: 48. Recetas: 26. Ilustraciones: 43.
+
 ### Versión 2.92.0: navegación sin cortes y un color por sección
 - **Pestañas que caben:**
   - cada sección muestra sus 6 opciones más usadas y el resto va en un menú «Más»; la pestaña abierta siempre queda a la vista;
