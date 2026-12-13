@@ -4,6 +4,47 @@ Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al ter
 
 ## 13 de diciembre de 2026
 
+### Versión 2.90.0: 20 artículos nuevos con evidencia verificada (contenido #52)
+- **Qué incluye:** 20 artículos de investigación; el total sube de 260 a 280. Van en las categorías que tenían menos:
+
+  | Categoría | Antes | Ahora |
+  |---|---|---|
+  | Nutrición | 12 | 16 |
+  | Pérdida de grasa | 7 | 12 |
+  | Recuperación y sueño | 7 | 11 |
+  | Mujeres y etapas de vida | 6 | 10 |
+
+  Además hay uno nuevo en Ganar músculo y dos en Salud y movimiento.
+- **Temas:**
+  - fibra;
+  - ultraprocesados;
+  - huevo y colesterol (aviso de la Asociación Americana del Corazón);
+  - soya y testosterona (41 estudios);
+  - proteína vegetal frente a animal;
+  - café;
+  - proteína alta en déficit;
+  - desayuno y peso;
+  - ritmo de pérdida de peso;
+  - pausas de dieta (estudio MATADOR);
+  - NEAT;
+  - pausas activas para la glucosa;
+  - sueño y rendimiento;
+  - alcohol y recuperación;
+  - proteína antes de dormir;
+  - rodillo de espuma;
+  - ciclo menstrual;
+  - anticonceptivos;
+  - posparto (ACOG 804);
+  - pesas en la menopausia.
+- **Cómo se verificó:**
+  - Las 22 referencias se comprobaron en PubMed: título, primer autor, revista, año y DOI o PMC.
+  - Las cifras de cada artículo salen del resumen oficial del estudio, que se leyó completo. Así se corrigieron detalles antes de publicar, por ejemplo la dosis real del estudio de proteína antes de dormir y la cantidad de alcohol del estudio de recuperación.
+  - Se señalan los límites de cada estudio: tamaño pequeño, solo hombres, evidencia de calidad baja.
+- **Pruebas:**
+  - Artículos (nueva, `qa/prueba_articulos.js`): 13 de 13.
+  - Diagnóstico: 30 pruebas, 0 fallas.
+  - Navegación: 351. Recetas: 26.
+
 ### Versión 2.89.0: 41 recetas de proteína vegetal y con huevo (contenido #52)
 - **Qué incluye:** 41 recetas nuevas; el total sube de 312 a 353.
   - 24 veganas con proteína vegetal: tempeh, tofu, edamame, soya texturizada, frijol de soya, lenteja, garbanzo, alubia, cáñamo y pepitas.
