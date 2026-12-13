@@ -2,6 +2,54 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 13 de diciembre de 2026 (noche): versión 2.102.0, catálogo de ejercicios en tarjetas con movimiento, computadora más visual y técnica 3D corregida
+**Lo que pidió el dueño:**
+- Que los módulos de la web en computadora tengan más diseño, imágenes e ilustraciones, como se ven en el celular.
+- Investigar cómo muestra IronFit su catálogo de ejercicios.
+- Con un video que él grabó del catálogo de IronFit: mostrar así nuestros ejercicios, pero sin que se vea copiado ni nos afecte legalmente, y mejorar la animación 3D con la realización correcta de esos ejercicios.
+
+**Investigación de IronFit** (solo referencia; no se inició sesión ni se tocó su base de datos):
+- **Técnica:** la app parece hecha con Expo / React Native Web y Supabase, y el catálogo pide iniciar sesión.
+- **Video del dueño:** cada tarjeta alterna dos imágenes fijas (inicio y final) con un fundido de unos 2.4 s.
+- **Diseño:**
+  - fondo negro con verde y lista de músculos en una columna lateral con letra condensada;
+  - cuatro tarjetas por fila con número de catálogo;
+  - figura de rayos X con el músculo en rojo y etiqueta roja.
+- **Para no copiar se evitó todo eso:**
+  - la columna lateral (además, el dueño ya la había descartado el 6 de diciembre);
+  - la paleta negro y verde, los números de catálogo, la figura de rayos X y las etiquetas rojas.
+  - Solo se usó la idea general de una cuadrícula de tarjetas con imagen, que es común.
+
+**Lo que se hizo:**
+- **Catálogo de ejercicios en tarjetas** (`/ejercicios`, computadora y celular):
+  - cada tarjeta lleva la ilustración anatómica grande de FitBase y reproduce en bucle su video propio, con las fases reales del movimiento (no un fundido de dos imágenes);
+  - solo suenan las tarjetas que están en pantalla y las demás no descargan nada; con «reducir movimiento» se ve la imagen fija;
+  - botones redondos de grupo con su conteo y buscador con contador;
+  - equipo y tipo dentro de «Filtros»;
+  - colores de FitBase en tema claro y oscuro.
+- **Técnica 3D corregida** (en el visor y en los generadores de imágenes y videos):
+  - **cruce de poleas:** un cable por mano desde las poleas altas, un pie adelantado, el tronco algo inclinado y las manos que se juntan frente a la parte baja del pecho;
+  - **pec deck:** con los brazos de la máquina;
+  - **abducción y aducción en máquina:** rango real de unos 40° por lado, cojines por fuera o por dentro de las rodillas y vista de frente;
+  - **crunch en polea:** la cadera queda fija y se enrolla la columna, lejos del poste.
+  - Se regeneraron sus videos, imágenes (anatomía y figura) y miniaturas.
+- **Computadora más visual** (solo de 1024 px en adelante; el celular no cambia):
+  - cabecera de color en cada página, con el ícono de la página en un mosaico del color de la sección;
+  - letra y tarjetas más grandes, íconos en la barra lateral y mejor uso de los monitores grandes (hasta 1,720 px de ancho).
+- **En todas las pantallas:**
+  - las casillas se marcan como mosaicos completos;
+  - las escalas del 1 al 5 (energía, ánimo, estrés, calidad del sueño) son cinco botones grandes, y el formulario sigue enviando el mismo valor.
+- **Correcciones encontradas al probar:**
+  - con la cabecera nueva, la ventana «Cambiar mi programa» se extendía por debajo de la barra lateral; ahora se ancla a la orilla derecha de la cabecera;
+  - las imágenes de los pasos de la portada se achicaron de 780 a 400 px (de 67–89 KB a 27–35 KB).
+- **Pruebas y auditoría:**
+  - las 13 pruebas pasan sin fallas: navegación 464, ilustraciones 55 (7 comprobaciones nuevas del catálogo) y Entrenar 21;
+  - auditoría completa:
+    - revisor de diseño: 0 hallazgos en 6 combinaciones;
+    - 589 controles (menús, pestañas, ventanas y filtros): ninguno vacío;
+    - 2,715 enlaces internos: todos funcionan;
+    - 0 errores de JavaScript.
+
 ## 13 de diciembre de 2026 (madrugada): versión 2.101.0, la web ya no se traba, revisión completa y 10 bocetos de portada
 **Lo que pidió el dueño:**
 - Optimizar la página, porque se llegaba a trabar.
