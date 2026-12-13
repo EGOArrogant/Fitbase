@@ -2,6 +2,16 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 13 de diciembre de 2026 (madrugada): versión 2.97.0, páginas con mucho texto más visuales
+Siguiente paso de la tarea programada: pulir las páginas con más texto con el estilo 2.96.0.
+
+- **Recetas:** tarjetas con ilustración por tiempo de comida, calorías grandes y una barra de proteína, carbohidratos y grasa; primero 36 recetas y un botón para ver todas. Antes era la página más cargada (9,314 palabras y casi 28 mil px de alto).
+- **Alimentos:** calorías, barra de macros y porción principal; el detalle se abre al tocar (o solo, al buscar). Filtros en una fila.
+- **Artículos:** resúmenes de dos líneas, búsqueda en una fila y carrusel más bajo.
+- **Promedio de palabras visibles por página:** de 651 a 486.
+- **Dieta y Diario** se ven compactas: su conteo alto viene de las listas de alimentos de los selectores, no del texto en pantalla.
+- **Pruebas:** recetas 26, alimentos 17, artículos 13, comer 14 y navegación 457, todas correctas.
+
 ## 13 de diciembre de 2026 (noche, 4): versión 2.96.0, rediseño aprobado y aplicado a toda la app
 El dueño aprobó el prototipo y pidió terminar todos los módulos con marcos, pestañas y ventanas bien diseñados.
 
