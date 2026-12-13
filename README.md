@@ -5,7 +5,7 @@ Plataforma de entrenamiento y nutrición basada en evidencia.
 Este repositorio publica las versiones de FitBase:
 
 - `version.json` (en la raíz): el manifiesto de la versión más reciente, con la dirección del paquete y su firma SHA-256.
-- `versiones/fitapp-X.Y.Z.zip`: el paquete de cada versión.
+- `versiones/fitapp-X.Y.Z.zip`: solo el paquete de la versión más reciente. Al publicar una versión nueva se retira la anterior, para que la descarga sea ligera (las versiones pasadas quedan en el historial de git).
 
 También pueden publicarse en **Releases** desde la propia app (*Actualizaciones → GitHub → Publicar esta versión*).
 

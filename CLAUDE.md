@@ -20,6 +20,7 @@
 - Secretos (Claude, Stripe, GitHub, redes sociales) nunca se piden por chat ni se suben al repositorio.
 - No incluir datos personales del dueño ni de los usuarios en peticiones a servicios externos.
 - Cada versión pasa el bot de diagnóstico y una prueba de actualización desde la versión anterior antes de publicarse.
+- En el repositorio solo se conserva el zip de la versión más reciente (`versiones/`): al publicar una nueva se retira la anterior (decisión del dueño, 13 de diciembre de 2026).
 
 ## Decisiones del dueño (6 de diciembre de 2026)
 - **Orden de trabajo:** primero terminar la migración a Go (resto de G7 y G8, retirar Python); después, la reestructuración total de la web con sesión (más intuitiva, simple y completa) se hace una sola vez y solo en Go. Mientras tanto se estudian los libros y se prepara el diseño para su aprobación.

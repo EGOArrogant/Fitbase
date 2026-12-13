@@ -2,6 +2,57 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 13 de diciembre de 2026 (noche, 3): purga de versiones y nueva dirección de diseño
+**Purga:**
+- El repositorio tenía 93 paquetes zip en `versiones/` (620 MB). Se retiraron todos menos el más reciente (2.95.0).
+- Las computadoras con FitBase no se ven afectadas: `version.json` apunta solo al paquete nuevo y a los programas de `binarios/`.
+- Las versiones pasadas siguen en el historial de git; no se borró historia.
+- Desde ahora, al publicar una versión nueva se retira la anterior. La regla quedó en `CLAUDE.md`.
+
+**Diseño:**
+- El dueño no aprobó ninguna de las 5 propuestas ni la 5B.
+- Pidió que la página se inspire en el macOS más reciente, en Apple Health y en otras apps de Apple, con transiciones suaves a 60 cuadros por segundo y los marcos de cada módulo bien ordenados.
+- Se prepara un prototipo navegable con diseño propio, sin copiar íconos, logotipos ni pantallas de Apple, para que lo apruebe antes de aplicarlo.
+
+## 13 de diciembre de 2026 (noche, 2): propuesta 5B minimalista
+- El dueño eligió la propuesta 5 (cuerpo al centro) como la más cercana y pidió algo más minimalista y visual, con un inicio que se entienda de entrada.
+- Se hizo la 5B:
+  - una silueta al centro con cuatro anillos delgados (entrenar, comer, agua y sueño);
+  - cuatro datos grandes alrededor y una sola acción principal;
+  - en computadora y celular, en modo oscuro y claro, además de los 8 módulos.
+
+## 13 de diciembre de 2026 (noche): 5 propuestas de rediseño en bocetos, esperando aprobación
+El dueño pidió menos texto y más imágenes: comida, vasos de agua y otros datos dibujados. También pidió un color fácil de recordar para cada módulo y submódulo, y 5 propuestas en bocetos que abarquen toda la página, en computadora y en celular, con ilustraciones muy detalladas.
+
+Entregado (lienzo de diseño privado del dueño):
+- **Propuesta 1 · Anillos (oscuro):** cada módulo abre con un anillo o dibujo grande y dos datos.
+- **Propuesta 2 · Tarjetas ilustradas (claro):** una tarjeta grande con dibujo sobre el color suave del módulo y tres tarjetas chicas.
+- **Propuesta 3 · Línea del día:** lo hecho, lo de ahora (en grande) y lo que sigue, en una línea.
+- **Propuesta 4 · Mosaico:** bloques de distintos tamaños; el principal va lleno de color.
+- **Propuesta 5 · Cuerpo al centro:** el dibujo principal al centro, rodeado de datos.
+- **Colores por módulo y submódulo:**
+
+  | Módulo | Color |
+  |---|---|
+  | Hoy | azul #2563EB |
+  | Entrenar | naranja #EA580C |
+  | Comer | verde #16A34A |
+  | Progreso | morado #9333EA |
+  | Yo | gris pizarra #64748B |
+  | Clientes | turquesa #0D9488 |
+  | Gimnasio | ámbar #D97706 |
+  | Administración | carmesí #BE123C |
+
+  - Los submódulos usan cuatro tonos del color de su módulo.
+  - Colores de apoyo: agua, sueño, proteína, carbohidratos, grasas y alerta.
+
+Cada propuesta muestra los 8 módulos en computadora y en celular. Las ilustraciones son un componente reutilizable: anillo, vasos con agua, botella, plato con comida, receta, luna, pesa, cuerpo, barras, línea, lista, dinero, tabla, trofeo y escudo. Las cifras son datos de ejemplo.
+
+Siguiente paso:
+1. El dueño elige una propuesta (o una mezcla).
+2. Se aplica a FitBase por etapas, empezando por las páginas con más texto: Recetas, Dieta, Alimentos, Artículos y Diario.
+3. Cada etapa pasa el diagnóstico y la prueba de actualización.
+
 ## 13 de diciembre de 2026 (tarde): pedido del dueño sobre diseño, roles, nutriólogos y animación 3D
 El dueño señaló que las pestañas se cortaban (por ejemplo, «Feedback de clie…» en el modo profesional) y pidió cuatro cosas:
 - distribuir mejor cada módulo, con colores característicos por sección y por sus subventanas;
