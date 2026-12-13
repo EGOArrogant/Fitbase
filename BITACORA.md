@@ -2,6 +2,49 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 13 de diciembre de 2026 (tarde): pedido del dueño sobre diseño, roles, nutriólogos y animación 3D
+El dueño señaló que las pestañas se cortaban (por ejemplo, «Feedback de clie…» en el modo profesional) y pidió cuatro cosas:
+- distribuir mejor cada módulo, con colores característicos por sección y por sus subventanas;
+- mejorar la animación 3D, estudiando cómo se realiza cada ejercicio;
+- herramientas para nutriólogos que atiendan a más de 300 personas;
+- unificar la app para cliente, entrenador, dueño y un administrador con todo desbloqueado gratis.
+
+Plan por etapas:
+1. 2.92.0: navegación y colores.
+2. Roles unificados.
+3. Herramientas para muchos clientes.
+4. Animación 3D.
+
+### Versión 2.92.0: navegación sin cortes y un color por sección
+- **Pestañas que caben:**
+  - cada sección muestra sus 6 opciones más usadas y el resto va en un menú «Más»; la pestaña abierta siempre queda a la vista;
+  - antes había hasta 19 pestañas en una fila y se cortaban;
+  - se reordenaron por uso, por ejemplo en Comer: Mi plan, Registrar comida, Diario, Menú semanal, Recetas y Tabla de alimentos.
+- **Color característico por sección**, en modo claro y oscuro:
+
+  | Sección | Color |
+  |---|---|
+  | Hoy | azul |
+  | Entrenar | naranja |
+  | Comer | verde |
+  | Progreso | morado |
+  | Yo | gris pizarra |
+  | Profesional · Clientes | verde azulado |
+  | Profesional · Gimnasio | ámbar |
+
+  El color se ve en:
+  - la franja superior;
+  - el ícono de cada sección;
+  - la sección y la pestaña activas;
+  - el fondo de la barra de pestañas;
+  - el menú «Más»;
+  - la barra de abajo en el celular.
+- **Ruta «Sección › página»** arriba de cada título (por ejemplo, «COMER › Mi plan»), con el color y el ícono de la sección. Las pestañas también llevan ícono.
+- **Modo profesional en dos áreas:** «Clientes» (entrenador o nutriólogo) y «Gimnasio» (dueño o recepción), con un selector para quien tiene las dos. Cada una muestra solo sus pestañas.
+- **Pruebas:**
+  - Navegación: 390 de 390 (39 comprobaciones nuevas: color por sección, que las pestañas quepan a 1440 px, el menú «Más», la ruta y el cierre al tocar fuera).
+  - Gimnasio: 72. Hoy: 48.
+
 ## 13 de diciembre de 2026
 
 ### Versión 2.91.0: los 150 ejercicios ya tienen animación e ilustraciones
