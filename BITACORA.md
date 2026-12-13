@@ -2,6 +2,36 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 13 de diciembre de 2026 (tarde): versión 2.99.0, fases técnicas en 28 movimientos más
+La tarea programada pidió seguir con lo pendiente: pasar más ejercicios a fases técnicas en la animación 3D.
+
+**Corrección de un dato anterior:** en 2.98.0 se escribió que faltaban 136 ejercicios por pasar a fases. No era así: los 14 patrones con fases de la 2.95.0 ya cubrían 59 de los 150 ejercicios.
+
+**Lo que se hizo:**
+- Los 28 patrones de movimiento que solo iban en línea recta entre dos posiciones ahora tienen fases: bajada, pausa, subida y pausa, con la parte excéntrica más lenta que la concéntrica (ACSM 2009; NSCA, 4.ª ed., 2016; Schoenfeld y cols., 2015).
+  - Ejemplos: aperturas, fondos, face pull, remos en máquina y polea, extensiones y curls de pierna, abducción y aducción, talones, crunch en polea, elevación de piernas colgado y swing con kettlebell.
+  - En face pull, remos, crunch en polea, elevación de piernas y swing se ajustó también la posición intermedia, para que el codo, la cadera o el tronco sigan la trayectoria correcta.
+- **Cobertura:** de 59 a 95 de los 150 ejercicios con fases técnicas. Los 55 restantes siguen con dos posiciones:
+  - casi todos son cardio, planchas e isometría, estiramientos, yoga, pilates y liberación con rodillo, donde la técnica no depende de una bajada lenta y una subida;
+  - 10 son candidatos para la siguiente ronda: rueda abdominal, Pallof, cargada, remo y curl femoral en TRX, rotación externa, YTW, slam, wall ball y burpee.
+- La imagen de «Final» de cada ficha no cambia (es la misma posición), así que no hizo falta regenerar las 300 ilustraciones.
+- **Prueba de ilustraciones más estable:** la comprobación de que la animación avanza ahora toma varias capturas, porque las pausas técnicas podían hacer coincidir dos cuadros. El cambio a la pestaña «Video» se hace con un clic directo: con el render 3D por software, Playwright a veces creía que el lienzo tapaba el botón. Se revisó a mano que no se enciman.
+- **Revisión visual:** se tomaron tiras de cuadros de face pull, remo en polea baja, crunch en polea, fondos y swing. Las fases avanzan y no hay errores de JavaScript.
+- **Pruebas:**
+
+  | Prueba | Correctas |
+  |---|---|
+  | Ilustraciones | 44 (3 de 3 veces) |
+  | Entrenar | 21 |
+  | Gimnasio | 72 |
+  | Hoy | 48 |
+  | Diagnóstico | 30 pruebas, 0 fallas |
+
+**Lo que sigue:**
+1. Un video corto en bucle por ejercicio (MP4 o WebM, de 20 a 60 KB) con el estilo limpio. Con «reducir movimiento» se ven las dos imágenes fijas.
+2. Hacer más visuales la Guía de uso, Mi programa y Planes.
+3. Contenido verificado (recetas y artículos).
+
 ## 13 de diciembre de 2026 (mañana): versión 2.98.0, orden, revisión completa e ilustraciones limpias
 El dueño mandó capturas del panel de notificaciones recortado y de la barra lateral. Pidió:
 - revisar toda la página;
