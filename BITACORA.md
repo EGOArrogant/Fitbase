@@ -4,6 +4,32 @@ Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al ter
 
 ## 13 de diciembre de 2026
 
+### Versión 2.89.0: 41 recetas de proteína vegetal y con huevo (contenido #52)
+- **Qué incluye:** 41 recetas nuevas; el total sube de 312 a 353.
+  - 24 veganas con proteína vegetal: tempeh, tofu, edamame, soya texturizada, frijol de soya, lenteja, garbanzo, alubia, cáñamo y pepitas.
+  - 17 con huevo.
+  - Por tipo: desayuno, comida, cena, colación y post-entreno.
+  - Cada una trae medida casera, pasos y consejos con evidencia (seguridad de los alimentos, cómo combinar proteínas, absorción de hierro, sodio).
+- **Sin inventar valores:**
+  - Cada ingrediente usa el nombre exacto de un alimento de la base de FitBase, y sus macros por 100 g se toman de ahí (USDA FoodData Central).
+  - El script `scripts/recetas/construir_g.py` calcula los macros y las etiquetas. Se detiene si un ingrediente no existe en la base, si un nombre tiene dos valores distintos o si una etiqueta no corresponde.
+  - Las etiquetas «vegana», «sin gluten», «alta proteína» y «alta fibra» salen de las mismas reglas de alergias y dietas que usa la app.
+- **Correcciones encontradas al hacerlas:**
+  - **Tofu firme:** la base decía 15.6 g de proteína y 8.0 g de grasa. Se comprobó con la API de USDA (FDC 172475) y se corrigió a 17.3 g de proteína, 2.8 g de carbohidratos y 8.7 g de grasa.
+  - **Alérgenos:**
+    - la harina de garbanzo y el tahini (pasta de ajonjolí) ya no se marcan con gluten;
+    - la salsa de soya sí se marca con gluten, porque lleva trigo;
+    - el tempeh y el edamame cuentan como leguminosas en la dieta paleo;
+    - las hojas de amaranto (quintonil) ya no cuentan como cereal.
+    - Se corrigió en Python (`restricciones.py`) y en Go (`nutricion_base.go`).
+  - **Ids del diario:** los ingredientes de recetas que no estaban en los primeros archivos se agregaban a la lista ordenada de alimentos, y con ingredientes nuevos eso habría recorrido los ids que guarda el diario. Ahora los ingredientes tomados de la base no se duplican.
+    - Se comprobó que los 2,504 alimentos conservan el mismo id que en la 2.88.0; el único cambio es el tofu.
+- **Pendiente de revisar:** otros 8 ingredientes de las recetas anteriores tienen valores algo distintos a los de la base (arroz integral cocido, chayote, chile poblano, elote desgranado, jamón de pavo, queso panela, salsa verde y tostada horneada). No se cambiaron sin verificar contra USDA; las recetas nuevas no los usan.
+- **Pruebas:**
+  - Recetas (nueva, `qa/prueba_recetas.js`): 26 de 26.
+  - Diagnóstico: 30 pruebas, 0 fallas.
+  - Navegación: 351. Hoy: 48. Progreso: 21. Alimentos: 17. Comer: 14. Reglas: 23. IA: 19.
+
 ### Versión 2.88.0: ilustraciones anatómicas de los ejercicios (pedido del dueño)
 - **Qué pidió el dueño:** buscar en internet modelos o renders 3D, mostrar cómo se hace bien cada ejercicio y lograr un estilo parecido a las imágenes de IronFit (figura translúcida con los músculos trabajados resaltados), sin copiar su forma y sin la lista de músculos en una columna lateral.
 - **Búsqueda (resultado):**
