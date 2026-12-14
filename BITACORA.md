@@ -2,6 +2,50 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 14 de diciembre de 2026: versión 2.106.0, 20 artículos nuevos con evidencia verificada
+**Por qué:** era el siguiente pendiente de la tarea programada (contenido verificado, #52). El total de artículos sube de 280 a 300.
+
+**Por categoría:**
+
+| Categoría | Antes | Ahora |
+|---|---|---|
+| Salud y movimiento | 28 | 33 |
+| Recuperación y sueño | 11 | 15 |
+| Mujeres y etapas de vida | 10 | 13 |
+| Pérdida de grasa | 12 | 15 |
+| Suplementos | 22 | 25 |
+| Nutrición | 16 | 18 |
+
+**Temas:**
+- **Recuperación y sueño:** siestas para deportistas, masaje deportivo, cafeína y sueño (cuántas horas antes de dormir) y ropa de compresión.
+- **Mujeres y etapas de vida:** síndrome de ovario poliquístico, escapes de orina al entrenar y ejercicio en el embarazo para prevenir la diabetes gestacional y la preeclampsia.
+- **Pérdida de grasa:** por qué el ejercicio solo adelgaza menos de lo esperado (gasto «restringido»), comer más lento y bebidas azucaradas.
+- **Suplementos:** nitrato o jugo de betabel, colágeno y multivitamínicos.
+- **Salud y movimiento:**
+  - fuerza de agarre y mortalidad (estudio PURE);
+  - pesas y longevidad (30 a 60 minutos por semana);
+  - tiempo sentado;
+  - ejercicio para la depresión, con la Línea de la Vida 800 911 2000;
+  - dolor lumbar crónico (revisión Cochrane).
+- **Nutrición:** edulcorantes sin calorías y reducción de sal.
+
+**Cómo se verificó:**
+- Cada referencia se buscó en PubMed por autor y título exacto.
+- Se cotejaron automáticamente el primer autor, el año y el DOI o PMC de las 20 referencias: las 20 coinciden.
+- Las cifras de cada artículo salen del resumen oficial del estudio, y los textos son resúmenes propios.
+- Se indica cuando la evidencia es observacional o de certeza baja.
+- 11 referencias tienen texto completo gratuito en PubMed Central.
+
+**Pruebas:**
+- `prueba_articulos.js` revisa ahora los dos bloques (2.90 y 2.106): 15 correctas, 0 fallas. Los 40 artículos abren con sus secciones y referencias enlazadas.
+- Navegación: 464, sin fallas.
+
+**Pendiente:**
+- recetas nuevas;
+- verificar contra USDA los 8 ingredientes con valores distintos;
+- fases opcionales en 10 ejercicios;
+- el crunch en el suelo, si el dueño lo aprueba.
+
 ## 14 de diciembre de 2026: versión 2.105.0, técnica 3D corregida en máquinas y poleas
 **Por qué:** era el siguiente pendiente de la tarea programada. Se revisaron cuadro por cuadro los 30 ejercicios de máquina y polea que faltaban; los 5 restantes ya se habían corregido en la 2.102.
 
