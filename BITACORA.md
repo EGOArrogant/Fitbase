@@ -2,6 +2,62 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 14 de diciembre de 2026: versión 2.107.0, 30 recetas nuevas calculadas con la base y alergias a la leche corregidas
+**Por qué:** era el siguiente pendiente (recetas verificadas, #52). Faltaban recetas post-entreno (31), colaciones (48) y cenas (69), y casi no había pescado rico en omega-3 (2 con sardina y 11 con salmón). El total sube de 353 a 383 recetas.
+
+**Sobre los 8 ingredientes por verificar contra USDA:** ya se habían revisado después de la 2.89 (ver «Revisión de los 8 ingredientes»). No había errores, solo variantes del mismo alimento, y se decidió no mover las recetas anteriores. El recordatorio lo seguía marcando como pendiente por error; ya se quitó.
+
+**Las 30 recetas:**
+- **10 post-entreno:**
+  - licuados de plátano con avena, de fresa con requesón y de chocolate con cacahuate;
+  - yogur griego con mango;
+  - bowls de pollo, de salmón y de camarón con arroz integral;
+  - tacos de atún;
+  - camote con pavo;
+  - sándwich de huevo y pavo.
+- **8 colaciones:**
+  - jícama y pepino con requesón;
+  - cottage con piña;
+  - huevos cocidos;
+  - kéfir con frutos rojos y chía;
+  - barquitos de lechuga con atún;
+  - yogur con plátano y cacao;
+  - sardinas sobre galletas de arroz;
+  - yogur con manzana y nuez.
+- **12 cenas:**
+  - sardinas a la mexicana con nopales;
+  - salmón al horno;
+  - ensalada de tilapia y tacos de pescado al chipotle;
+  - caldo tlalpeño ligero;
+  - omelette de champiñones;
+  - ensalada de atún con garbanzo;
+  - fajitas de arrachera;
+  - calabacitas rellenas de pavo;
+  - sopa de lentejas (vegana);
+  - nopales con huevo y frijoles;
+  - atún sellado con jícama y mango.
+- **En total:** 13 vegetarianas (1 vegana), 17 con carne o pescado y 4 con pescado rico en omega-3.
+
+**Sin inventar valores:**
+- `scripts/recetas/construir_h.py` es una copia del constructor de la 2.89 que acepta carne y pescado.
+- Cada ingrediente usa el nombre exacto de un alimento de la base y sus valores por 100 g.
+- El constructor se detiene si:
+  - un ingrediente no existe en la base;
+  - un nombre tiene dos valores distintos;
+  - un nombre de receta ya existe (pasó con 3, que se cambiaron por otras recetas);
+  - una etiqueta no corresponde.
+- «Vegana», «vegetariana», «sin gluten» y «omega-3» siempre se calculan con las mismas reglas de alergias y dietas de la app.
+
+**Error corregido en las reglas de alergias** (`restricciones.py`, que también usa Go):
+- La proteína **whey** y el **kéfir** no se detectaban como lácteos. Alguien con alergia a la leche no recibía el aviso al registrarlos, y una receta con whey podía salir como vegana.
+- El **colágeno** pasaba como apto para la dieta vegana; ahora cuenta como de origen animal.
+- Solo cambian esos 4 alimentos de la base.
+
+**Pruebas:**
+- `prueba_recetas.js` revisa ahora también este lote, la corrección de alérgenos y la ficha de las sardinas: 36 correctas, 0 fallas.
+- Alimentos: 17. Comer: 14. Reglas: 23. Navegación: 464. Hoy: 48. Todas sin fallas.
+- Los ids de los alimentos del diario no cambiaron.
+
 ## 14 de diciembre de 2026: versión 2.106.0, 20 artículos nuevos con evidencia verificada
 **Por qué:** era el siguiente pendiente de la tarea programada (contenido verificado, #52). El total de artículos sube de 280 a 300.
 
