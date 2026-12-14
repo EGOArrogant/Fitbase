@@ -2,6 +2,38 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 14 de diciembre de 2026: versión 2.105.0, técnica 3D corregida en máquinas y poleas
+**Por qué:** era el siguiente pendiente de la tarea programada. Se revisaron cuadro por cuadro los 30 ejercicios de máquina y polea que faltaban; los 5 restantes ya se habían corregido en la 2.102.
+
+**Lo que estaba mal y cómo quedó** (13 ejercicios):
+- **Press de pecho en máquina:** salía acostado sobre un banco y sin barra, agitando los brazos. Ahora está sentado con la espalda apoyada y empuja al frente a la altura del pecho; los brazos de la máquina acompañan.
+- **Press de hombro en máquina:** salía de pie y sin máquina. Ahora está sentado con respaldo alto y sube junto a la cara.
+- **Elevaciones laterales en máquina:** salía de pie. Ahora está sentado, con el pecho en el cojín y los codos flexionados.
+- **Elevaciones laterales en polea:** no tenía cable. Ahora tiene un cable por mano desde la polea baja.
+- **Curl en polea baja:** no tenía polea. Ahora la polea queda al frente y la barra sube con los codos pegados.
+- **Extensión de tríceps en polea:** la torre tapaba el movimiento. Ahora se ve de perfil, con el codo fijo.
+- **Extensión con cuerda sobre la cabeza:** ahora queda de espaldas a la polea, con el tronco inclinado y el cable.
+- **Sentadilla hack:** se veía como sentadilla libre con barra. Ahora tiene las guías del carro, la plataforma y el tronco menos inclinado.
+- **Sentadilla, zancada y elevación de talones en máquina Smith:** ahora tienen los rieles y la barra sobre la espalda; en la zancada la barra iba en las manos a la altura de la cadera.
+- **Prensa de piernas:** el cuerpo quedaba metido en una caja. Ahora está recostado a 45° y la plataforma sube y baja con los pies.
+
+**Sin cambios, porque ya estaban bien:**
+- press de banca e inclinado en Smith;
+- hip thrust en Smith;
+- jalones, remos, pull-over, face pull y deltoide posterior;
+- dominadas asistidas;
+- extensión de cuádriceps, curl femoral acostado y sentado;
+- elevación de talones sentado y de pie;
+- pallof press.
+
+**Revisión:**
+- Se regeneraron los videos (claro y oscuro), las imágenes anatómicas, las figuras y las miniaturas de los 14 ejercicios.
+- El tríceps con banda comparte la cámara nueva.
+- El visor 3D del navegador muestra los patrones nuevos sin errores.
+- Pruebas de ilustraciones (55), navegación (464) y Entrenar (21): sin fallas.
+
+**Pendiente:** el crunch abdominal en el suelo sigue esperando la aprobación del dueño.
+
 ## 14 de diciembre de 2026: versión 2.104.0, Guía de uso, Mi programa y Planes más visuales
 **Por qué:** era el primer pendiente de la tarea programada: estas tres páginas seguían siendo casi pura lista de texto en la computadora.
 
