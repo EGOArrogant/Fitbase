@@ -2,6 +2,28 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 14 de diciembre de 2026: versión 2.108.0, fases de movimiento en 10 ejercicios más
+**Por qué:** era el siguiente pendiente (opcional) de la tarea programada. Estos 10 movimientos pasaban directo de la pose inicial a la final, a velocidad pareja y sin pausas.
+
+**Qué cambió** (11 ejercicios, con el mismo criterio de ritmo de la 2.99: ACSM 2009 y NSCA):
+- **Core y TRX, con el regreso lento:**
+  - rueda abdominal: sale hacia afuera en 1.6 s;
+  - pallof press y pallof press con banda: sostienen 2 s con los brazos extendidos, que es el trabajo antirrotación;
+  - remo invertido y curl femoral en TRX;
+  - rotación externa con banda;
+  - Y-T-W en TRX.
+- **Balísticos, rápidos y sin pausa larga:**
+  - clean con kettlebell: primero extiende la cadera con los brazos largos y después lleva la pesa al pecho;
+  - slam: lanza en 0.4 s y recoge el balón sin prisa;
+  - wall ball;
+  - burpee: antes pasaba de la plancha a estar de pie «flotando»; ahora va de la plancha a la cuclilla con las manos junto a los pies, salta con los brazos arriba y regresa en orden inverso.
+
+**Revisión:**
+- Se regeneraron los videos (claro y oscuro) de los 11 ejercicios y se compararon tiras de cuadros antes y después.
+- Las imágenes fijas no cambian, porque el inicio y el final son los mismos.
+- El visor 3D del navegador no tiene errores.
+- Prueba de ilustraciones: 55 correctas, 0 fallas.
+
 ## 14 de diciembre de 2026: versión 2.107.0, 30 recetas nuevas calculadas con la base y alergias a la leche corregidas
 **Por qué:** era el siguiente pendiente (recetas verificadas, #52). Faltaban recetas post-entreno (31), colaciones (48) y cenas (69), y casi no había pescado rico en omega-3 (2 con sardina y 11 con salmón). El total sube de 353 a 383 recetas.
 
