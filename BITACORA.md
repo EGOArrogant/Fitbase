@@ -2,6 +2,37 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 14 de diciembre de 2026: versión 2.104.0, Guía de uso, Mi programa y Planes más visuales
+**Por qué:** era el primer pendiente de la tarea programada: estas tres páginas seguían siendo casi pura lista de texto en la computadora.
+
+**Guía de uso:**
+- cabecera de color con el botón «Repetir el recorrido guiado» a la vista;
+- cada apartado lleva su ícono, con el color de su sección de la barra lateral;
+- «Cómo usarlo» queda plegado: se ve primero para qué sirve y se abre el paso a paso solo si se necesita;
+- el buscador y los filtros funcionan igual que antes.
+
+**Mi programa:**
+- tira nueva **«Tu semana»**: una tarjeta por día con el día de la semana, el nombre, los músculos que trabaja y sus ejercicios, series y minutos; al tocarla baja a ese día;
+- cada ejercicio de la tabla muestra su miniatura (inicio y final del movimiento);
+- en la computadora la columna del ejercicio tiene ancho mínimo para que el nombre no se corte letra por letra; en el celular la tira se desliza de lado.
+
+**Planes:**
+- cada plan lleva su ícono (corazón para Gratis, estrella para Pro y grupo para Coach);
+- se ven los 5 beneficios principales y el resto se abre con «Ver todo lo que incluye»;
+- «¿En qué se diferencian?» pasó de filas de texto a tarjetas.
+
+**Corrección encontrada en la revisión:** en la tarjeta «Hoy toca» de la página de inicio, las series × repeticiones («3 × 6–8») salían en lila claro sobre fondo blanco. Solo se notaba en días de entrenamiento, por eso no había salido antes. Ahora son gris legible en los dos temas.
+
+**Revisión:**
+- 13 pruebas automáticas sin fallas:
+  - navegación 464; Hoy 48; gestión 31; gimnasio 72;
+  - Entrenar 21; Comer 14; Progreso 21; recetas 26;
+  - alimentos 17; artículos 13; reglas 23; IA 19; ilustraciones 55.
+- Revisor de diseño: 0 hallazgos en las 6 combinaciones, después de la corrección.
+- Apartados: 162 controles (cliente en computadora), 222 (cliente en celular) y 299 (profesional), sin hallazgos.
+- Enlaces: 882, 1192 y 641 revisados, sin problemas; 0 errores de JavaScript.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre (traducciones y datos del responsable legal).
+
 ## 13 de diciembre de 2026 (noche): versión 2.103.0, portada con la esencia de la primera, más minimalista y persuasiva
 **Lo que pidió el dueño:** le gustaba más la primera portada, porque atraía a la gente nueva y a la vez dejaba claro que también entrenamos a profesionales. Pidió mejorar el marketing y la persuasión, recalcar lo mejor de FitBase y hacerla más minimalista y actualizada, conservando la esencia de la primera.
 
