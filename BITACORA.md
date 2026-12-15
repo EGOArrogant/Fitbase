@@ -2,6 +2,36 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 15 de diciembre de 2026: versión 2.109.0, auditoría completa y 10 artículos de Ganar músculo
+**Auditoría completa** (pendiente desde la 2.104; corrida en martes, día de entrenamiento):
+- Revisor de diseño: 0 hallazgos en las 6 combinaciones (cliente y profesional, computadora y celular, claro y oscuro) y 0 errores de JavaScript.
+- Apartados: 162 controles (cliente en computadora), 222 (cliente en celular) y 299 (profesional), sin hallazgos. Los menús abren todos.
+- Enlaces: 933, 1263 y 691 revisados, sin problemas.
+- Las marcas de `/dieta`, `/marca`, `/coach/invitar` y la portada son las mismas que ya se revisaron y aceptaron: el celular blanco de la portada y sus tarjetas son parte del diseño.
+- **No hubo nada que corregir.**
+
+**10 artículos nuevos de Ganar músculo** (310 en total; esta categoría pasa de 17 a 27 artículos de investigación):
+- dejar de entrenar: qué se pierde y qué tan rápido (103 estudios);
+- memoria muscular: ciclos de 6 semanas con 3 de descanso igualaron al entrenamiento continuo;
+- drop sets: el mismo crecimiento en menos tiempo;
+- bandas elásticas: la misma fuerza que con máquinas y mancuernas;
+- restricción del flujo sanguíneo: músculo similar con cargas ligeras, con precauciones;
+- periodización: más fuerza, pero el mismo músculo;
+- conexión mente-músculo: 12.4 % frente a 6.9 % en el bíceps;
+- variar ejercicios con un plan, no al azar;
+- fase excéntrica: 10.0 % frente a 6.8 % de crecimiento;
+- respuesta individual: de -11 % a +30 % de músculo con el mismo programa.
+
+**Cómo se verificó:**
+- Cada referencia se buscó en PubMed por autor y título.
+- Se cotejaron automáticamente el autor, el año y el DOI o PMC de las 10: coinciden todas.
+- Las cifras salen del resumen oficial y se aclara cuando el estudio es pequeño o no es concluyente.
+- Las funciones de la app que citan los artículos (Pausar un periodo, filtro de banda elástica en Ejercicios, Progreso, Mi programa) existen.
+
+**Pruebas:**
+- `prueba_articulos.js` revisa ahora los bloques 4, 5 y 6: 16 correctas, 0 fallas. Los 50 artículos abren.
+- Navegación: 464, sin fallas.
+
 ## 14 de diciembre de 2026: versión 2.108.0, fases de movimiento en 10 ejercicios más
 **Por qué:** era el siguiente pendiente (opcional) de la tarea programada. Estos 10 movimientos pasaban directo de la pose inicial a la final, a velocidad pareja y sin pausas.
 
