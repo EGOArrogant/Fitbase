@@ -2,6 +2,41 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 19 de diciembre de 2026: versión 2.111.0, revisión sistemática de alérgenos en toda la base
+**Por qué:** en la 2.107 y la 2.110 aparecieron alimentos que no avisaban su alérgeno (whey y kéfir; 15 pescados). En lugar de corregirlos uno a uno, se revisó toda la base (1,406 alimentos) para los 7 alérgenos restantes.
+
+**Cómo se hizo:**
+1. Para cada alérgeno se buscaron, con una lista amplia de palabras, los alimentos que por su nombre deberían avisar y no avisaban.
+2. Cada candidato se revisó a mano.
+   - Los tamales, gorditas, sopes, chilaquiles y enchiladas son de maíz: **no** se marcan con gluten.
+   - Los fideos de arroz, la galleta de arroz y la harina de maíz tampoco.
+   - La leche de coco no es lácteo.
+   - La barra de proteína y la proteína vegetal en polvo varían según la marca, así que no se marcaron.
+3. Se agregaron las palabras que faltaban y se revisaron, una por una, todas las coincidencias nuevas.
+
+**Lo que ahora avisa** (127 avisos nuevos en 110 alimentos):
+- **Gluten:** cerveza (también la sin alcohol, que es de malta), granola y barras de granola, corn flakes (llevan malta de cebada), croissant, tortas, hamburguesas, pizza, hot dog, burritos, nuggets, donas, bagels, panqués, pasteles, pays, waffles, bísquets, pretzels, sopa de fideo, fideos de huevo y soba, y milanesas.
+- **Huevo:** pasteles, panqués, hot cakes, waffles, conchas, rompope, donas de pastel y galletas con chispas, de avena y de azúcar.
+- **Lácteos:** leche semidescremada y deslactosada (sin lactosa, pero sigue siendo proteína de leche), condensada, evaporada, de cabra y de oveja; leche con chocolate; cajeta; caseína; helado; arroz con leche y galletas de leche.
+- **Cacahuate, frutos secos y ajonjolí:** mole poblano. **Ajonjolí:** hummus (lleva tahini). **Frutos secos:** castañas y piñón.
+- **Mariscos:** caracol.
+
+**Falsos positivos corregidos:**
+- «Caracol (concha) asado» salía con gluten (y con la lista nueva habría salido con huevo) por la palabra «concha». Ahora se busca «concha (pan» y el caracol cuenta como marisco.
+
+**Recetas con etiquetas equivocadas:**
+- «Yogur griego con mango y granola» (2.107) decía «sin gluten»: la granola no se detectaba. Se reconstruyó el lote.
+- «Pasta con tofu en salsa de pesto de espinaca» decía «vegana», pero todas las pastas llevan queso panela (error que ya existía). Ahora es vegetariana. No se cambiaron sus ingredientes.
+- Revisadas las 408 recetas: ninguna tiene ya etiquetas que contradigan sus alérgenos.
+
+**Pruebas:**
+- `prueba_recetas.js` agrega 4 comprobaciones: 48 correctas, 0 fallas.
+  - todas las recetas tienen etiquetas coherentes;
+  - 16 alimentos que deben avisar, avisan;
+  - 9 que no deben avisar, no avisan;
+  - Go recibe las listas nuevas.
+- Alimentos: 17. Comer: 14. Reglas: 23. Hoy: 48. Navegación: 464. Todas sin fallas.
+
 ## 19 de diciembre de 2026: versión 2.110.0, 25 recetas con pescado y desayunos, alergia al pescado corregida y auditoría en día de descanso
 **Nota:** la sesión estuvo detenida del 15 al 19 de diciembre, y el recordatorio se acumuló 22 veces sin que nadie trabajara. Se retomó donde había quedado.
 
