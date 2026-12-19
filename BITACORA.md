@@ -2,6 +2,62 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 19 de diciembre de 2026: versión 2.110.0, 25 recetas con pescado y desayunos, alergia al pescado corregida y auditoría en día de descanso
+**Nota:** la sesión estuvo detenida del 15 al 19 de diciembre, y el recordatorio se acumuló 22 veces sin que nadie trabajara. Se retomó donde había quedado.
+
+**Auditoría completa en día de descanso** (sábado; la del 15 fue en día de entrenamiento):
+- Revisor de diseño: 0 hallazgos en las 6 combinaciones y 0 errores de JavaScript.
+- Apartados: 162, 222 y 299 controles, sin hallazgos.
+- Enlaces: 941, 1281 y 701 revisados, sin problemas.
+- Solo aparecen las marcas ya aceptadas. **No hubo nada que corregir.**
+
+**25 recetas nuevas** (408 en total):
+- **12 desayunos:**
+  - huevos con salmón ahumado;
+  - avena con plátano, chía y nuez;
+  - molletes integrales;
+  - parfait de yogur;
+  - hot cakes de avena y claras;
+  - sándwich de atún en pan pita;
+  - burrito de huevo y frijol;
+  - licuado verde;
+  - pan de centeno con requesón y huevo;
+  - huevos a la mexicana con atún;
+  - cottage con frutos rojos;
+  - quesadillas de flor de calabaza.
+- **13 comidas con pescado y mariscos:**
+  - huachinango a la veracruzana y huachinango empapelado;
+  - robalo al mojo de ajo;
+  - trucha con quinoa;
+  - pasta integral con atún;
+  - ensalada de pulpo;
+  - bacalao con garbanzos;
+  - salmón con arroz integral;
+  - tacos gobernador ligeros;
+  - ceviche de camarón cocido;
+  - sopa de mariscos;
+  - hamburguesas de atún;
+  - ensalada de sardina con alubias.
+- Hecho con `scripts/recetas/construir_i.py`: valores de la base y etiquetas calculadas, igual que en la 2.107. Una receta repetida («Tilapia empapelada con verduras») se cambió por huachinango empapelado.
+- Consejos de seguridad incluidos:
+  - salmón ahumado y listeria en el embarazo;
+  - ceviche solo con camarón ya cocido;
+  - desalar el bacalao seco;
+  - alergia a mariscos.
+
+**Error corregido en las alergias** (`restricciones.py`, que también usa Go):
+- Al armar las recetas, el huachinango y el robalo salieron como «veganos».
+- Al revisar toda la base, 15 pescados y 4 mariscos no se detectaban, así que alguien con alergia al pescado o a los mariscos no recibía aviso:
+  - pescados: huachinango, robalo, abadejo, bagre, carpa, dorado (mahi-mahi), eglefino, esturión, lenguado, macarela, mero, pez espada, sierra, anchoa y arenque;
+  - mariscos: acocil, langostino, almeja y callo de hacha.
+- Se agregaron y ahora cambian exactamente esos 22 alimentos de la base.
+- Para el dorado se usa «mahi», para que el «taco dorado» no se marque como pescado. El romero tampoco se marca, porque la búsqueda es por palabra completa.
+- Ninguna receta anterior estaba afectada.
+
+**Pruebas:**
+- `prueba_recetas.js` revisa ahora también este lote y los pescados nuevos: 44 correctas, 0 fallas.
+- Alimentos: 17. Comer: 14. Reglas: 23. Hoy (en día de descanso): 48. Navegación: 464. Todas sin fallas.
+
 ## 15 de diciembre de 2026: versión 2.109.0, auditoría completa y 10 artículos de Ganar músculo
 **Auditoría completa** (pendiente desde la 2.104; corrida en martes, día de entrenamiento):
 - Revisor de diseño: 0 hallazgos en las 6 combinaciones (cliente y profesional, computadora y celular, claro y oscuro) y 0 errores de JavaScript.
