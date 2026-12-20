@@ -2,6 +2,40 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 20 de diciembre de 2026: versión 2.113.0, 10 artículos de nutrición, mujeres y recuperación
+**Por qué:** contenido continuo (#52) en las categorías con menos investigación. El total sube de 310 a 320 artículos.
+
+| Categoría | Antes | Ahora |
+|---|---|---|
+| Nutrición | 18 | 22 |
+| Mujeres y etapas de vida | 13 | 16 |
+| Recuperación y sueño | 15 | 18 |
+
+**Temas:**
+- **Nutrición:**
+  - un puñado de nueces al día (20 estudios);
+  - frutas y verduras: el beneficio sigue hasta 800 g al día (95 estudios);
+  - carne procesada y cáncer de colon (50 g diarios, 18 % más riesgo);
+  - dieta mediterránea y el ensayo PREDIMED. Se aclara que es la versión corregida de 2018, después de retirar el artículo de 2013.
+- **Mujeres:**
+  - bajar de peso después del parto: dieta con ejercicio, sin afectar la lactancia;
+  - ejercicio y depresión posparto, con la Línea de la Vida 800 911 2000;
+  - cólicos menstruales: el ejercicio los reduce unos 25 puntos de 100.
+- **Recuperación:**
+  - estirar no quita el dolor muscular del día siguiente (Cochrane);
+  - qué técnicas de recuperación funcionan (99 estudios: el masaje es la más eficaz);
+  - el ejercicio ayuda a dormir mejor (66 estudios).
+
+**Cómo se verificó:**
+- Cada referencia se buscó en PubMed por autor y título, y se cotejaron autor, año y DOI o PMC: coinciden las 10.
+- Los coautores citados por nombre (Amorim Adegboye y Linne; Herbert, de Noronha y Kamper) se comprobaron en PubMed.
+- Las cifras salen del resumen oficial, y se aclara cuando la evidencia es observacional o de calidad baja.
+- Los consejos que mencionan la app apuntan a funciones que existen: el sondeo para elegir la dieta, Progreso, Hoy → Sueño y el aviso de alergias del Diario.
+
+**Pruebas:**
+- `prueba_articulos.js` revisa ahora 4 bloques: 17 correctas, 0 fallas. Los 60 artículos abren.
+- Navegación: 464, sin fallas.
+
 ## 20 de diciembre de 2026: versión 2.112.0, grupos de dieta revisados en toda la base y paridad Go–Python
 **Por qué:** después de los alérgenos (2.111), se revisaron igual los grupos que usan los tipos de dieta.
 - **Carne:** vegetariana y pescetariana.
