@@ -2,6 +2,31 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 20 de diciembre de 2026: versión 2.116.0, el menú y el plan del día respetan todo el perfil
+**Por qué:** con tres lotes nuevos de recetas (2.107, 2.110 y 2.114) y las reglas de alergias y dietas revisadas, había que comprobar que el menú semanal y el plan del día no propusieran nada que choque con el perfil.
+
+**Lo que se encontró y se corrigió:**
+- Las recetas, los acompañamientos («+ tortilla», «+ plátano») y el complemento de proteína ya respetaban la dieta y las alergias.
+- Pero el **complemento de proteína** («Para completar, agrega…») usaba una lista fija con un solo alérgeno por alimento y no revisaba los «otros alimentos que no puedes comer».
+  - Ejemplo: alguien con alergia al huevo que anotó que no come pollo recibía la sugerencia de «Pechuga de pollo».
+  - Ahora el complemento pasa también por la misma revisión completa que el resto (`revisarAlimento` en Go y `revisar_alimento` en Python).
+  - En ese mismo perfil ya sugiere yogur griego.
+
+**Prueba nueva** `qa/prueba_menu_dietas.js`:
+- Con 5 perfiles, abre el plan del día (3 variantes) y el menú semanal (2 variantes).
+  - vegano;
+  - sin gluten;
+  - con alergia a pescado y mariscos;
+  - vegetariano sin lácteos ni huevo;
+  - sin huevo y sin pollo ni atún.
+- Revisa cada receta y cada extra contra la dieta, las alergias y los alimentos a evitar.
+- Resultado: entre 30 y 63 recetas por perfil, ningún choque.
+- Los menús usan 11 recetas de los lotes nuevos.
+
+**Pruebas:**
+- Menú y dietas: 12 correctas, 0 fallas.
+- Comer: 14. Hoy: 48. Recetas: 55. Navegación: 464. Todas sin fallas.
+
 ## 20 de diciembre de 2026: versión 2.115.0, auditoría completa y 10 artículos de salud y suplementos
 **Auditoría completa** (domingo, día de descanso; desde la 2.110 iban 4 versiones):
 - Revisor de diseño: 0 hallazgos en las 6 combinaciones y 0 errores de JavaScript.
