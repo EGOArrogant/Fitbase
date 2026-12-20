@@ -2,6 +2,36 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 20 de diciembre de 2026: versión 2.115.0, auditoría completa y 10 artículos de salud y suplementos
+**Auditoría completa** (domingo, día de descanso; desde la 2.110 iban 4 versiones):
+- Revisor de diseño: 0 hallazgos en las 6 combinaciones y 0 errores de JavaScript.
+- Apartados: 162, 222 y 299 controles, sin hallazgos.
+- Enlaces: 999, 1349 y 758 revisados, sin problemas.
+- Solo aparecen las marcas ya aceptadas. **No hubo nada que corregir.**
+
+**10 artículos nuevos** (330 en total):
+- **Salud y movimiento (33 → 39):**
+  - presión alta: el ejercicio isométrico la bajó más que los demás tipos (−8.2/−4.0 mmHg; 270 ensayos);
+  - ejercicio para la ansiedad y el estrés (97 revisiones), con la Línea de la Vida;
+  - memoria después de los 50 (sesiones de 45–60 minutos);
+  - prevenir caídas después de los 60: 23 % menos caídas, con evidencia de alta certeza (Cochrane);
+  - condición física: cada MET extra se asoció con 13 % menos mortalidad;
+  - artrosis de rodilla: 12 puntos menos de dolor de 100.
+- **Suplementos (25 → 29):**
+  - melatonina: efecto pequeño, de unos 7–8 minutos;
+  - vitamina C: no previene resfriados en la población general, pero en ejercicio extremo los redujo a la mitad;
+  - creatina y memoria: posible ayuda, sobre todo en vegetarianos;
+  - vitamina D sola no previene fracturas; con calcio, un poco.
+
+**Cómo se verificó:**
+- Las 10 referencias se buscaron en PubMed y coinciden en autor, año y DOI o PMC. También se comprobó el coautor citado por nombre (Hemilä y Chalker).
+- Un consejo mencionaba una «guía de adultos mayores» que la app no tiene; se cambió por uno que no depende de ella.
+- El artículo «Condición física…» habría quedado como guía por empezar con «condicion-». Se le dio un identificador propio para que cuente como investigación.
+
+**Pruebas:**
+- `prueba_articulos.js` revisa ahora 5 bloques: 18 correctas, 0 fallas. Los 70 artículos abren.
+- Navegación: 464, sin fallas.
+
 ## 20 de diciembre de 2026: versión 2.114.0, 22 recetas vegetarianas y veganas con más proteína
 **Por qué:** había pocas cenas vegetarianas (34) y apenas 4 desayunos veganos. El total sube de 408 a 430 recetas.
 
