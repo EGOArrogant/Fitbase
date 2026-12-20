@@ -2,6 +2,44 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 20 de diciembre de 2026: versión 2.112.0, grupos de dieta revisados en toda la base y paridad Go–Python
+**Por qué:** después de los alérgenos (2.111), se revisaron igual los grupos que usan los tipos de dieta.
+- **Carne:** vegetariana y pescetariana.
+- **Cerdo:** sin cerdo.
+- **Cereales:** keto y paleo.
+- **Legumbres:** paleo.
+- **Miel:** vegana.
+
+**Lo que se corrigió** (167 alimentos):
+- **Carne que no se detectaba**, así que una persona vegetariana la podía recibir en su menú:
+  - borrego, cabrito, conejo, venado, jabalí, bisonte, ternera, codorniz, pato, gallina, picaña, rib eye y roast beef;
+  - cochinita, longaniza, kielbasa, pepperoni, queso de puerco, chicharrón, pozole, menudo y panza;
+  - tacos al pastor, de suadero, de carnitas y de barbacoa, tinga, hamburguesas, hot dog y milanesa de ternera;
+  - grenetina y gelatina, que son de origen animal.
+  - El chicharrón y las carnitas estaban en «cerdo», pero no en «carne».
+- **Cerdo:** jamón de cerdo (el de pavo no), pastor, cochinita, longaniza, kielbasa, pepperoni, queso de puerco y pozole.
+- **Cereales** (para keto y paleo): tamales, tacos, quesadillas, gorditas, sopes, chilaquiles, enchiladas, pozole, esquite, totopos, nachos, cuscús, bulgur, cebada, mijo, sorgo, trigo, cerveza, granola, pizza y pan dulce.
+- **Legumbres:** hummus y miso.
+- **Pescado:** halibut, lisa y rocote (también como alérgeno).
+- **Excepciones nuevas** (en Python y en Go):
+  - el queso de puerco no es lácteo;
+  - el «Pan para hamburguesa o hot dog» no lleva carne.
+
+**Lo que no se cambió a propósito:**
+- Los ejotes: la mayoría de las guías paleo los permiten.
+- El jarabe de maple: no es miel.
+- El maíz pozolero: «pozole» se busca como palabra completa.
+- Los huevos de pato y de codorniz no cuentan como carne.
+
+**Prueba nueva de paridad Go–Python:**
+- Go tiene su propia copia de las excepciones, así que se agregó `servidor_go/restricciones_paridad_test.go` con `qa/paridad_restricciones.py`.
+- Comparan alimento por alimento los alérgenos y grupos de Go y Python en toda la base (1,451 alimentos e ingredientes): todos iguales.
+- Se comprobó que la prueba falla si hay una diferencia.
+
+**Pruebas:**
+- Recetas: 49 correctas, 0 fallas (nueva comprobación de grupos de dieta). Las 408 recetas siguen con etiquetas coherentes.
+- Alimentos: 17. Comer: 14. Reglas: 23. Hoy: 48. Navegación: 464. Todas sin fallas.
+
 ## 19 de diciembre de 2026: versión 2.111.0, revisión sistemática de alérgenos en toda la base
 **Por qué:** en la 2.107 y la 2.110 aparecieron alimentos que no avisaban su alérgeno (whey y kéfir; 15 pescados). En lugar de corregirlos uno a uno, se revisó toda la base (1,406 alimentos) para los 7 alérgenos restantes.
 
