@@ -2,6 +2,52 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 20 de diciembre de 2026: versión 2.114.0, 22 recetas vegetarianas y veganas con más proteína
+**Por qué:** había pocas cenas vegetarianas (34) y apenas 4 desayunos veganos. El total sube de 408 a 430 recetas.
+
+**Las 22 recetas** (todas vegetarianas; 13 veganas):
+- **6 desayunos veganos:**
+  - tofu revuelto a la mexicana;
+  - avena de soya con proteína y moras;
+  - molletes de frijol con aguacate y cáñamo;
+  - licuado de soya, plátano y cacahuate;
+  - tacos de soya texturizada;
+  - pan pita con hummus y tofu.
+- **6 colaciones:**
+  - edamame con pepitas;
+  - hummus con jícama;
+  - garbanzos crujientes;
+  - cottage con pepino;
+  - yogur con cáñamo;
+  - panela light con jitomate.
+- **10 cenas:**
+  - tacos de soya al chipotle;
+  - picadillo de lenteja;
+  - tofu con brócoli y arroz integral;
+  - tempeh con nopales;
+  - hamburguesas de frijol y avena;
+  - omelette de claras con nopales;
+  - quesadillas de champiñón y panela;
+  - calabacitas a la mexicana con huevo;
+  - ensalada de lentejas con panela;
+  - sopa de alubias con tofu.
+
+**Cómo se hizo:**
+- Con `scripts/recetas/construir_j.py` (lote 2.114.0): valores de la base y etiquetas calculadas con las reglas revisadas en la 2.111 y la 2.112.
+- La mayoría pasa de 20 g de proteína por porción.
+- Consejos con evidencia:
+  - vitamina B12 para quien sigue una dieta vegana;
+  - tofu con sulfato de calcio;
+  - vitamina C para absorber hierro;
+  - leguminosa más cereal para completar aminoácidos;
+  - avisos de soya, ajonjolí y gluten.
+- La prueba nueva detectó que solo 4 recetas veganas recordaban la B12. Se agregó el recordatorio a 2 más.
+
+**Pruebas:**
+- Recetas: 55 correctas, 0 fallas.
+- Alimentos: 17. Comer: 14. Hoy: 48. Navegación: 464.
+- Paridad Go–Python: 1,451 alimentos iguales.
+
 ## 20 de diciembre de 2026: versión 2.113.0, 10 artículos de nutrición, mujeres y recuperación
 **Por qué:** contenido continuo (#52) en las categorías con menos investigación. El total sube de 310 a 320 artículos.
 
