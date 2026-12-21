@@ -2,6 +2,93 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 21 de diciembre de 2026: versión 2.121.0, 20 comidas y cenas nuevas (450 recetas) y el mole avisa gluten
+
+### Entorno reconstruido (contenedor nuevo)
+**Qué pasó:** la sesión pasó a un contenedor nuevo y se perdieron los archivos que no estaban en GitHub:
+- la carpeta de trabajo;
+- la base de pruebas;
+- la herramienta de PubMed;
+- dos scripts de la auditoría completa.
+
+Con la aprobación del dueño, se reconstruyó todo desde el zip publicado de la 2.120.0.
+
+**Cómo se verificó:**
+- El `nucleo.json` regenerado es idéntico byte por byte al publicado.
+- Las 16 pruebas dieron exactamente los mismos resultados que antes, sin fallas.
+- Navegación necesitó que la cuenta coach volviera a ser administradora, como en la base anterior.
+
+**Para que no vuelva a pasar**, dos herramientas quedan dentro del proyecto:
+- `qa/crear_base_pruebas.py`: crea la base de pruebas con los usuarios demo y la cuenta coach como administradora.
+- `scripts/articulos/buscar_pubmed.py`: busca referencias en PubMed (antes era un script suelto).
+
+Los dos scripts de la auditoría visual y de apartados se reharán antes de la próxima auditoría completa (hacia la 2.125). El revisor de diseño sí está en el proyecto (`qa/revisor_web.js`).
+
+### 20 recetas nuevas (lote 2.121.0, total 450)
+Son comidas y cenas mexicanas de casa, que es lo que más usa el menú. Hay 4 vegetarianas (una vegana) y todas evitan repetir platillos existentes.
+- **11 comidas:**
+  - pimientos rellenos de pollo y elote;
+  - pechuga con mole y arroz;
+  - bistec en salsa verde con nopales y frijoles;
+  - albóndigas de res en chipotle;
+  - salpicón de res;
+  - enchiladas verdes al horno;
+  - arroz con pollo en una olla;
+  - camarones a la diabla;
+  - lomo al chipotle con papa y ejotes;
+  - pescado empanizado con avena al horno;
+  - tortitas de coliflor en caldillo.
+- **9 cenas:**
+  - chayotes rellenos de pollo;
+  - crema de brócoli con pollo;
+  - tortitas de atún con ensalada de nopal;
+  - molletes con pico de gallo;
+  - huevos ahogados en salsa verde;
+  - coliflor con camarón;
+  - berenjena rellena;
+  - tacos de hongos y nopales (vegana);
+  - salmón con pico de mango.
+
+**Cómo se construyeron:** con `scripts/recetas/construir_k.py` y los valores de la base de alimentos.
+- Comidas: de 408 a 583 kcal. Cenas: de 254 a 380 kcal.
+- El constructor se detuvo dos veces por valores en conflicto, y se cambió el ingrediente en lugar de mezclar valores:
+  - «Chile poblano» vale 40 kcal por 100 g en recetas anteriores y 25 en la base;
+  - «Tostada horneada» tiene 13 g de grasa en recetas y 4 g en la base.
+- **Pendiente:** decidir cuál valor es el correcto en esos dos alimentos y unificarlos.
+
+### El mole avisa gluten
+**Qué se encontró:** al construir la receta con mole, el mole poblano salía «sin gluten». El mole poblano y el negro llevan pan o galletas de trigo, y los comerciales suelen llevar harina de trigo. Además, «enmoladas» no se reconocía.
+
+**Qué se hizo:** «mole poblano», «mole negro» y «enmolada» se agregan a gluten, y «enmolada» también a cacahuate, frutos secos y ajonjolí.
+- La receta con mole ya no se marca sin gluten.
+- El Diario avisa al registrar mole a quien evita el gluten.
+- La paridad Go–Python sigue correcta (1451 alimentos).
+
+### Pruebas
+| Prueba | Resultado |
+|---|---|
+| Recetas, con la sección nueva del lote y del mole | 62/0 |
+| Navegación | 464/0 |
+| Gimnasio | 72/0 |
+| Ilustraciones | 55/0 |
+| Hoy | 48/0 |
+| Gestión | 31/0 |
+| Reglas | 23/0 |
+| Entrenar | 21/0 |
+| Progreso | 21/0 |
+| IA | 19/0 |
+| Artículos | 19/0 |
+| Alimentos | 17/0 |
+| Comer | 14/0 |
+| Menú y dietas | 12/0 |
+| Rechazos | 12/0 |
+| Diario | 8/0 |
+
+**Lo que sigue:**
+- artículos de Ganar músculo;
+- unificar los valores del chile poblano y la tostada horneada;
+- rehacer los scripts de auditoría antes de la 2.125.
+
 ## 21 de diciembre de 2026: versión 2.120.0, auditoría completa sin hallazgos
 
 **Por qué:** desde la auditoría del 20 de diciembre (2.115.0) hubo 4 versiones con cambios en el Diario, Favoritos, el menú, las restricciones y los artículos.
