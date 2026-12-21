@@ -2,6 +2,28 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 21 de diciembre de 2026: versión 2.120.0, auditoría completa sin hallazgos
+
+**Por qué:** desde la auditoría del 20 de diciembre (2.115.0) hubo 4 versiones con cambios en el Diario, Favoritos, el menú, las restricciones y los artículos.
+
+**Qué se revisó (etiqueta r2120):**
+| Revisión | Alcance | Resultado |
+|---|---|---|
+| Revisor de diseño | Cliente en computadora y celular, claro y oscuro (60 páginas cada una); profesional en computadora oscuro y celular claro (88 páginas cada una) | 0 hallazgos, 0 errores de JavaScript |
+| Auditoría visual | Cliente, profesional y páginas públicas | Enlaces: 1016, 1386 y 778 revisados, 0 con problema; 0 errores de JavaScript |
+| Apartados | Cliente en computadora (162 controles) y celular (222); profesional en computadora (299) | 0 hallazgos; los menús de 14 y 17 enlaces abren bien |
+
+**Marcas aceptadas:** se compararon página por página con la auditoría del 20 de diciembre y son idénticas.
+- `/alimentos`: los 20 iconos se ven igual en claro y oscuro, a propósito.
+- `/dieta`: 4 tablas blancas en oscuro, que imitan papel para imprimir.
+- `/coach/invitar` y `/marca`: vistas previas con los colores del entrenador.
+- `/admin`: 1 marca.
+- La portada (`/`).
+
+**Resultado:** no hubo nada que corregir. Esta versión solo registra el informe y pasa el diagnóstico y la prueba de actualización como cualquier otra.
+
+**Lo que sigue:** más recetas de comida (lote 2.121.0) o artículos de Ganar músculo. La próxima auditoría completa será hacia la 2.125.
+
 ## 21 de diciembre de 2026: versión 2.119.0, 10 artículos de pérdida de grasa (340 en total)
 
 **Qué se hizo:** nuevo bloque `data/articulos_inv8.py` con 10 artículos de **Pérdida de grasa**, la categoría con menos contenido. Pasa de 15 a 25 artículos.
