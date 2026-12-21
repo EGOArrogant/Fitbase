@@ -2,6 +2,29 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 21 de diciembre de 2026: versión 2.118.0, lo que no comes ya no aparece en tu lista del súper
+
+**Qué se revisó:** si Favoritos y la lista del súper muestran los avisos de alergia y dieta.
+- Favoritos ya avisaba bien (recetas y alimentos).
+- La lista del súper sale de recetas que ya respetan el perfil, más los complementos revisados en la 2.116.0.
+
+**Qué se encontró (dos huecos):**
+1. Los alimentos que la persona anota en el sondeo de hábitos que **no come** («rechazados») se quitaban de las recetas, pero no de los complementos de proteína ni de los acompañamientos. Por eso podían aparecer en el plan del día, en el menú semanal y en su lista de compras. Tampoco había aviso en el Diario ni en Favoritos. Ejemplo real de la prueba: con «claras» como rechazado, el menú seguía proponiendo «Claras de huevo» para completar la proteína.
+2. Lo que la persona escribe se buscaba tal cual: «claras» no encontraba «Clara de huevo», «camarones» no encontraba «Camarón» y «nueces» no encontraba «Nuez». Esto importa más en «otros alimentos que no puedes comer», que se tratan como alergia.
+
+**Qué se hizo:**
+- La revisión de alimentos (Python `revisar_alimento` y Go `revisarAlimento`) agrega un tercer tipo de aviso, «gusto»: «Lleva claras: indicaste que no lo comes.».
+  - Con eso, el menú y el plan del día descartan esos complementos y acompañamientos, y la lista del súper ya no los incluye.
+  - El Diario y Favoritos avisan, con color de precaución, no de alergia.
+- Nueva función `variantes()` en Python y Go: lo escrito también se busca en singular («claras» → «clara», «nueces» → «nuez», «camarones» → «camaron»). Se usa en alergias por nombre («otros alimentos») y rechazados, tanto en recetas como en alimentos. Los alérgenos y grupos de la base no cambian.
+
+**Pruebas:**
+- Nueva `qa/prueba_rechazos.js` (12 revisiones). Arma el plan del día y el menú semanal sin rechazos, elige alimentos que de verdad aparecen (claras, pimiento, frijol), los marca como rechazados y comprueba que salen de la lista de compras y de los complementos. También revisa los avisos del Diario y de Favoritos, los plurales y la vuelta a la normalidad.
+- Nueva prueba de Go `TestVariantes`, con la misma tabla que Python. La paridad de restricciones sigue correcta (1451 alimentos).
+- Sin cambios en las demás: Diario 8/0, menú y dietas 12/0, recetas 55/0, comer 14/0, alimentos 17/0, hoy 48/0, reglas 23/0, IA 19/0, navegación 464/0.
+
+**Lo que sigue:** contenido (recetas del lote 2.118.0 o artículos de Pérdida de grasa y Ganar músculo) y la auditoría completa hacia la 2.120.
+
 ## 21 de diciembre de 2026: versión 2.117.0, el Diario avisa alergias y dieta
 
 **Qué se encontró:** en el registro de comidas (Diario), la búsqueda y el botón «Agregar» no avisaban nada. Una persona con alergia al cacahuate podía registrar «Crema de cacahuate» sin ninguna señal, aunque el menú y las recetas ya respetaban su perfil.
