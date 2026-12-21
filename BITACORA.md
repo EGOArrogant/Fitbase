@@ -2,6 +2,40 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 21 de diciembre de 2026: versión 2.122.0, crunch abdominal en el suelo (151 ejercicios)
+
+**Decisión del dueño:** se aprueba agregar el crunch abdominal en el suelo al catálogo (pregunta pendiente desde hace varias versiones).
+
+**Qué se agregó:**
+- **Catálogo:** «Crunch abdominal en el suelo», de core, peso corporal, aislamiento (151 ejercicios). Indicación: «Boca arriba con rodillas flexionadas: enrolla la columna hasta despegar los omóplatos, sin jalar la cabeza con las manos; baja lento».
+  - Aparece como sustituto sin equipo del crunch en polea.
+  - Tiene guía de técnica propia, que se genera sola.
+- **Selección por salud:** se marca como flexión de columna, boca arriba y en el suelo, igual que el dead bug y el cien. Las reglas lo evitan cuando corresponde, por ejemplo en el embarazo, con molestias de espalda o cuando cuesta bajar al suelo.
+- **Animación 3D propia** (`crunch_suelo` en `static/js/visor3d.js`):
+  - la pelvis y los pies no se mueven: solo se enrolla la columna, unos 35°, hasta despegar los omóplatos;
+  - manos junto a la cabeza con los codos abiertos;
+  - sube en 1 s, pausa arriba y baja en 1.5 s.
+  - En la primera versión los brazos atravesaban el suelo; se corrigió y se revisó visualmente en hombre y mujer.
+- **Ilustraciones:**
+  - de figura (hombre y mujer, inicio y final);
+  - anatómica (inicio, final y miniatura);
+  - videos en bucle (claro y oscuro, 3.5 s).
+
+**Modelo anatómico reconstruido:**
+- La imagen anatómica y el video necesitan el modelo human-muscle-rig, que se perdió con el cambio de contenedor. El dueño autorizó reconstruirlo.
+- Se usó la versión del 9 de diciembre del repositorio. El servidor oficial de BodyParts3D cambió su archivo el 27 de noviembre, así que se actualizó la huella SHA-256 en la copia local, como indican las notas de FitBase.
+- **Comprobación:** al regenerar el crunch en polea, sale idéntico píxel por píxel al original. El modelo es el mismo y la imagen nueva combina con las otras 150.
+- Los pasos quedaron documentados en `scripts/anatomia/LEEME.md`. El modelo no se incluye en FitBase: solo las imágenes, con su crédito CC BY.
+
+**Pruebas:**
+- `qa/prueba_ilustraciones.js` abre la ficha del crunch y comprueba la técnica, la vista anatómica y el video: 56/0.
+- Sin cambios en las demás: navegación 464/0, entrenar 21/0, reglas 23/0, IA 19/0, hoy 48/0, gestión 31/0, progreso 21/0.
+
+**Lo que sigue:**
+- unificar los valores del chile poblano y la tostada horneada, con fuente verificada;
+- artículos de Ganar músculo;
+- rehacer los scripts de auditoría antes de la 2.125.
+
 ## 21 de diciembre de 2026: versión 2.121.0, 20 comidas y cenas nuevas (450 recetas) y el mole avisa gluten
 
 ### Entorno reconstruido (contenedor nuevo)
