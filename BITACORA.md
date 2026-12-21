@@ -2,6 +2,35 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 21 de diciembre de 2026: versión 2.119.0, 10 artículos de pérdida de grasa (340 en total)
+
+**Qué se hizo:** nuevo bloque `data/articulos_inv8.py` con 10 artículos de **Pérdida de grasa**, la categoría con menos contenido. Pasa de 15 a 25 artículos.
+
+| Artículo | Estudio |
+|---|---|
+| Pesas mientras bajas de peso: conservas casi todo tu músculo | Sardeli, Nutrients 2018 (libre) |
+| Dormir poco te hace comer 385 kcal más al día | Al Khatib, Eur J Clin Nutr 2017 |
+| La fibra fue lo que mejor predijo quién bajaba de peso | Miketinas, J Nutr 2019 (libre) |
+| Pesarte seguido ayuda y no empeora tu ánimo | Zheng, Obesity 2015 |
+| Mantener lo que bajaste sí es posible | Thomas, Am J Prev Med 2014 |
+| Medio litro de agua antes de comer: 2 kg más en 12 semanas | Dennis, Obesity 2010 (libre) |
+| Cardio en ayunas: no quema más grasa al final | Schoenfeld, JISSN 2014 (libre) |
+| Comer más volumen con menos calorías | Ello-Martin, Am J Clin Nutr 2007 (libre) |
+| Grasa visceral: el cardio es el que más la reduce | Ismail, Obes Rev 2012 |
+| Hígado graso: el ejercicio ayuda aunque la báscula no se mueva | Keating, J Hepatol 2012 |
+
+**Cómo se verificó:**
+- Antes de escribir se buscó que ningún artículo citara ya esos estudios o tratara el mismo tema. Se descartaron ultraprocesados y grasa localizada porque ya existen.
+- Cada referencia se buscó en PubMed por autor y título. Las cifras salen del resumen oficial.
+- Un cruce automático comprobó autor, año, título y DOI o PMC de las 10 citas: 0 diferencias.
+- Se suavizó una frase que extendía a adultos jóvenes un resultado medido en adultos mayores.
+
+**Pruebas:**
+- `qa/prueba_articulos.js` revisa el bloque 9 y abre los 80 artículos de los bloques 4 a 9: 19 correctas, 0 fallas.
+- Navegación: 464 correctas, 0 fallas.
+
+**Lo que sigue:** auditoría completa en la 2.120 y después más recetas (lote 2.121.0).
+
 ## 21 de diciembre de 2026: versión 2.118.0, lo que no comes ya no aparece en tu lista del súper
 
 **Qué se revisó:** si Favoritos y la lista del súper muestran los avisos de alergia y dieta.
