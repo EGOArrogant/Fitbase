@@ -2,6 +2,22 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 21 de diciembre de 2026: versión 2.117.0, el Diario avisa alergias y dieta
+
+**Qué se encontró:** en el registro de comidas (Diario), la búsqueda y el botón «Agregar» no avisaban nada. Una persona con alergia al cacahuate podía registrar «Crema de cacahuate» sin ninguna señal, aunque el menú y las recetas ya respetaban su perfil.
+
+**Qué se hizo:**
+- Al elegir un alimento en el buscador aparece un recuadro «⚠ Contiene cacahuate: indicaste alergia o intolerancia» (o el aviso de dieta, por ejemplo pollo con dieta vegetariana).
+- Al guardar, el alimento se registra igual (la persona decide), pero el mensaje dice «Registrado, pero ojo con …» y explica por qué.
+- En la tabla del día, cada fila que choca con el perfil muestra el aviso debajo del nombre; también las recetas registradas.
+- Se usan las mismas reglas que el menú (`revisarAlimento`): alergias, «otros alimentos que evitas» y tipo de dieta. Si el perfil no tiene restricciones, no aparece ningún aviso.
+
+**Pruebas:**
+- Nueva `qa/prueba_diario_avisos.js`: perfil vegetariano con alergia al cacahuate y «pepino» como otro alimento; revisa buscador, guardado, fila del día y que con perfil omnívoro sin alergias no aparezca nada. Resultado: 8 correctas, 0 fallas.
+- Sin cambios en las demás: navegación 464/0, hoy 48/0, comer 14/0, alimentos 17/0, progreso 21/0; `go vet` sin observaciones.
+
+**Lo que sigue:** contenido (recetas del lote 2.117.0 o artículos de Pérdida de grasa y Ganar músculo) y la siguiente auditoría completa hacia la 2.120. El crunch abdominal en el suelo sigue esperando la aprobación del dueño.
+
 ## 20 de diciembre de 2026: versión 2.116.0, el menú y el plan del día respetan todo el perfil
 **Por qué:** con tres lotes nuevos de recetas (2.107, 2.110 y 2.114) y las reglas de alergias y dietas revisadas, había que comprobar que el menú semanal y el plan del día no propusieran nada que choque con el perfil.
 
