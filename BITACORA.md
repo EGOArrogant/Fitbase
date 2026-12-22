@@ -2,6 +2,27 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 22 de diciembre de 2026: versión 2.123.0, valores nutricionales unificados con USDA
+
+**Qué faltaba:** algunos ingredientes valían distinto en las recetas y en la base de alimentos. El pendiente venía de la revisión del 12 de diciembre y volvió a salir al construir el lote 2.121.0. Se verificó cada caso contra USDA FoodData Central (descarga completa de SR Legacy y el registro Foundation del poblano).
+
+| Alimento | Recetas | Base | Valor correcto (USDA, por 100 g) | Qué cambia |
+|---|---|---|---|---|
+| Chile poblano | 40 kcal (era el chile verde picante) | 25 kcal (estimado) | **28 kcal**, 1.4 g de proteína, 5.1 g de carbohidratos, 0.2 g de grasa, 2.1 g de fibra. Foundation, FDC 2747662, registro propio del poblano | Recetas y base; las 2 recetas con poblano bajan unas pocas kcal |
+| Arroz integral cocido | 123 kcal | 112 kcal (mezcla de grano mediano) | **123 kcal**, grano largo cocido, FDC 169704 | Solo la base; equivalente SMAE de 65 a 59 g |
+| Chayote cocido | 24 kcal | 22 kcal (cocido *con sal*) | **24 kcal**, cocido sin sal, FDC 170403 | Solo la base; equivalente de 90 a 78 g |
+| Elote desgranado | 86 kcal | 96 kcal | **86 kcal**, crudo, FDC 169998 | Solo la base. Las recetas lo pesan crudo y lo cuecen; para elote ya cocido existe «Elote amarillo cocido» |
+
+**Lo que se mantiene a propósito:** jamón de pavo, queso panela y tostada horneada cambian según la marca. Se dejan como están, como se decidió el 12 de diciembre, y los tips piden revisar la etiqueta. USDA solo tiene tostadas fritas (474 kcal) y Open Food Facts ya no permite buscar sin cuenta, así que no hay un valor verificable único para la horneada.
+
+**Pruebas:**
+- `qa/prueba_recetas.js` revisa que solo esos 3 productos de marca difieran de la base y que el poblano use el valor de USDA: 64/0.
+- Alimentos: 17/0.
+- Comer: 14/0. Menú y dietas: 12/0. Hoy: 48/0. Diario: 8/0. Rechazos: 12/0. Navegación: 464/0.
+- Primero falló una revisión de alimentos: reconoce los alimentos nuevos porque su fuente dice «dominio público», y esa frase se había agregado a 4 alimentos viejos. Se quitó de esas fuentes.
+
+**Lo que sigue:** artículos de Ganar músculo y rehacer los scripts de auditoría antes de la 2.125.
+
 ## 21 de diciembre de 2026: versión 2.122.0, crunch abdominal en el suelo (151 ejercicios)
 
 **Decisión del dueño:** se aprueba agregar el crunch abdominal en el suelo al catálogo (pregunta pendiente desde hace varias versiones).
