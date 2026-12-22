@@ -2,6 +2,38 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 22 de diciembre de 2026: versión 2.127.0, 10 artículos de mujeres y etapas de vida
+
+**Qué se hizo:** nuevo bloque `data/articulos_inv11.py` con 10 artículos de **Mujeres y etapas de vida**, que era la categoría con menos contenido después de Mitos. Pasa de 16 a 26 artículos, y la app tiene 371.
+
+| Artículo | Estudio |
+|---|---|
+| Diástasis de rectos: el ejercicio en el embarazo puede ayudar (35 % menos casos; evidencia baja) | Benjamin, Physiotherapy 2014 |
+| Ejercicio y lactancia: no afecta la leche ni el crecimiento del bebé | Dewey, N Engl J Med 1994 |
+| Después del cáncer de mama: moverse se asocia con 48 % menos mortalidad | Lahart, Acta Oncol 2015 |
+| Entrenar según la fase del ciclo: prometedor, aún sin confirmar | Kissow, Sports Med 2022 |
+| Ligamento cruzado anterior: 67 % menos lesiones sin contacto en mujeres | Webster, J Orthop Res 2018 |
+| Dolor lumbopélvico en el embarazo: el ejercicio lo hace más leve | Davenport, Br J Sports Med 2019 |
+| Suelo pélvico: 56 % de curación frente a 6 % en la incontinencia de esfuerzo | Dumoulin, Cochrane 2018 (libre) |
+| Sostén deportivo: elevar y comprimir quita molestias al correr | McGhee, Med Sci Sports Exerc 2010 |
+| Posmenopausia: 300 minutos de ejercicio bajan más la grasa que 150 | Friedenreich, JAMA Oncol 2015 |
+| Creatina en mujeres en todas las etapas | Smith-Ryan, Nutrients 2021 (libre) |
+
+**Cómo se verificó:**
+- Se descartaron los temas que ya tenían artículo: osteoporosis (LIFTMOR) y REDs.
+- Las referencias se buscaron con `scripts/articulos/buscar_pubmed.py`. En tres casos se leyó el resumen completo para no citar cifras a medias: Dumoulin, Lahart y Friedenreich.
+- Se quitó una frase sin respaldo en el resumen (la preferencia por el sostén).
+- Dos citas se dejaron como «et al.», porque PubMed solo confirmó al primer autor.
+- Un cruce automático de autor, año, título y DOI o PMC dio 0 diferencias.
+
+**Pruebas:**
+- `qa/prueba_articulos.js` revisa el bloque 12 y abre los 110 artículos de los bloques 4 a 12: 24/0.
+- Navegación: 464/0.
+
+**Pendiente encontrado:** el artículo anterior «Hierro en mujeres que entrenan» tiene una segunda referencia escrita como descripción genérica, sin autor ni DOI. Hay que verificarla y completarla.
+
+**Lo que sigue:** completar esa referencia, Equipo y lugar (17) o recetas, y la auditoría completa hacia la 2.130.
+
 ## 22 de diciembre de 2026: versión 2.126.0, 10 mitos nuevos explicados (18 en total)
 
 **Qué se hizo:** Mitos era la categoría con menos contenido, con 8 artículos. Se agregaron 10 en `data/articulos_inv10.py`, con el mismo formato de título «Mito: «…»». Se muestran como guías, igual que los anteriores.
