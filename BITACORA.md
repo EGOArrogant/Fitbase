@@ -2,6 +2,39 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 22 de diciembre de 2026: versión 2.124.0, 10 artículos de ganar músculo (350 de investigación)
+
+**Qué se hizo:** nuevo bloque `data/articulos_inv9.py` con 10 artículos de **Ganar músculo** (de 27 a 37). Con la guía de técnica del crunch, la app tiene 351 artículos.
+
+| Artículo | Estudio |
+|---|---|
+| Superseries y otras técnicas avanzadas: ahorran tiempo, no hacen magia | Krzysztofik, IJERPH 2019 (libre) |
+| Lagartijas con banda: la misma fuerza que el press de banca | Calatayud, J Strength Cond Res 2015 |
+| Isometría: también construye músculo, sobre todo en posiciones largas | Oranchuk, Scand J Med Sci Sports 2019 |
+| Máquinas o peso libre: para crecer, empate | Haugen, BMC Sports Sci Med Rehabil 2023 (libre) |
+| ¿Importa el orden de los ejercicios? | Nunes, Eur J Sport Sci 2021 |
+| Poco tiempo para entrenar: el mínimo que sí funciona | Iversen, Sports Med 2021 (libre) |
+| Las agujetas no miden cuánto creces | Damas, J Physiol 2016 (libre) |
+| ¿Hacen falta los curls si ya haces press y remos? | de França, Appl Physiol Nutr Metab 2015 |
+| Entrenar con supervisión: subes más peso y más fuerza | Mazzetti, Med Sci Sports Exerc 2000 |
+| El «pico hormonal» después de entrenar no decide cuánto creces | West, J Appl Physiol 2010 (libre) |
+
+Varios temas tocan criterios del dueño: superseries solo cuando se recomiendan, isometría y tensión muscular.
+
+**Cómo se verificó:**
+- Antes de elegir se descartaron los temas que ya tenían artículo: mujeres, proteína antes de dormir, alcohol, superávit, adultos mayores, sueño, calentamiento y semanas de descarga.
+- Las referencias se buscaron con `scripts/articulos/buscar_pubmed.py`. En dos casos la primera búsqueda trajo otro estudio:
+  - para las agujetas se buscó el estudio original de Damas (2016) en lugar de su revisión de 2018;
+  - para el aislamiento, el estudio correcto resultó ser de de França (con Gentil como coautor).
+- Las cifras salen de los resúmenes oficiales.
+- Un cruce automático de autor, año, título y DOI o PMC dio 0 diferencias.
+
+**Pruebas:**
+- `qa/prueba_articulos.js` revisa el bloque 10 y abre los 90 artículos de los bloques 4 a 10: 20/0.
+- Navegación: 464/0.
+
+**Lo que sigue:** rehacer los scripts de auditoría visual y de apartados, y la auditoría completa en la 2.125.
+
 ## 22 de diciembre de 2026: versión 2.123.0, valores nutricionales unificados con USDA
 
 **Qué faltaba:** algunos ingredientes valían distinto en las recetas y en la base de alimentos. El pendiente venía de la revisión del 12 de diciembre y volvió a salir al construir el lote 2.121.0. Se verificó cada caso contra USDA FoodData Central (descarga completa de SR Legacy y el registro Foundation del poblano).
