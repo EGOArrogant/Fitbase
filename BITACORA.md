@@ -2,6 +2,29 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 22 de diciembre de 2026: versión 2.131.0, revisión al azar de 10 artículos antiguos
+
+**Qué se hizo:** se eligieron al azar (semilla fija 2131) 10 artículos de investigación de los bloques 1 a 3, sin contar los ya revisados en la 2.128. Se descargó de PubMed el registro de cada referencia y se comparó con lo que dice el artículo.
+
+**Resultado:** 5 coincidían y 5 se corrigieron.
+
+| Artículo | Qué había | Qué se hizo |
+|---|---|---|
+| Proteína alta para bajar de peso | Coincide (Leidy 2015) | Sin cambios |
+| Bajar lento: 0.7 % por semana | Coincide (Garthe 2011) | Sin cambios |
+| Soya y testosterona | Coincide (Reed 2021) | Sin cambios |
+| Vitamina D | Coincide (Demay 2024) | Sin cambios |
+| Plato del Bien Comer | Correcto, pero cita una postura de nutrición deportiva | Sin cambios; pendiente agregar el enlace oficial de la NOM-043 (el sitio del DOF no respondió desde aquí) |
+| **HIIT o cardio continuo** | La cita era Weston KS (pacientes cardiometabólicos), pero el enlace llevaba a otro estudio (Weston M, HIIT de bajo volumen) | Enlace correcto y datos: 10 estudios, 273 pacientes, el VO2pico mejoró casi el doble con HIIT (+9.1 %) |
+| **Recomposición** | Afirmaba recomposición «incluso en entrenados», pero sus referencias (Helms, Iraki) no lo decían | Se agregó el estudio que sí lo muestra (Antonio 2015: con 3.4 g/kg de proteína, −1.7 kg de grasa y +1.5 kg de masa libre de grasa en personas entrenadas) |
+| **Grasas: el mínimo** | Afirmaba que las dietas bajas en grasa bajan la testosterona y un mínimo de 0.5 g/kg, sin referencia | Se agregaron Whittaker 2021 (6 estudios, 206 hombres) e Iraki 2019 (0.5–1.5 g/kg). La frase sobre la app ahora dice lo que hace el código: 25 % de grasa por omisión y nunca menos de 0.5 g/kg |
+| **¿Cuánto tarda un hábito?** | El dato «59–66 días» no estaba en la cita (Gardner 2012, sin resumen) | Se agregó Singh 2024 (20 estudios: medianas de 59–66 días, de 4 a 335 días). Se quitó un tamaño de efecto que no se pudo verificar |
+| **Suplementos contaminados** | Decía «14–50 %»; el estudio citado reporta cerca de 15 % | Ahora: 634 suplementos de 13 países, cerca de 15 % con esteroides no declarados |
+
+**Lección:** dos revisiones al azar (2.128 y 2.131) encontraron errores en la mitad de los artículos antiguos revisados. Conviene revisar el resto de los bloques 1 a 3 (unos 56 artículos) por tandas.
+
+**Pruebas:** artículos 26/0 y navegación 464/0. La revisión de referencias genéricas sigue en verde.
+
 ## 22 de diciembre de 2026: versión 2.130.0, auditoría completa sin hallazgos
 
 **Por qué:** desde la auditoría de la 2.125.0 hubo 4 versiones. Entre los cambios:
