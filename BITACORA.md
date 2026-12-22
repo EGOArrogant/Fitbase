@@ -2,6 +2,29 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 22 de diciembre de 2026: versión 2.128.0, referencias verificadas y tres artículos corregidos
+
+**Qué se encontró:** al revisar el artículo del hierro apareció una referencia escrita como descripción genérica («Estudio sobre…»), sin autor ni título. Se buscaron todas las de la app: había **7 referencias así** en 6 artículos. Se descargaron de PubMed con su identificador y se comparó cada artículo con el resumen oficial del estudio.
+
+**Resultado de la revisión:**
+
+| Artículo | Qué había | Qué se hizo |
+|---|---|---|
+| Rango de movimiento | Dos citas genéricas; el contenido sí coincidía | Citas completas (Kassiano 2023, Pallarés 2021) y datos de cada estudio |
+| Contar calorías sin obsesionarte | Cita genérica; decía «estudios» y era uno | Cita completa (Simpson 2017) y «un estudio transversal con 493 universitarios» |
+| **Hierro en mujeres que entrenan** | Recomendaba tomar el hierro «lejos del ejercicio» | **Corregido:** el estudio (McCormick 2019) encontró mejor absorción en un desayuno tomado 30 minutos después de correr por la mañana; la hepcidina sube a las 3 horas |
+| **Antioxidantes en dosis altas** | El enlace llevaba a un metaanálisis de **vitamina D**; decía que las vitaminas C y E atenúan las adaptaciones | **Corregido:** el metaanálisis correcto (Clifford 2020) no encontró menos mejoras de VO2máx, fuerza ni masa magra; un ensayo (Paulsen 2014) sí vio frenadas las señales de formación de mitocondrias. Título ajustado a «no ayudan y pueden frenar señales de adaptación», con la misma dirección web |
+| **Creatina en adultos mayores** | El enlace llevaba a una revisión de **obesidad sarcopénica** | Cita correcta: el dato de 1.37 kg de masa magra es del metaanálisis de Chilibeck 2017 (22 estudios, 721 personas) |
+| **HMB, ashwagandha y otros** | El enlace era un metaanálisis de hormonas; «3 ensayos con 161 participantes» no se pudo verificar | Citas correctas: HMB (Jakubowski 2020: sin más masa magra ni fuerza), ácido D-aspártico (Roshanzamir 2017: inconsistente en humanos) y ashwagandha (Bonilla 2021: 12 estudios favorables, preliminares) |
+
+**Cómo se verificó:**
+- Las 10 citas nuevas coinciden con PubMed en autor, año, título y DOI o PMC.
+- Cuando PubMed solo confirmó al primer autor, la cita se dejó como «et al.».
+
+**Para que no vuelva a pasar:** `qa/prueba_articulos.js` revisa ahora **todas** las referencias de la app (371 artículos): ninguna puede ser una descripción genérica ni carecer de DOI o enlace. Resultado: 25/0. Navegación: 464/0.
+
+**Lo que sigue:** Equipo y lugar (17) o recetas, y la auditoría completa hacia la 2.130.
+
 ## 22 de diciembre de 2026: versión 2.127.0, 10 artículos de mujeres y etapas de vida
 
 **Qué se hizo:** nuevo bloque `data/articulos_inv11.py` con 10 artículos de **Mujeres y etapas de vida**, que era la categoría con menos contenido después de Mitos. Pasa de 16 a 26 artículos, y la app tiene 371.
