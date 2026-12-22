@@ -2,6 +2,33 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 22 de diciembre de 2026: versión 2.125.0, auditoría completa rehecha y sin hallazgos
+
+**Por qué:** los scripts de la auditoría visual y de apartados vivían fuera del proyecto y se perdieron con el cambio de contenedor. Se rehicieron como parte de FitBase, para que no vuelva a pasar: `qa/auditoria_completa.js` y `qa/auditoria_aceptadas.json`.
+
+**Qué revisa:** las páginas del menú de cada rol y las que se enlazan desde ellas, en computadora (1440×900) y celular (390×844), en claro y oscuro.
+- **Páginas:** 117 de cliente, 100 de profesional y 140 públicas.
+- **Diseño:** estado HTTP, errores de JavaScript, desborde horizontal, texto cortado, botones o enlaces sin nombre accesible.
+- **Modo oscuro:** bloques blancos grandes.
+- **Contraste:** texto con contraste menor a 3:1 contra su fondo real, en los dos temas.
+- **Enlaces:** cada enlace interno encontrado, pedido con la sesión del rol que lo muestra.
+- **Apartados:** pestañas, desplegables y botones que prometen mostrar algo sí lo muestran, también cuando solo cambia la imagen.
+- **Autoprueba:** antes de cada corrida, los detectores revisan una página con fallas sembradas. Si no las encuentran, la auditoría se detiene, así un «0 hallazgos» no puede venir de un detector roto.
+
+**Cómo se afinó (primera corrida, 288 marcas, ninguna real):**
+- **Contraste (481 marcas):** los botones usan colores mezclados (`color-mix`) que el navegador entrega como `color(srgb …)`, y el script no sabía leer ese formato. Calculaba blanco sobre blanco donde en realidad hay un botón azul con texto blanco.
+- **«Ilustración» en las fichas de ejercicio (236 marcas):** al cambiar de vista solo cambian las imágenes, no el texto. Ahora también se comparan las imágenes visibles. La prueba de ilustraciones ya confirmaba que el botón funciona.
+- **Puntos del carrusel de artículos y pestaña «Información» de Cuerpo:** son opciones que ya estaban activas. Tocarlas no tiene por qué cambiar nada, y ahora se omiten.
+- **Marca aceptada por diseño:** las pantallas de los teléfonos de muestra en la portada se ven claras también en oscuro, como en la auditoría anterior.
+
+**Resultado de la segunda corrida:**
+- 302 enlaces revisados, 0 con problema.
+- 1,065 apartados revisados, todos con contenido.
+- 0 hallazgos de diseño, modo oscuro o contraste.
+- 1 marca aceptada (portada). **No hubo nada que corregir en la app.**
+
+**Lo que sigue:** contenido (recetas del lote 2.126.0 o artículos de las categorías con menos contenido: Mitos y Equipo y lugar). La próxima auditoría completa será hacia la 2.130 (`node qa/auditoria_completa.js <base.db>`).
+
 ## 22 de diciembre de 2026: versión 2.124.0, 10 artículos de ganar músculo (350 de investigación)
 
 **Qué se hizo:** nuevo bloque `data/articulos_inv9.py` con 10 artículos de **Ganar músculo** (de 27 a 37). Con la guía de técnica del crunch, la app tiene 351 artículos.
