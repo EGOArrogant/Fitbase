@@ -2,6 +2,36 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 22 de diciembre de 2026: versión 2.129.0, 10 artículos de recuperación y sueño
+
+**Qué se hizo:** nuevo bloque `data/articulos_inv12.py` con 10 artículos de **Recuperación y sueño** (de 18 a 28); la app tiene 381.
+
+| Artículo | Estudio |
+|---|---|
+| Insomnio crónico: la terapia cognitivo-conductual es el primer tratamiento (19 min menos para dormirse) | Trauer, Ann Intern Med 2015 |
+| Dormir más mejora el rendimiento (basquetbolistas: +9 % de aciertos) | Mah, Sleep 2011 (libre) |
+| Leer en pantalla antes de dormir retrasa tu reloj interno | Chang, PNAS 2015 (libre) |
+| Jugo de cereza ácida: ayuda un poco a recuperarte | Hill, IJSNEM 2021 |
+| Ibuprofeno a diario: la mitad de crecimiento muscular (3.7 % frente a 7.5 %) | Lilja, Acta Physiol 2018 |
+| Dormir de más el fin de semana no compensa la semana | Depner, Curr Biol 2019 (libre) |
+| Alcohol para dormir: te duermes antes, pero duermes peor | Ebrahim, Alcohol Clin Exp Res 2013 |
+| Meditación de atención plena: ayuda, aunque no supera a la terapia | Rusch, Ann N Y Acad Sci 2019 (libre) |
+| Dormir a la misma hora importa tanto como dormir suficiente | Windred, Sleep 2024 (libre) |
+| Entrenar por la noche no arruina tu sueño (salvo ejercicio vigoroso a 1 hora de dormir) | Stutz, Sports Med 2019 |
+
+**Cómo se verificó:**
+- Ninguno repite temas ni estudios existentes.
+- Las cifras salen de los resúmenes oficiales.
+- Se suavizaron tres consejos que daban detalles que los estudios no midieron: la siesta, el margen de 1 hora de horario y la ducha tibia.
+- Un cruce automático de autor, año, título y DOI o PMC dio 0 diferencias.
+- La prueba de todas las referencias sigue en verde.
+
+**Pruebas:**
+- `qa/prueba_articulos.js` revisa el bloque 13 y abre los 120 artículos de los bloques 4 a 13: 26/0.
+- Navegación: 464/0.
+
+**Lo que sigue:** la auditoría completa en la 2.130.
+
 ## 22 de diciembre de 2026: versión 2.128.0, referencias verificadas y tres artículos corregidos
 
 **Qué se encontró:** al revisar el artículo del hierro apareció una referencia escrita como descripción genérica («Estudio sobre…»), sin autor ni título. Se buscaron todas las de la app: había **7 referencias así** en 6 artículos. Se descargaron de PubMed con su identificador y se comparó cada artículo con el resumen oficial del estudio.
