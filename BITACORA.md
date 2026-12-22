@@ -2,6 +2,40 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 22 de diciembre de 2026: versión 2.126.0, 10 mitos nuevos explicados (18 en total)
+
+**Qué se hizo:** Mitos era la categoría con menos contenido, con 8 artículos. Se agregaron 10 en `data/articulos_inv10.py`, con el mismo formato de título «Mito: «…»». Se muestran como guías, igual que los anteriores.
+
+| Mito | Qué dice la evidencia | Estudio |
+|---|---|---|
+| Comer de noche engorda | Pesa el total del día; una colación pequeña (unas 150 kcal) no parece dañina | Kinsey, Nutrients 2015 (libre) |
+| Hacer 6 comidas pequeñas acelera el metabolismo | El beneficio aparente dependía de un solo estudio | Schoenfeld, Nutr Rev 2015 |
+| Las dietas detox limpian el cuerpo | No hay ensayos aleatorizados en humanos de las dietas comerciales | Klein, J Hum Nutr Diet 2015 |
+| Mucha proteína daña los riñones | En sanos, el cambio en la función renal fue igual (28 ensayos) | Devries, J Nutr 2018 (libre) |
+| Correr destroza las rodillas | Artrosis: 3.5 % en corredores recreativos, 10.2 % en sedentarios | Alentorn-Geli, JOSPT 2017 |
+| La sentadilla profunda daña las rodillas | La mayor presión en la rótula está cerca de 90°, no al bajar más | Hartmann, Sports Med 2013 |
+| Los quemadores de grasa derriten la grasa | Solo la cafeína y el té verde tienen datos a favor | Jeukendrup, Obes Rev 2011 |
+| Hay que tomar 8 vasos de agua al día, sí o sí | No hay estudios que respalden la regla en adultos sanos sedentarios | Valtin, Am J Physiol 2002 |
+| Las pesas te quitan flexibilidad | Las pesas en rango completo dieron la misma flexibilidad que estirar | Morton, J Strength Cond Res 2011 |
+| El metabolismo se desploma después de los 30 | El gasto ajustado por masa magra es estable de los 20 a los 60 años | Pontzer, Science 2021 (libre) |
+
+**Cómo se verificó:**
+- Se descartaron los temas que ya tenían artículo: huevo y colesterol, y sudor e hidratación.
+- Las referencias se buscaron con `scripts/articulos/buscar_pubmed.py` y lo que se afirma sale de los resúmenes oficiales.
+- Un cruce automático de autor, año, título y DOI o PMC dio 0 diferencias.
+- Se suavizó un consejo que daba por seguras 1.6–2.2 g/kg de proteína: los ensayos probaron dietas desde 1.5 g/kg en personas sanas.
+
+**Página «Mitos vs evidencia» (`/mitos`):** solo mostraba su lista fija de 8, así que los nuevos no aparecían.
+- Ahora cada mito fijo tiene «Leer más» hacia su artículo.
+- Una sección «Más mitos explicados» muestra los demás mitos de la categoría con su resumen.
+- No se quitó nada.
+
+**Pruebas:**
+- `qa/prueba_articulos.js` revisa el bloque 11 (título, tipo guía y referencias), abre los 100 artículos de los bloques 4 a 11 y revisa la página de mitos: 23/0.
+- Navegación: 464/0.
+
+**Lo que sigue:** Equipo y lugar (17), recetas o la siguiente auditoría hacia la 2.130.
+
 ## 22 de diciembre de 2026: versión 2.125.0, auditoría completa rehecha y sin hallazgos
 
 **Por qué:** los scripts de la auditoría visual y de apartados vivían fuera del proyecto y se perdieron con el cambio de contenedor. Se rehicieron como parte de FitBase, para que no vuelva a pasar: `qa/auditoria_completa.js` y `qa/auditoria_aceptadas.json`.
