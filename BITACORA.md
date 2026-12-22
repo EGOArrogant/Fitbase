@@ -2,6 +2,26 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 22 de diciembre de 2026: versión 2.132.0, revisión sistemática de artículos antiguos (tanda 1)
+
+**Qué se hizo:** empezó la revisión de los 56 artículos de investigación de los bloques 1 a 3 que faltaban, en tandas de 12 y en el orden del código.
+- Nueva herramienta `scripts/articulos/revisar_articulos.py`: descarga de PubMed el registro de cada referencia (por PMID, PMC o DOI), lo pone junto al texto del artículo y avisa si el autor o el año no coinciden.
+- Nuevo registro `qa/articulos_revisados.json`: 28 artículos revisados, los 16 de la 2.128 y la 2.131 más esta tanda.
+
+**Resultado de la tanda 1:** 8 de 12 coincidían y 4 se corrigieron.
+
+| Artículo | Qué había | Qué se hizo |
+|---|---|---|
+| Series fraccionadas, frecuencia, divisiones, sobrecarga progresiva, velocidad, fuerza máxima, cargas, zonas de FC | Coinciden con sus estudios | Sin cambios de contenido; título exacto de Pelland 2025 en sus citas |
+| **Cardio y pesas juntos** | El DOI de Schumann 2022 llevaba a otro artículo | Enlace correcto (PMC8891239). El contenido sí coincidía: sin efecto en la fuerza máxima ni en el músculo, menos fuerza explosiva |
+| **¿Hasta dónde sube el volumen?** | Atribuía a Ralston que la fuerza se estanca antes que el músculo | Ese hallazgo es de Pelland 2025 (67 estudios); se agregó su cita |
+| **RIR y RPE** | «La precisión mejora en entrenados y cerca del fallo» no está en el estudio citado | Se reemplazó por lo que sí midió Zourdos: relación con la velocidad de la barra (r = −0.77 en novatos y −0.88 en experimentados) |
+| **Test de Cooper** | Daba la fórmula de Cooper sin citar su estudio | Se agregó Cooper, JAMA 1968 |
+
+**Pruebas:** artículos 26/0 y navegación 464/0.
+
+**Lo que sigue:** tandas 2 a 4 (44 artículos) y la auditoría completa hacia la 2.135.
+
 ## 22 de diciembre de 2026: versión 2.131.0, revisión al azar de 10 artículos antiguos
 
 **Qué se hizo:** se eligieron al azar (semilla fija 2131) 10 artículos de investigación de los bloques 1 a 3, sin contar los ya revisados en la 2.128. Se descargó de PubMed el registro de cada referencia y se comparó con lo que dice el artículo.
