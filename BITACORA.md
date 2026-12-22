@@ -2,6 +2,28 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 22 de diciembre de 2026: versión 2.130.0, auditoría completa sin hallazgos
+
+**Por qué:** desde la auditoría de la 2.125.0 hubo 4 versiones. Entre los cambios:
+- 30 artículos nuevos;
+- 3 artículos corregidos;
+- la página «Mitos vs evidencia» ampliada.
+
+**Qué se revisó:** con `qa/auditoria_completa.js`, 117 páginas de cliente, 100 de profesional y 140 públicas, cada una en computadora y celular, en claro y oscuro.
+
+**Resultado:**
+- La autoprueba de los detectores salió correcta.
+- 302 enlaces internos revisados, 0 con problema.
+- 1,065 apartados revisados, todos con contenido.
+- 0 hallazgos de diseño, modo oscuro o contraste.
+- La única marca es la ya aceptada de la portada.
+- **No hubo nada que corregir.** Esta versión solo registra el informe y pasa el diagnóstico y la prueba de actualización como cualquier otra.
+
+**Lo que sigue:**
+- contenido de Equipo y lugar (17) o recetas;
+- revisar al azar artículos antiguos contra sus estudios;
+- la próxima auditoría hacia la 2.135.
+
 ## 22 de diciembre de 2026: versión 2.129.0, 10 artículos de recuperación y sueño
 
 **Qué se hizo:** nuevo bloque `data/articulos_inv12.py` con 10 artículos de **Recuperación y sueño** (de 18 a 28); la app tiene 381.
