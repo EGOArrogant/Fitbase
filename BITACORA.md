@@ -2,6 +2,25 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 23 de diciembre de 2026: versión 2.134.0, revisión de artículos antiguos (tanda 3)
+
+**Resultado de la tanda 3:** 7 de 12 coincidían sin cambios y 5 se corrigieron. Van 52 artículos revisados de 72.
+
+| Artículo | Qué había | Qué se hizo |
+|---|---|---|
+| Hidratación, carga de carbohidratos, peso diario, sobreentrenamiento, sueño en adolescentes, osteoporosis y pesas en el embarazo | Coinciden con sus fuentes (Sawka 2007, Kerksick 2017, Thomas 2016, Hall 2017, Meeusen 2013, Milewski 2014, Watson 2018, Giangregorio 2014, ACOG 804, Mottola 2018) | Sin cambios |
+| **Registrar lo que comes** | Decía que la evidencia era «moderada»; Burke 2011 la califica de **débil** | Corregido, con los datos de la revisión (22 estudios) |
+| **Pesas con presión alta** | Referencia genérica («Declaración científica de la AHA…») | Cita completa: Paluch 2024, Circulation |
+| **¿Necesito permiso médico?** | El texto nombraba a Riebe 2015, pero la referencia era un blog | Referencia al artículo de Riebe 2015 (Med Sci Sports Exerc) |
+| **Baños de hielo** | Mencionaba un metaanálisis de fuerza sin citarlo; el título de Piñero estaba inventado | Se agregó Grgic 2023 (menos fuerza con agua fría en los miembros entrenados) y el título real de Piñero 2024 |
+| **Semanas de descarga** | Títulos de Bell y Ogasawara que no eran los reales | Títulos y revistas correctos |
+
+**La prueba se reforzó:** la referencia genérica de la AHA no se detectó porque empezaba con «Declaración». La regla de `qa/prueba_articulos.js` ahora también marca «Declaración», «Consenso» y «Postura».
+
+**Pruebas:** artículos 26/0 y navegación 464/0.
+
+**Lo que sigue:** la tanda 4 (20 artículos) y la auditoría completa.
+
 ## 23 de diciembre de 2026: versión 2.133.0, revisión de artículos antiguos (tanda 2)
 
 **Resultado de la tanda 2:** 9 de 12 coincidían y 3 se corrigieron. Ya van 40 artículos revisados de 72 (`qa/articulos_revisados.json`).
