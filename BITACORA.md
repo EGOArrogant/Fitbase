@@ -2,6 +2,29 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 23 de diciembre de 2026: versión 2.138.0, 10 artículos nuevos de Nutrición
+
+**Por qué Nutrición:** era la categoría con menos artículos de investigación (22). Ahora tiene 32 y la app suma **401 artículos**.
+
+**Bloque 15 (`data/articulos_inv14.py`):** cada artículo se basa en un metaanálisis o revisión de 2016 a 2023, comprobado en PubMed, con cifras del resumen oficial. Ninguno repite un tema que ya estaba cubierto.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Frijoles, lentejas y garbanzos | Viguiliouk 2017 | Evidencia moderada de menos enfermedad coronaria |
+| Refrescos y bebidas azucaradas | Zhang 2021 (17 cohortes) | +8 % de mortalidad por cada lata diaria |
+| Granos enteros | Aune 2016 (45 estudios) | 90 g al día: −19 % de enfermedad coronaria, −17 % de mortalidad |
+| Yogur y diabetes tipo 2 | Gijsbers 2016 (22 cohortes) | 80 g al día: −14 % de riesgo |
+| Alcohol | Zhao 2023 (107 estudios) | Beber poco no alarga la vida; beber más la acorta |
+| Cacao y presión | Ried 2017, Cochrane (35 ensayos) | −1.8 mmHg; −4 mmHg en personas con hipertensión |
+| Aceite de oliva | Martínez-González 2022 | 25 g al día: −16 % de enfermedad cardiovascular, −22 % de diabetes |
+| Chile | Yamani 2021 (4 estudios) | −25 % de mortalidad (observacional; mucha variación) |
+| Aguacate | Mahmassani 2018 (18 estudios) | Sube el HDL; no cambia el LDL ni el peso |
+| Comer rápido | Yuan 2021 (29 estudios) | +54 % de síndrome metabólico |
+
+**Cuidado con la interpretación:** los artículos basados en estudios observacionales lo dicen en el texto («asociación, no causa»).
+
+**Pendiente:** el sitio del DOF sigue sin responder, así que el enlace de la NOM-043 continúa pendiente.
+
 ## 23 de diciembre de 2026: versión 2.137.0, 20 recetas de post-entreno y colación
 
 **Por qué estos tipos:** eran los que tenían menos recetas (41 de post-entreno y 62 colaciones, frente a 161 comidas). Ahora la app tiene **470 recetas**.
