@@ -2,6 +2,21 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 23 de diciembre de 2026: versión 2.133.0, revisión de artículos antiguos (tanda 2)
+
+**Resultado de la tanda 2:** 9 de 12 coincidían y 3 se corrigieron. Ya van 40 artículos revisados de 72 (`qa/articulos_revisados.json`).
+
+| Artículo | Qué había | Qué se hizo |
+|---|---|---|
+| Descanso entre series, pesas en adolescentes, diabetes tipo 2, fórmula de calorías, superávit, proteína en déficit, proteína vegetal, carbohidratos y ventana anabólica | Coinciden con sus fuentes (Singer 2024, OMS 2020, Lloyd 2014, Colberg 2016, O'Neill 2023, Iraki 2019, Helms 2014, Morton 2018, Jäger 2017, Thomas 2016 y Kerksick 2017) | Sin cambios |
+| **Lesiones en el gimnasio** | La cita era Keogh y Winwood, pero el enlace llevaba a Aasa 2017; las tasas de halterofilia y powerlifting eran de Aasa | Se citan los dos con su enlace correcto y cada dato con su fuente |
+| **Calentamiento** | Dos claves (cardio suave y series de aproximación) no las respaldaba Behm 2016, que trata de estiramientos | Se agregó Fradkin 2010 (32 estudios: el calentamiento mejoró el rendimiento en 79 % de los criterios) y las cifras de Behm (−1.1 % con menos de 60 s de estiramiento estático; −4.6 % con 60 s o más) |
+| **Gasto adaptativo** | «Las fórmulas tienen ±10 % de error», sin fuente | Ahora «pueden fallar por más de 10 % en una persona», con O'Neill 2023 |
+
+**Pruebas:** artículos 26/0 y navegación 464/0.
+
+**Lo que sigue:** tandas 3 y 4 (32 artículos) y la auditoría completa en la 2.135.
+
 ## 22 de diciembre de 2026: versión 2.132.0, revisión sistemática de artículos antiguos (tanda 1)
 
 **Qué se hizo:** empezó la revisión de los 56 artículos de investigación de los bloques 1 a 3 que faltaban, en tandas de 12 y en el orden del código.
