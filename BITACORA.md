@@ -2,6 +2,29 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 23 de diciembre de 2026: versión 2.136.0, 10 artículos nuevos de suplementos
+
+**Por qué Suplementos:** era la categoría con menos artículos de investigación (16, frente a 37 de Ganar músculo). Ahora tiene 26 y la app suma **391 artículos**.
+
+**Bloque 14 (`data/articulos_inv13.py`):** cada artículo se basa en un metaanálisis o revisión de 2018 a 2024 comprobado en PubMed, con cifras tomadas del resumen oficial.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Omega-3 en adultos mayores | Huang 2020 (10 ensayos) | +0.33 kg de músculo; +0.67 kg con más de 2 g al día |
+| Hierro bajo sin anemia | Houston 2018 (18 ensayos) | Menos cansancio; la capacidad física no cambia |
+| Magnesio para dormir | Mah y Pitre 2021 (3 ensayos) | 17 min menos para dormirse; evidencia débil |
+| Citrulina | Trexler 2019 (12 estudios) | Efecto pequeño en fuerza y potencia |
+| Probióticos y resfriados | Zhao 2022, Cochrane (23 ensayos) | 24 % menos personas con infección; certeza baja |
+| Glutamina | Ramezani Ahmadi 2019 (25 ensayos) | Sin efecto en rendimiento, composición ni defensas |
+| Zinc y resfriado | Hunter 2021 (28 ensayos) | Algo de prevención; más náusea e irritación |
+| Cereza ácida | Hill 2021 (14 estudios) | Recuperación de fuerza moderada; poco en dolor |
+| Curcumina | Oxley y Peart 2024 (16 estudios) | Ningún efecto significativo |
+| BCAA | Salem 2024 (18 estudios) | Menos dolor muscular; no mide ganancia de músculo |
+
+**La prueba de artículos** ahora también revisa el bloque 14 y exige 390 artículos o más.
+
+**Pendiente:** el sitio del DOF sigue sin responder, así que el enlace de la NOM-043 continúa pendiente.
+
 ## 23 de diciembre de 2026: versión 2.135.0, revisión de artículos antiguos terminada (tanda 4) y auditoría completa
 
 **Revisión terminada:** ya están revisados los **72** artículos de investigación de los bloques 1 a 3. En la tanda 4, 18 de 20 coincidían con sus estudios y se corrigieron 2, más un enlace de la tanda 3.
