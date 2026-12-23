@@ -2,6 +2,26 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 23 de diciembre de 2026: versión 2.137.0, 20 recetas de post-entreno y colación
+
+**Por qué estos tipos:** eran los que tenían menos recetas (41 de post-entreno y 62 colaciones, frente a 161 comidas). Ahora la app tiene **470 recetas**.
+
+**Lote 2.137.0** (`scripts/recetas/recetas_l.py` y `construir_l.py`):
+- Los macros salen de la base de alimentos de FitBase (USDA), y las etiquetas de dieta y alergias de `restricciones.py`, las mismas reglas de la app.
+- **10 de post-entreno** (310 a 526 kcal, 21 a 48 g de proteína): molletes integrales con huevo, avena proteica, tacos de pollo con frijol, bowl de salmón con edamame, hot cakes de avena y clara, camote relleno, sándwich de atún, tofu con arroz integral (vegano), lentejas con arroz y huevo, y quesadillas integrales de pollo.
+- **10 colaciones** (120 a 239 kcal): champiñones rellenos de requesón, pera con cottage, kiwi con yogur y linaza, huevos de codorniz, rollitos de salmón ahumado, melón con cottage, sandía con panela, galletas integrales con hummus (vegana), pudín de chía con cacao y bastones con dip de yogur.
+- 14 son vegetarianas y 2 veganas.
+
+**Lo que detuvo el constructor (y se corrigió):**
+- La «Tostada horneada» tiene valores distintos en las recetas y en la base. Se cambió por tortilla de maíz, porque el constructor no mezcla dos valores para el mismo alimento.
+- Una colación se parecía mucho a otra que ya existía («Tostadas de requesón con nopales»). Se reemplazó por champiñones rellenos.
+
+**Revisión de etiquetas:**
+- El tofu lleva salsa de soya, que contiene trigo, así que **no** se marca sin gluten; el tip sugiere tamari.
+- La sandía con panela no se marca «baja en calorías», para ser consistente con la pera con cottage, que tiene casi las mismas calorías.
+
+**Pruebas:** recetas 69/0 (ahora revisa el lote 2.137.0), menú y dietas 12/0, alimentos 17/0, navegación 464/0 y paridad de restricciones correcta (1,451 alimentos).
+
 ## 23 de diciembre de 2026: versión 2.136.0, 10 artículos nuevos de suplementos
 
 **Por qué Suplementos:** era la categoría con menos artículos de investigación (16, frente a 37 de Ganar músculo). Ahora tiene 26 y la app suma **391 artículos**.
