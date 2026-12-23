@@ -2,6 +2,25 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 23 de diciembre de 2026: versión 2.135.0, revisión de artículos antiguos terminada (tanda 4) y auditoría completa
+
+**Revisión terminada:** ya están revisados los **72** artículos de investigación de los bloques 1 a 3. En la tanda 4, 18 de 20 coincidían con sus estudios y se corrigieron 2, más un enlace de la tanda 3.
+
+| Artículo | Qué había | Qué se hizo |
+|---|---|---|
+| Metas, semáforo de suplementos, fibra, ultraprocesados, huevo y colesterol, proteína vegetal o animal, café, desayuno, NEAT, pausas activas, sueño y rendimiento, alcohol, proteína antes de dormir, rodillo de espuma, ciclo menstrual, anticonceptivos, ejercicio posparto y pesas en la menopausia | Cifras iguales a las de sus estudios | Sin cambios |
+| **Bicarbonato y beta-alanina** | El enlace de la postura de la ISSN llevaba a un artículo sobre creatina; faltaban el rango real (30 s a 12 min) y la fuente de la beta-alanina | Enlace correcto (PMC8427947); dosis mínima 0.2 g/kg y óptima 0.3 g/kg, de 60 a 180 min antes; se agregó la postura de la ISSN sobre beta-alanina (Trexler 2015: 4–6 g diarios por 2–4 semanas, más efecto de 1 a 4 min) |
+| **Pausas de dieta** | «La caída del gasto en reposo fue menor» | Se aclara que fue **ajustada por composición corporal**, como dice el estudio |
+| **Pesas en el embarazo** (tanda 3) | El enlace del ACOG llevaba a un comentario de 2021 | Enlace a la opinión original del comité (2020) |
+
+**Balance de la revisión completa (tandas 1 a 4, versiones 2.132 a 2.135):** 72 artículos revisados y 15 corregidos. Los errores más comunes fueron enlaces a otro estudio, títulos que no eran los reales, cifras sin fuente y matices perdidos (calidad de la evidencia, ajustes estadísticos).
+
+**Auditoría completa:** 0 hallazgos. Se revisaron 304 enlaces y 1,087 apartados (cliente, profesional y público; en computadora y en celular; en tema claro y oscuro).
+
+**Pruebas:** artículos 26/0 y navegación 464/0.
+
+**Lo que sigue:** el enlace oficial de la NOM-043 cuando responda el sitio del DOF y continuar con el contenido (artículos, recetas y alimentos nuevos).
+
 ## 23 de diciembre de 2026: versión 2.134.0, revisión de artículos antiguos (tanda 3)
 
 **Resultado de la tanda 3:** 7 de 12 coincidían sin cambios y 5 se corrigieron. Van 52 artículos revisados de 72.
