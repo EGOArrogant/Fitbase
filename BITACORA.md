@@ -2,6 +2,24 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 24 de diciembre de 2026: versión 2.143.0, 20 cenas nuevas
+
+**Por qué:** muchas de las 100 cenas que había eran variantes de fajitas, tostadas, quesadillas y sándwiches. Este lote trae platillos distintos y la app llega a **510 recetas**.
+
+**Lote 2.143.0** (`scripts/recetas/recetas_n.py` y `construir_n.py`): de 314 a 481 kcal por cena, con macros de la base de alimentos y etiquetas calculadas con `restricciones.py`.
+- **Pescados y mariscos:** bacalao al horno con papa, huachinango a la talla (con yogur en lugar de mayonesa), camarones al ajillo con calabacita, pescado en salsa verde con nopales y pasta integral con atún.
+- **Aves y carnes:** albóndigas de pollo en caldillo, tacos de bistec con nopales asados, cuscús con pollo, sopa de chayote con pollo y brochetas de pollo con piña.
+- **Vegetarianas:** chiles poblanos rellenos al horno (sin capear), ejotes con huevo, huevos rellenos de atún, ensalada de betabel con requesón y ensalada tibia de garbanzo con huevo.
+- **Veganas:** sopa de habas con nopales, crema de calabaza de Castilla, alverjón guisado, ensalada de quinoa con garbanzo y tofu a la mexicana.
+
+**Revisión de etiquetas:**
+- Se quitó «omega-3» del huachinango, porque es un pescado blanco con poco omega-3.
+- Se quitó «sin cocinar» de los huevos rellenos, porque los huevos se cuecen.
+- El cuscús, la pasta y las albóndigas con avena no se marcan sin gluten.
+- La prueba ahora comprueba estas dos reglas: nada con cuscús, pasta o avena va «sin gluten», y nada con huevo, pollo o pescado crudo va «sin cocinar».
+
+**Pruebas:** recetas 80/0, menú y dietas 12/0 y navegación 464/0.
+
 ## 24 de diciembre de 2026: versión 2.142.0, 10 artículos nuevos de Salud y movimiento
 
 **Por qué Salud y movimiento:** era la categoría con menos artículos de investigación (25). Ahora tiene 35 y la app suma **421 artículos**.
