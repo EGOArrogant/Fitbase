@@ -2,6 +2,27 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 24 de diciembre de 2026: versión 2.142.0, 10 artículos nuevos de Salud y movimiento
+
+**Por qué Salud y movimiento:** era la categoría con menos artículos de investigación (25). Ahora tiene 35 y la app suma **421 artículos**.
+
+**Bloque 17 (`data/articulos_inv16.py`):** estudios de 2016 a 2023 comprobados en PubMed, con cifras del resumen oficial y sin repetir temas que ya existían.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Actividad física y cáncer | Moore 2016 (1.44 millones de personas) | Menos riesgo en 13 de 26 tipos de cáncer |
+| Ejercicio durante y después del cáncer | Campbell 2019 (consenso ACSM) | Es seguro; mejora la fatiga, el ánimo y la función |
+| Guerreros de fin de semana | O'Donovan 2017 (63,591 personas) | 1 o 2 sesiones: −30 % de mortalidad |
+| Bicicleta al trabajo | Celis-Morales 2017 (263,450 personas) | −41 % de mortalidad y −45 % de cáncer |
+| Correr | Pedisic 2020 (232,149 personas) | −27 % de mortalidad, aunque sea poco |
+| Ráfagas de 1 a 2 minutos | Stamatakis 2022 (25,241 personas) | 3 al día: −38 a −40 % de mortalidad |
+| Fibromialgia | Bidonde 2017, Cochrane (13 ensayos) | Mejora el dolor 11 % y la función 10 % |
+| Rehabilitación cardiaca | Dibben 2023 (85 ensayos) | −26 % de mortalidad cardiovascular |
+| Migraña | Lemmens 2019 (6 estudios) | −0.6 días de migraña al mes |
+| Dolor de cuello crónico | Rasmussen-Barr 2023 (25 revisiones) | Casi cualquier ejercicio ayuda |
+
+**Cambio de tema durante la revisión:** el estudio de ejercicio y colesterol (Wang 2017) resultó ser una revisión narrativa sin cifras, así que se reemplazó por el de ráfagas de actividad (Stamatakis 2022).
+
 ## 24 de diciembre de 2026: versión 2.141.0, 10 artículos nuevos de Pérdida de grasa
 
 **Por qué Pérdida de grasa:** estaba empatada como la categoría con menos artículos (25). Ahora tiene 35 y la app suma **411 artículos**.
