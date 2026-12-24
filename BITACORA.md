@@ -2,6 +2,19 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 24 de diciembre de 2026: versión 2.139.0, 20 desayunos nuevos
+
+**Por qué:** muchos de los 86 desayunos que había eran variantes de omelette y de avena. Este lote trae platillos distintos y la app llega a **490 recetas**.
+
+**Lote 2.139.0** (`scripts/recetas/recetas_m.py` y `construir_m.py`): 356 a 583 kcal por desayuno, con macros de la base de alimentos y etiquetas calculadas con `restricciones.py`.
+- **Con huevo:** revueltos con champiñones y epazote, tacos con calabacita y queso fresco, pochados sobre pan de centeno, pan pita con huevo cocido, huevos al albañil, enchiladas de huevo en salsa roja, motuleños ligeros (con plátano macho horneado en lugar de frito), frittata al horno, quesadillas con epazote, pan francés integral y muffins de avena con moras.
+- **Sin huevo:** bagel con salmón ahumado, plátano macho al horno con yogur, yogur con durazno y avena tostada, pan de centeno con requesón y pera, tostada con cottage y durazno, y avena horneada con manzana.
+- **Veganos:** avena con bebida de soya y durazno, licuado de zarzamora con tofu y tacos de tofu con calabacita.
+
+**Revisión:** el constructor rechazó la etiqueta «alta proteína» de la avena horneada (23 g en 460 kcal, justo en el límite), así que se quitó. La prueba ahora comprueba que ningún desayuno con avena, pan o bagel se marque sin gluten.
+
+**Pruebas:** recetas 74/0 (ahora revisa el lote 2.139.0), menú y dietas 12/0 y navegación 464/0.
+
 ## 23 de diciembre de 2026: versión 2.138.0, 10 artículos nuevos de Nutrición
 
 **Por qué Nutrición:** era la categoría con menos artículos de investigación (22). Ahora tiene 32 y la app suma **401 artículos**.
