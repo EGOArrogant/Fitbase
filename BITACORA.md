@@ -2,6 +2,27 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 24 de diciembre de 2026: versión 2.144.0, 10 artículos nuevos de Mujeres y etapas de vida
+
+**Por qué:** era la categoría con menos artículos de investigación (26, empatada con Suplementos). Ahora tiene 36 y la app suma **431 artículos**.
+
+**Bloque 18 (`data/articulos_inv17.py`):** como ya había muchos artículos de embarazo, ciclo menstrual y menopausia, el bloque cubre también la infancia, la adolescencia y la vejez. Son estudios de 2017 a 2026 comprobados en PubMed, con cifras del resumen oficial.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Niños activos y escuela | Álvarez-Bueno 2017 (10,205 niños) | Más atención en clase y algo mejores en matemáticas y lectura |
+| Niños con sobrepeso | Liu 2024 (29 estudios) | Cardio y pesas: mejor composición corporal y metabolismo |
+| Depresión y ansiedad en jóvenes | Singh 2026 (375 ensayos) | Efecto moderado en ambas |
+| Peso en el embarazo | Ruchat 2018 (84 estudios) | −32 % de ganancia excesiva |
+| Ejercicio en el embarazo y el parto | Davenport 2019 (113 estudios) | −24 % de parto instrumentado, sin más riesgos |
+| Síntomas de menopausia | Nguyen 2020 (9 ensayos) | Mejor calidad de vida física y emocional |
+| Fragilidad | Yang 2024 (28 ensayos) | El ejercicio multicomponente la mejora mucho |
+| Potencia en adultos mayores | Jiménez-Lupión 2023 (12 estudios) | Mejora la función relacionada con caídas (efecto pequeño) |
+| Sarcopenia | Li 2024 (10 ensayos) | Proteína de suero: más músculo; con pesas, más fuerza |
+| Sueño después de los 60 | Hasan 2022 (35 ensayos) | Lo mejor: resistencia muscular más caminata |
+
+**Honestidad en las cifras:** cuando un resultado fue pequeño o quedó en el límite de la significancia (potencia en mayores) o no apareció (bochornos), el artículo lo dice.
+
 ## 24 de diciembre de 2026: versión 2.143.0, 20 cenas nuevas
 
 **Por qué:** muchas de las 100 cenas que había eran variantes de fajitas, tostadas, quesadillas y sándwiches. Este lote trae platillos distintos y la app llega a **510 recetas**.
