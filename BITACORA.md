@@ -2,6 +2,16 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 24 de diciembre de 2026: versión 2.145.0, auditoría completa
+
+**Resultado:** 0 hallazgos en toda la página: 140 páginas por rol (cliente, profesional y público), en computadora y en celular, en tema claro y oscuro. Se revisaron 106 apartados del cliente, 123 del profesional y 390–393 del público. La auditoría incluye ya los artículos y las recetas nuevos de las versiones 2.141 a 2.144.
+
+**Enlace de la NOM-043 (pendiente, con causa identificada):**
+- El problema no es que el sitio del DOF esté caído: curl termina con el código 60, que significa que no puede validar el certificado de seguridad del sitio.
+- Los demás sitios funcionan con el mismo proxy, así que el rechazo viene del certificado de dof.gob.mx tal como llega a este entorno.
+- No se desactiva la verificación de seguridad para saltarlo; esa regla del entorno no se rompe.
+- El enlace se agregará cuando se pueda comprobar, desde este entorno o desde el equipo del dueño.
+
 ## 24 de diciembre de 2026: versión 2.144.0, 10 artículos nuevos de Mujeres y etapas de vida
 
 **Por qué:** era la categoría con menos artículos de investigación (26, empatada con Suplementos). Ahora tiene 36 y la app suma **431 artículos**.
