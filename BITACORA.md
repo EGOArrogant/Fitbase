@@ -2,6 +2,17 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 24 de diciembre de 2026: versión 2.140.0, auditoría completa con más cobertura
+
+**Resultado:** 0 hallazgos en 306 enlaces y en todas las páginas de los tres roles (cliente, profesional y público), en computadora y en celular, en tema claro y oscuro.
+
+**Se encontró y se corrigió un hueco en la auditoría:**
+- La primera corrida del día tampoco tuvo hallazgos, pero no revisó `/entrenar` ni `/zen`, que sí se habían revisado en la 2.135.
+- Las dos páginas funcionan bien; lo que pasa es que la auditoría descubre páginas siguiendo enlaces, y el enlace a «Entrenar» depende de si hay rutina ese día.
+- Ahora `qa/auditoria_completa.js` siempre incluye esas páginas (`FIJAS_SESION`). Con eso la cobertura subió a **140 páginas por rol** y a 106 apartados del cliente y 123 del profesional (antes 72 y 78).
+
+**Pendiente:** el sitio del DOF sigue sin responder, así que el enlace oficial de la NOM-043 continúa pendiente.
+
 ## 24 de diciembre de 2026: versión 2.139.0, 20 desayunos nuevos
 
 **Por qué:** muchos de los 86 desayunos que había eran variantes de omelette y de avena. Este lote trae platillos distintos y la app llega a **490 recetas**.
