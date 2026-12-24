@@ -2,6 +2,27 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 24 de diciembre de 2026: versión 2.141.0, 10 artículos nuevos de Pérdida de grasa
+
+**Por qué Pérdida de grasa:** estaba empatada como la categoría con menos artículos (25). Ahora tiene 35 y la app suma **411 artículos**.
+
+**Bloque 16 (`data/articulos_inv15.py`):** metaanálisis y ensayos clínicos de 2016 a 2022 comprobados en PubMed, con cifras del resumen oficial y sin repetir temas que ya existían.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Pesas sin dieta | Wewege 2022 (54 estudios) | −1.46 % de grasa corporal y menos grasa visceral |
+| Semaglutida | Wilding 2021, STEP 1 (1,961 personas) | −14.9 % de peso frente a −2.4 % con placebo |
+| Mantener lo bajado | Lundgren 2021 (195 personas) | Ejercicio más liraglutida: el doble de grasa perdida |
+| Adultos mayores con obesidad | Villareal 2017 (160 personas) | Cardio y pesas juntos: más función y menos músculo perdido |
+| Dieta mediterránea | Mancini 2016 (5 ensayos) | Igual que otras dietas y mejor que la baja en grasa |
+| Probióticos | Koutnikova 2019 (6,826 personas) | −0.94 kg solo en personas con sobrepeso |
+| Apps | Islam 2020 (12 estudios) | −1.07 kg |
+| Cenar tarde | Vujović 2022 | Más hambre y menos gasto de energía |
+| Psyllium | Darooghegi Mofrad 2020 (22 ensayos) | Sin efecto en el peso |
+| Mindfulness | Carrière 2018 (19 estudios) | −3.1 kg y menos conductas impulsivas al comer |
+
+**Cuidado:** los dos artículos de medicamentos (semaglutida y liraglutida) aclaran que requieren receta y seguimiento médico, y que el entrenamiento de fuerza y la proteína siguen siendo necesarios. No se simula ninguna indicación médica.
+
 ## 24 de diciembre de 2026: versión 2.140.0, auditoría completa con más cobertura
 
 **Resultado:** 0 hallazgos en 306 enlaces y en todas las páginas de los tres roles (cliente, profesional y público), en computadora y en celular, en tema claro y oscuro.
