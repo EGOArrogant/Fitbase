@@ -2,6 +2,17 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 25 de diciembre de 2026: versión 2.150.0, auditoría completa
+
+**Resultado:** 0 hallazgos en toda la página, con 140 páginas por rol (cliente, profesional y público), en computadora y en celular, en tema claro y oscuro. Incluye el contenido nuevo de las versiones 2.146 a 2.149: 30 artículos, 40 recetas y los dos artículos de suplementos que se reemplazaron.
+
+**Balance desde la 2.135 (15 versiones):**
+- **Artículos:** de 381 a 451. Se agregaron siete bloques de 10, uno por categoría, y la que tiene menos ahora es Nutrición, con 32.
+- **Recetas:** de 450 a 550. Se agregaron cinco lotes de 20: post-entrenos, colaciones, desayunos, cenas y post-entrenos sin licuados.
+- **Calidad:** se revisaron los 72 artículos antiguos (15 corregidos) y se corrigieron 2 artículos nuevos que repetían el estudio de otros. Las pruebas de artículos y de recetas tienen reglas nuevas que evitan repetir estos errores.
+
+**Pendiente:** el enlace de la NOM-043 sigue sin poder comprobarse (curl código 60 con el sitio del DOF).
+
 ## 25 de diciembre de 2026: versión 2.149.0, 20 colaciones nuevas
 
 **Por qué:** las colaciones eran el tipo con menos recetas después de los post-entrenos (72), y muchas eran variantes de yogur, cottage, hummus y edamame. Este lote trae opciones distintas y la app llega a **550 recetas**.
