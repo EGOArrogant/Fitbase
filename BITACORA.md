@@ -2,6 +2,33 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 25 de diciembre de 2026: versión 2.148.0, 10 artículos de Recuperación y sueño, y dos repeticiones corregidas
+
+**Bloque 20 (`data/articulos_inv19.py`):** Recuperación y sueño era la categoría con menos artículos de investigación (28). Ahora tiene 38 y la app suma **451 artículos**.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Agua fría para el dolor muscular | Machado 2016 (9 ensayos) | Algo menos de dolor; mejor a 10–15 °C por 10–15 min |
+| Recuperación activa | Ortiz 2019 (26 estudios) | 6–10 minutos suaves pueden ayudar; evidencia débil |
+| Entrenar según la VFC | Manresa-Rocamora 2021 | Ventaja pequeña en la condición física |
+| Baño tibio antes de dormir | Haghayegh 2019 (17 estudios) | 40–42.5 °C, 1–2 h antes: te duermes más rápido |
+| Ruido blanco | Riedy 2021 (38 estudios) | Evidencia muy débil; puede empeorar el sueño |
+| Luz brillante en la mañana | van Maanen 2016 (53 estudios) | Ayuda con el insomnio y el ritmo circadiano |
+| Lentes para la luz azul | Luna-Rangel 2025 (3 ensayos) | Sin efecto significativo |
+| Apnea del sueño | Lin 2024 (12 estudios) | −7 pausas respiratorias por hora |
+| Higiene del sueño | Ruan 2025 (42 ensayos) | Ayuda poco; la terapia funciona mejor |
+| Dormir más horas | Niu 2021 (17 estudios) | Darse más tiempo en cama sí aumenta el sueño |
+
+**Repeticiones encontradas y corregidas:**
+- Al revisar los temas de Recuperación se encontró que dos artículos que agregué hace poco repetían el mismo estudio que otros ya existentes:
+  - «Cafeína y sueño» (2.146.0) repetía a «Café y pre-entreno en la tarde» (Gardiner 2023).
+  - «Jugo de cereza ácida» (2.136.0) repetía a «Jugo de cereza ácida: ayuda un poco a recuperarte» (Hill 2021).
+- Se reemplazaron por temas nuevos de suplementos: **«Fenogreco y testosterona»** (Mansoori 2020; 4 ensayos, evidencia muy limitada) y **«Vitamina D y fuerza muscular»** (Abshirini 2020; efecto no significativo).
+- Así Suplementos sigue con 36 artículos, sin temas repetidos.
+- **Nueva regla en la prueba de artículos:** ningún artículo de los bloques 14 en adelante puede usar como estudio principal el estudio principal de otro artículo.
+
+**Pruebas:** artículos 34/0 (con la regla nueva) y navegación 464/0.
+
 ## 25 de diciembre de 2026: versión 2.147.0, 20 post-entrenos de comida real
 
 **Por qué:** los post-entrenos eran el tipo de receta con menos opciones (51), y casi la mitad eran licuados. Este lote es solo de comida y la app llega a **530 recetas**.
