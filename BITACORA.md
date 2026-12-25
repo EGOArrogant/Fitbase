@@ -2,6 +2,27 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 25 de diciembre de 2026: versión 2.151.0, 10 artículos nuevos de Nutrición
+
+**Por qué Nutrición:** era la categoría con menos artículos de investigación (32). Ahora tiene 42 y la app suma **461 artículos**.
+
+**Bloque 21 (`data/articulos_inv20.py`):** todos los estudios son de 2017 a 2025, comprobados en PubMed y con cifras del resumen oficial. Se revisaron los títulos de todas las categorías para no repetir temas.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Azúcar añadida | Huang 2023, BMJ (73 metaanálisis) | Menos de 25 g al día (6 cucharaditas) |
+| Dieta DASH | Filippou 2020 (30 ensayos) | −3.2/−2.5 mmHg, con o sin hipertensión |
+| Vegetariana o vegana | Dinu 2017 (96 estudios) | −25 % de enfermedad coronaria y −8 % de cáncer |
+| Potasio | Filippini 2020 (32 ensayos) | Suficiente ayuda; en exceso como suplemento, no |
+| Extracto de ajo añejo | Saadh 2024 (9 ensayos) | −4 mmHg, solo con más de 1,200 mg al día |
+| Jugo 100 % de fruta | Nguyen 2024 (42 estudios) | Suma peso por las calorías, sobre todo en niños |
+| Pescado | Jayedi 2018 (14 cohortes) | −4 % de mortalidad cardiovascular por cada 20 g al día |
+| Té | Kim y Je 2024 (38 cohortes) | 1.5–2 tazas: −10 % de mortalidad |
+| Papas fritas y diabetes | Mousavi 2025, BMJ | Fritas: +20 %; cocidas o al horno: sin relación |
+| Proteína vegetal y mortalidad | Naghshi 2020, BMJ (31 cohortes) | −8 % de mortalidad general |
+
+**Regla de antigüedad más estricta:** varios artículos de los bloques 14 a 20 usan estudios publicados en 2016, que en diciembre de 2026 ya tienen poco más de 10 años. Desde este bloque solo se usan estudios de 2017 en adelante. En este bloque se cambiaron tres estudios de 2016 por versiones más recientes (ajo y pescado) o por otro tema (proteína vegetal en lugar de avena).
+
 ## 25 de diciembre de 2026: versión 2.150.0, auditoría completa
 
 **Resultado:** 0 hallazgos en toda la página, con 140 páginas por rol (cliente, profesional y público), en computadora y en celular, en tema claro y oscuro. Incluye el contenido nuevo de las versiones 2.146 a 2.149: 30 artículos, 40 recetas y los dos artículos de suplementos que se reemplazaron.
