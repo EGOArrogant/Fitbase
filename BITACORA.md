@@ -2,6 +2,25 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 25 de diciembre de 2026: versión 2.147.0, 20 post-entrenos de comida real
+
+**Por qué:** los post-entrenos eran el tipo de receta con menos opciones (51), y casi la mitad eran licuados. Este lote es solo de comida y la app llega a **530 recetas**.
+
+**Lote 2.147.0** (`scripts/recetas/recetas_o.py` y `construir_o.py`): de 367 a 597 kcal y de 25 a 49 g de proteína por receta, con carbohidrato para reponer.
+- **Con pollo, pavo o pescado:** pasta integral con pollo, arroz rojo con pollo y frijoles, burrito integral, enfrijoladas rellenas de pollo, cuscús con atún, quinoa con pollo y mango, wrap de pavo, pan pita con pollo y hummus, pasta con pavo molido, tilapia con arroz y frijoles, sándwich de pollo en pan de centeno, bagel con huevo y pavo, esquites con pollo y yogur, y pollo en pipián verde con arroz.
+- **Vegetarianos:** plátano macho horneado con frijoles y huevo, arroz integral salteado con huevo y yogur con plátano y avena tostada.
+- **Veganos:** bowl de lentejas, arroz y tofu; tacos de soya texturizada; y tofu revuelto con papa.
+
+**Correcciones durante la construcción:**
+- Dos nombres ya existían; se cambió uno («Enfrijoladas rellenas de pollo») y el pozole se reemplazó por pollo en pipián, que no estaba.
+- El arroz rojo con pollo pasaba de 600 kcal; se ajustó la porción.
+- Se quitó «sin cocinar» del wrap, porque la tortilla se calienta.
+
+**La prueba de recetas** (85/0) ahora revisa este lote:
+- Que ninguna receta sea licuado.
+- Que todas tengan entre 300 y 600 kcal y al menos 20 g de proteína.
+- Que nada con soya, cuscús, pasta, pan o avena se marque sin gluten.
+
 ## 25 de diciembre de 2026: versión 2.146.0, 10 artículos nuevos de Suplementos
 
 **Por qué Suplementos:** volvió a ser la categoría con menos artículos de investigación (26). Ahora tiene 36 y la app suma **441 artículos**.
