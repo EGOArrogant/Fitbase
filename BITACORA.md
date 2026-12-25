@@ -2,6 +2,20 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 25 de diciembre de 2026: versión 2.149.0, 20 colaciones nuevas
+
+**Por qué:** las colaciones eran el tipo con menos recetas después de los post-entrenos (72), y muchas eran variantes de yogur, cottage, hummus y edamame. Este lote trae opciones distintas y la app llega a **550 recetas**.
+
+**Lote 2.149.0** (`scripts/recetas/recetas_p.py` y `construir_p.py`): de 129 a 287 kcal por colación, con macros de la base de alimentos y etiquetas calculadas con `restricciones.py`.
+- **Con proteína:** ceviche de camarón en vasito, nopales asados con panela, pera asada con yogur, dip de yogur con pepino, tofu marinado al horno y coctel de frutas con yogur y chía.
+- **Mexicanas y económicas:** totopos horneados con frijol y pico, mango con chile y pepitas, taco de frijol con nopal, mini quesadilla de panela, taco de huevo con aguacate y elote con limón y chile.
+- **Para antes de entrenar o algo dulce:** fresas con chocolate oscuro, dátiles con crema de cacahuate, bolitas energéticas de avena y cacao, y barritas caseras de avena y cacahuate.
+- **Otras:** mandarinas con pistaches, hummus de betabel, uvas con queso Oaxaca y guacamole con bastones de jícama.
+- 19 son vegetarianas y 11 veganas.
+- Los tips avisan de los alérgenos importantes: mariscos, cacahuate, frutos secos y ajonjolí.
+
+**Pruebas:** recetas 90/0 (ahora revisa este lote: entre 100 y 300 kcal y nada con soya, avena o pan marcado sin gluten), menú y dietas y navegación.
+
 ## 25 de diciembre de 2026: versión 2.148.0, 10 artículos de Recuperación y sueño, y dos repeticiones corregidas
 
 **Bloque 20 (`data/articulos_inv19.py`):** Recuperación y sueño era la categoría con menos artículos de investigación (28). Ahora tiene 38 y la app suma **451 artículos**.
