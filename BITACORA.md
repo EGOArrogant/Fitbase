@@ -2,6 +2,29 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 25 de diciembre de 2026: versión 2.146.0, 10 artículos nuevos de Suplementos
+
+**Por qué Suplementos:** volvió a ser la categoría con menos artículos de investigación (26). Ahora tiene 36 y la app suma **441 artículos**.
+
+**Bloque 19 (`data/articulos_inv18.py`):** metaanálisis de 2016 a 2025 comprobados en PubMed, con cifras del resumen oficial y sin repetir temas que ya existían.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Creatina y riñones | Naeini 2025 (21 estudios) | Sube la creatinina, pero la filtración renal no cambia |
+| Enjuague de carbohidratos | Brietzke 2019 (13 estudios) | Algo más de potencia; el tiempo no mejora |
+| L-carnitina | Pooyandjoo 2016 (9 ensayos) | −1.3 kg, y cada vez menos con el tiempo |
+| Cetonas en bebida | Valenzuela 2020 (13 ensayos) | No mejoran el rendimiento |
+| Glucosamina y condroitina | Zhu 2018 (30 ensayos) | La condroitina ayuda; la glucosamina, solo en la rigidez |
+| Vitamina D e infecciones | Jolliffe 2021 (46 ensayos) | Protección pequeña, mejor con dosis diarias |
+| Omega-3 y agujetas | Lv 2020 (12 ensayos) | Menos dolor, pero no al grado de notarse |
+| Creatina y depresión | Eckert 2025 (11 ensayos) | Efecto pequeño e incierto |
+| Cafeína y sueño | Gardiner 2023 (24 estudios) | −45 min de sueño; café 8.8 h antes de dormir |
+| Extracto de té verde | Asbaghi 2024 (59 ensayos) | Poco efecto en el peso; precaución con el hígado |
+
+**Cuidados:**
+- El artículo de creatina y riñones no cita la cifra de creatinina del resumen, porque su unidad parece un error tipográfico; solo dice que el aumento es pequeño.
+- Cuando un efecto no llega a ser clínicamente importante (omega-3 y agujetas, creatina y depresión), el artículo lo dice.
+
 ## 24 de diciembre de 2026: versión 2.145.0, auditoría completa
 
 **Resultado:** 0 hallazgos en toda la página: 140 páginas por rol (cliente, profesional y público), en computadora y en celular, en tema claro y oscuro. Se revisaron 106 apartados del cliente, 123 del profesional y 390–393 del público. La auditoría incluye ya los artículos y las recetas nuevos de las versiones 2.141 a 2.144.
