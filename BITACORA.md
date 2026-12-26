@@ -2,6 +2,22 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.170.0, 20 colaciones más y corrección de las cremas vegetales
+
+**Por qué:** las colaciones eran el tipo con menos recetas (112) después de la ronda de post-entrenos y cenas. Con este lote suben a 132 y la app llega a **690 recetas**.
+
+**Lote 2.170.0** (`scripts/recetas/recetas_w.py` y `construir_w.py`): de 129 a 264 kcal. Se revisaron los nombres contra todas las recetas; el licuado verde, los muffins de plátano y avena y la avena remojada ya existían y se cambiaron por otras.
+- **Con proteína:** queso panela asado con salsa verde, coctel de camarón ligero, ceviche de pescado con pepino, tostadas de jícama con atún, brochetas tipo caprese con panela, champiñones al ajillo con panela, sopa fría de pepino y yogur, requesón con frambuesas y mini burrito de pavo.
+- **Dulces sin azúcar o con muy poca:** paletas de yogur y mango, manzana al horno con nuez, frappé casero de café, smoothie bowl de fresa y plátano, y uvas congeladas.
+- **Otras:** chips de nopal horneados con guacamole, bastones de calabacita con parmesano, plátano con crema de almendra, kiwis con almendras, manzana con panela y galletas de arroz con aguacate y huevo.
+
+**Error corregido en el clasificador de restricciones** (`restricciones.py` y `servidor_go/nutricion_base.go`):
+- **El problema:** al construir el lote, la «Crema de almendra» salió como lácteo. La regla tomaba cualquier «crema» como lácteo, salvo la de cacahuate. Así, las cremas de almendra, nuez de la India, semilla de girasol y coco se ocultaban o se marcaban mal para quien sigue una dieta vegana o sin lácteos.
+- **La corrección:** ahora hay una lista de cremas vegetales, igual en Python y en Go. La crema de avellana con cacao y las cremas de sopa enlatadas sí llevan leche y siguen marcadas como lácteo.
+- **Comprobación:** la paridad de restricciones da igual en Go y Python para los 1451 alimentos.
+
+**Pruebas:** recetas 125/0, con una comprobación nueva de que la crema de almendra es vegana; paridad de restricciones correcta.
+
 ## 26 de diciembre de 2026: versión 2.169.0, 10 artículos nuevos de Nutrición
 
 **Por qué Nutrición:** era la categoría con menos artículos de investigación (42). Ahora tiene 52 y la app suma **531 artículos**.
