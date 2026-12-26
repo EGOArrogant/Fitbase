@@ -2,6 +2,20 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.190.0, 20 colaciones más
+
+**Por qué:** las colaciones eran el tipo con menos recetas (152). Con este lote suben a 172 y la app llega a **850 recetas**.
+
+**Lote 2.190.0** (`scripts/recetas/recetas_ae.py` y `construir_ae.py`): de 115 a 216 kcal. Se evitaron más variantes de yogur con fruta, cottage, galletas de arroz y huevos cocidos.
+- **Fruta de temporada:** tunas con limón y chile, higos con requesón, yogur con granada, durazno asado y calabaza de Castilla asada.
+- **Dulces con poco azúcar:** mousse de chocolate con aguacate, brownie de frijol negro sin harina, helado de plátano y galleta de arroz con chocolate oscuro.
+- **Saladas al horno:** papas con dip de yogur, coliflor estilo búfalo, bastones de camote y betabel asado con queso de cabra.
+- **Frescas:** ensalada de garbanzo en vasito, brochetas griegas con feta, rollitos de lechuga con pavo y hummus, ensalada de pepino con cacahuate, ensalada de wakame y dip de edamame con jícama.
+- **Bebida:** leche dorada con cúrcuma.
+- **Vegetarianas:** 19, de ellas 8 veganas, con el recordatorio de vitamina B12.
+
+**Pruebas:** recetas 169/0.
+
 ## 26 de diciembre de 2026: versión 2.189.0, 10 artículos nuevos de Pérdida de grasa
 
 **Por qué Pérdida de grasa:** junto con Salud y movimiento, era la categoría con menos artículos de investigación (55). Ahora tiene 65 y la app suma **612 artículos**.
