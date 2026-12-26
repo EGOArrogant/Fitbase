@@ -2,6 +2,33 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.184.0, 11 artículos nuevos de Recuperación y sueño
+
+**Por qué Recuperación y sueño:** era la categoría con menos artículos de investigación (48). Ahora tiene 59 y la app suma **592 artículos**.
+
+**Bloque 34 (`data/articulos_inv33.py`):** todos los estudios son de 2017 a 2025, comprobados en PubMed y con cifras del resumen oficial.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Dormir mejor mejora la salud mental | Scott 2021, Sleep Med Rev (65 ensayos) | Menos depresión, ansiedad y estrés |
+| Dormir poco durante una dieta | Wang 2018, Sleep (36 adultos) | Mismo peso perdido, pero menos grasa |
+| Dormir poco y pesas | Knowles 2018, JSAMS (17 estudios) | Bajan los ejercicios compuestos |
+| Melatonina | Fatemeh 2022, J Neurol (23 ensayos) | Mejora un poco la calidad del sueño |
+| Manzanilla | Kazemi 2024 (10 estudios) | Menos despertares, no más horas |
+| Música para dormir | Jespersen 2022, Cochrane (13 estudios) | Mejor calidad de sueño percibida |
+| Cinta en la boca | Rhee 2025, PLoS One (10 estudios) | Moda con riesgos |
+| Triptófano | Sutanto 2022, Nutr Rev | Menos tiempo despierto en la noche |
+| Pausas en adultos mayores | Yang 2022 (15 ensayos) | La pausa debe ser más corta que el tiempo entrenado |
+| Calor o frío para las agujetas | Wang 2021 (32 ensayos) | Los dos alivian el dolor |
+| Valeriana | Shinjyo 2020 (60 estudios) | Depende del producto |
+
+**Revisión de repetidos:**
+- Al comparar por DOI y PMC se encontraron 4 candidatos que ya estaban en la app, en otras categorías: Lamon 2021, Al Khatib 2017, Mah 2021 y Grgic 2019.
+- Se cambiaron por otros estudios y se agregó uno más.
+- Desde ahora, la búsqueda de repetidos se hace por DOI y PMC en todas las referencias, no solo por autor.
+
+**Pruebas:** artículos 48/0.
+
 ## 26 de diciembre de 2026: versión 2.183.0, auditoría completa
 
 **Resultado:** 0 hallazgos. Se revisaron 140 páginas por rol (cliente, profesional y público), en computadora y celular, en tema claro y oscuro, y 341 enlaces sin problemas. Incluye el contenido de las versiones 2.179 a 2.182.
