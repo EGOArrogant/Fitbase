@@ -2,6 +2,20 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.165.0, 20 post-entrenos más
+
+**Por qué:** el post-entreno seguía siendo el tipo con menos recetas (91). Con este lote sube a 111 y la app llega a **650 recetas**.
+
+**Lote 2.165.0** (`scripts/recetas/recetas_u.py` y `construir_u.py`): de 384 a 568 kcal y de 25 a 54 g de proteína. Ninguno es licuado. Se revisó contra las 630 recetas que ya había para no repetir platillos (tinga, chilaquiles, poke, enchiladas, salpicón y picadillo ya existían).
+- **Pollo:** teriyaki casero, a la naranja, al chipotle en tacos, gringas con piña, hamburguesa casera con papas al horno, arroz con champiñones al ajo, pasta en salsa de yogur y espinaca, y bowl de frijol negro con plátano macho.
+- **Res y cerdo:** bistec a la mexicana, res salteada al wok, camote con carne molida magra y lomo de cerdo a la plancha con camote y piña.
+- **Pescados y mariscos:** arroz con camarones a la mexicana, cuscús con camarones, tilapia a la mexicana con papas, pasta integral con atún y brócoli, y ensalada tibia de papa, huevo y atún.
+- **Vegetarianos:** waffles de avena y claras, revuelto de huevo y champiñones y, vegana, pasta boloñesa de lenteja y soya.
+
+**Ajuste:** el perejil fresco no existe en la base; se usó cilantro.
+
+**Pruebas:** recetas 115/0. Ahora revisa este lote: sin licuados, entre 300 y 600 kcal, 20 g o más de proteína, y nada con soya, pasta, pan, avena, cuscús o tortilla de harina marcado sin gluten.
+
 ## 26 de diciembre de 2026: versión 2.164.0, 10 artículos nuevos de Ganar músculo
 
 **Por qué Ganar músculo:** era la categoría con menos artículos de investigación (37). Ahora tiene 47 y la app suma **511 artículos**.
