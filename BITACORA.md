@@ -2,6 +2,32 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.169.0, 10 artículos nuevos de Nutrición
+
+**Por qué Nutrición:** era la categoría con menos artículos de investigación (42). Ahora tiene 52 y la app suma **531 artículos**.
+
+**Bloque 28 (`data/articulos_inv27.py`):** todos los estudios son de 2018 a 2025, comprobados en PubMed y con cifras del resumen oficial.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Sustituto de sal con potasio | Neal 2021, NEJM (20,995 personas) | −14 % de infartos cerebrales y −12 % de muertes |
+| Grasa saturada | Hooper 2020, Cochrane (15 ensayos) | Reducirla baja 21 % los eventos cardiovasculares |
+| Carne roja y procesada | Zeraatkar 2019 (55 cohortes) | Asociaciones muy pequeñas; certeza baja |
+| Lácteos | Dehghan 2018, PURE (136,384 personas) | Más de 2 porciones al día, menos mortalidad |
+| Arroz blanco | Bhavadharini 2020, PURE | Riesgo de diabetes solo con 3 tazas o más al día |
+| Huevo | Drouin-Chartier 2020, BMJ | Hasta un huevo al día no sube el riesgo |
+| Fermentados | Wastyk 2021, Cell | Más diversidad de microbiota y menos inflamación |
+| Saltarse el desayuno | Wang 2024 (9 cohortes) | Más mortalidad, con evidencia débil |
+| Dieta planetaria | Wang 2025 (37 cohortes) | Menos mortalidad y enfermedades crónicas |
+| Dieta MIND | Barnes 2023, NEJM (604 personas, 3 años) | No superó a la dieta control en la memoria |
+
+**Descartados por repetidos:** café (Poole 2017), cenar tarde (Vujović 2022) y DIETFITS (baja en grasa o en carbohidratos).
+
+**Honestidad en las cifras:**
+- Se corrigió el número de participantes del artículo de huevo para usar solo lo que dice el resumen.
+- Los artículos observacionales (carne, lácteos, desayuno, dieta planetaria) aclaran que muestran asociaciones.
+- El ensayo MIND reporta que no hubo diferencia.
+
 ## 26 de diciembre de 2026: versión 2.168.0, auditoría completa
 
 **Resultado:** 0 hallazgos con 140 páginas por rol (cliente, profesional y público), en computadora y celular, en tema claro y oscuro, y 341 enlaces revisados sin problemas. Incluye el contenido de las versiones 2.164 a 2.167 (20 artículos y 40 recetas) con el estilo de vidrio.
