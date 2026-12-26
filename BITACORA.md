@@ -2,6 +2,12 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.178.0, auditoría completa
+
+**Resultado:** 0 hallazgos con 140 páginas por rol (cliente, profesional y público), en computadora y celular, en tema claro y oscuro, y 341 enlaces revisados sin problemas. Incluye el contenido de las versiones 2.174 a 2.177 y la corrección de la miel de maple.
+
+**Totales:** 561 artículos y 750 recetas.
+
 ## 26 de diciembre de 2026: versión 2.177.0, 20 post-entrenos (16 vegetarianos) y corrección de la miel de maple
 
 **Por qué:** el post-entreno seguía siendo el tipo con menos recetas (131) y el lote anterior no tenía opciones vegetarianas. Este lote trae 16 vegetarianas, 9 de ellas veganas. El post-entreno sube a 151 y la app llega a **750 recetas**.
