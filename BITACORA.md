@@ -2,6 +2,33 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.161.0, 10 artículos nuevos de Suplementos
+
+**Por qué Suplementos:** era la categoría con menos artículos de investigación (36). Ahora tiene 46 y la app pasa los **500 artículos (501)**.
+
+**Bloque 25 (`data/articulos_inv24.py`):** todos los estudios son de 2018 a 2026, comprobados en PubMed y con cifras del resumen oficial.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Coenzima Q10 con estatinas | Qu 2018 (12 ensayos) | Menos dolor y calambres; no cambia la creatina cinasa |
+| Omega-3 y depresión | Liao 2019 (26 estudios) | Ayuda el EPA (60 % o más), no el DHA |
+| Berberina | Elahi Vahed 2026 (23 estudios) | −0.9 kg en promedio |
+| Vinagre de manzana | Hadi 2021 (9 ensayos) | −8 mg/dL de glucosa y −6 mg/dL de colesterol |
+| Colágeno y piel | De Miranda 2021 (19 ensayos) | Más hidratación y elasticidad en 90 días |
+| Taurina | Waldron 2018 (10 estudios) | Mejora moderada de la resistencia con una dosis |
+| Calcio en suplemento | Myung 2021 (13 ensayos) | +15 % de riesgo cardiovascular en posmenopáusicas (tema debatido) |
+| Probióticos y depresión | Asad 2025 (23 ensayos) | Menos síntomas como complemento |
+| Vitamina D y depresión | Wang 2024 (18 ensayos) | Efecto pequeño |
+| Ashwagandha y sueño | Cheah 2021 (5 ensayos) | Efecto pequeño, más claro con insomnio |
+
+**Descartados por repetidos:** extracto de ajo, psyllium y la proteína en polvo de Morton, que ya se citan en otros artículos.
+
+**Advertencias de seguridad:**
+- Los artículos de depresión aclaran que el suplemento no sustituye el tratamiento.
+- El de estatinas pide no suspenderlas sin hablar con el médico.
+- El de vinagre advierte del daño al esmalte si se toma sin diluir.
+- El de ashwagandha menciona los casos reportados de daño al hígado.
+
 ## 26 de diciembre de 2026: versión 2.160.0, auditoría completa
 
 **Resultado:** 0 hallazgos con 140 páginas por rol (cliente, profesional y público), en computadora y celular, en tema claro y oscuro, y 341 enlaces revisados sin problemas. Incluye el contenido de las versiones 2.156 a 2.159: 20 artículos y 40 recetas.
