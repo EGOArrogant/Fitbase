@@ -2,6 +2,23 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.182.0, 20 cenas más
+
+**Por qué:** las cenas eran el tipo con menos recetas (140). Con este lote suben a 160 y la app llega a **790 recetas**.
+
+**Lote 2.182.0** (`scripts/recetas/recetas_ab.py` y `construir_ab.py`): de 295 a 422 kcal. Se evitaron más fajitas, quesadillas, tostadas horneadas y sándwiches.
+- **Cocina mexicana:** tacos de huitlacoche con panela, tacos de flor de jamaica con frijol (vegana, aprovecha la flor del agua), sopa de milpa con panela, chiles poblanos rellenos de atún al horno (sin capear) y bistec encebollado con frijoles.
+- **Cocina de otros países:** ensalada griega con garbanzo y feta, berenjena a la parmesana horneada, ensalada de alubias con atún, rollos de col rellenos de pavo, pollo en salsa de cacahuate, ensalada tailandesa de pollo, bowl mediterráneo con tzatziki, pollo tandoori, y tilapia al pesto de albahaca.
+- **Vegetarianas y veganas:** 8 vegetarianas, 4 de ellas veganas (sopa de lenteja roja, revuelto de tofu, tacos de jamaica y coliflor rostizada con tahini).
+
+**Etiquetas:**
+- La sopa de milpa lleva caldo de pollo y no se marca vegetariana; su consejo indica usar caldo de verduras.
+- La crema de jitomate con pan no se marca sin gluten.
+- Se agregó una prueba para cada caso.
+- **Corrección de la prueba:** el patrón de gluten de la prueba nueva marcaba por error el tahini, porque su nombre dice «pasta de ajonjolí». Ahora solo cuenta la pasta de trigo. El clasificador de la app ya lo hacía bien.
+
+**Pruebas:** recetas 152/0.
+
 ## 26 de diciembre de 2026: versión 2.181.0, 10 artículos nuevos de Ganar músculo
 
 **Por qué Ganar músculo:** era la categoría con menos artículos de investigación (47). Ahora tiene 57 y la app suma **581 artículos**.
