@@ -2,6 +2,14 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.155.0, auditoría completa
+
+**Resultado:** 0 hallazgos en toda la página: 140 páginas por rol (cliente, profesional y público), en computadora y en celular, en tema claro y oscuro, y 341 enlaces sin problemas. Incluye el contenido de las versiones 2.151 a 2.154: 20 artículos y 40 recetas.
+
+**Totales actuales:** 471 artículos y 590 recetas.
+
+**Pendiente:** el enlace oficial de la NOM-043 sigue sin poder comprobarse (curl código 60 con el sitio del DOF).
+
 ## 26 de diciembre de 2026: versión 2.154.0, 20 post-entrenos más
 
 **Por qué:** los post-entrenos seguían siendo el tipo con menos recetas (71). Con este lote suben a 91 y la app llega a **590 recetas**.
