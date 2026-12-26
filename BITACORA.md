@@ -2,6 +2,21 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.154.0, 20 post-entrenos más
+
+**Por qué:** los post-entrenos seguían siendo el tipo con menos recetas (71). Con este lote suben a 91 y la app llega a **590 recetas**.
+
+**Lote 2.154.0** (`scripts/recetas/recetas_r.py` y `construir_r.py`): de 366 a 585 kcal y de 21 a 47 g de proteína por receta. Ninguno es licuado.
+- **Con huevo:** arroz a la cubana ligero (con plátano macho horneado), bowl de quinoa con huevo, tortilla española de papa (con papa cocida, no frita), bowl de garbanzo y arroz con huevo, tacos de huevo con nopales y camote salteado con huevo.
+- **Con pollo, atún o pescado:** ensalada de pasta con atún, pescado con papa al horno, fideos de arroz con pollo, tacos de pollo con papa, papa al horno rellena, molletes de pollo, torta de pollo con aguacate, arroz verde con pollo y atún a la mexicana.
+- **Con salmón ahumado:** bowl estilo sushi y pan de centeno con salmón y huevo.
+- **Veganos:** fideos soba con tofu y edamame, y tofu en salsa de cacahuate.
+- **Sin cocinar:** requesón con piña, avena y miel.
+
+**Ajustes:** a tres recetas les faltaba proteína para la etiqueta «alta proteína» y al arroz a la cubana le sobraban calorías. Se agregaron claras y se ajustaron porciones.
+
+**Pruebas:** recetas 100/0. Ahora revisa este lote: sin licuados, entre 300 y 600 kcal, 20 g o más de proteína, y nada con soya, soba, pasta, pan o avena marcado sin gluten.
+
 ## 26 de diciembre de 2026: versión 2.153.0, 10 artículos nuevos de Pérdida de grasa
 
 **Por qué Pérdida de grasa:** estaba empatada como la categoría con menos artículos (35). Ahora tiene 45 y la app suma **471 artículos**.
