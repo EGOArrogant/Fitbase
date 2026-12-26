@@ -2,6 +2,27 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.185.0, 20 desayunos más y corrección del muffin inglés
+
+**Por qué:** los desayunos eran el tipo con menos recetas (146). Con este lote suben a 166 y la app llega a **810 recetas**.
+
+**Lote 2.185.0** (`scripts/recetas/recetas_ac.py` y `construir_ac.py`): de 343 a 477 kcal. Se evitaron más variantes de avena cocida, hot cakes, molletes, omelettes y huevos a la mexicana.
+- **Cocina mexicana:** enmoladas de huevo, huevos en cazuelita con frijol, huevos con chorizo y nopales (con 1 cucharada de chorizo escurrido), huevos revueltos con huitlacoche y champurrado ligero de avena y cacao.
+- **Cocina de otros países:** congee de arroz con huevo, huevos benedictinos con salsa de yogur, huevos turcos con yogur, desayuno inglés ligero con alubias, omelette griego con feta y hash de camote.
+- **Dulces sin azúcar o con muy poca:** avena y panqué de calabaza de Castilla, waffles de plátano, pudín de chía con mango, bowl de zarzamora con kiwi y licuados de café o de manzana.
+- **Veganos:** 3 (pudín de chía, bowl de zarzamora y hot cakes con linaza en lugar de huevo).
+
+**Corrección del clasificador:**
+- Los huevos benedictinos aparecían como «sin gluten» porque la lista de gluten no reconocía «muffin inglés», que es pan de trigo.
+- Se agregó «muffin ingles» en `restricciones.py`. Go lee la misma lista desde `nucleo.json`, así que el cambio aplica en los dos.
+- Ahora «Muffin inglés», «Muffin inglés de trigo» y «Muffin inglés integral» cuentan como gluten. Los panqués ya contaban porque su nombre incluye «panqué».
+- No se agregó «muffin» a secas para que los muffins de huevo, que no llevan harina, sigan siendo sin gluten.
+- Paridad Python y Go: CORRECTA (1451 alimentos).
+
+**Revisión de referencias repetidas:** se revisaron por DOI y PMC todas las referencias de los bloques 32 a 34 y ninguna se repite. Las 28 referencias que comparten artículos distintos son guías y fichas de técnica anteriores que citan a propósito las mismas fuentes base.
+
+**Pruebas:** recetas 158/0.
+
 ## 26 de diciembre de 2026: versión 2.184.0, 11 artículos nuevos de Recuperación y sueño
 
 **Por qué Recuperación y sueño:** era la categoría con menos artículos de investigación (48). Ahora tiene 59 y la app suma **592 artículos**.
