@@ -2,6 +2,21 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.172.0, 20 post-entrenos más
+
+**Por qué:** el post-entreno seguía siendo el tipo con menos recetas (111). Con este lote sube a 131 y la app llega a **710 recetas**.
+
+**Lote 2.172.0** (`scripts/recetas/recetas_x.py` y `construir_x.py`): de 390 a 555 kcal y de 30 a 50 g de proteína. Ninguno es licuado. Se revisaron los nombres contra las 690 recetas; los huevos divorciados, los motuleños, el pozole, el mole y los chilaquiles verdes ya existían.
+- **Antojitos mexicanos ligeros:** sopes horneados de pollo, tlayuda ligera, huaraches de nopal con bistec, enchiladas suizas con yogur, tacos de pollo adobado con piña y fideo seco con pollo.
+- **Pollo:** al limón con orzo, empanizado al horno con avena y puré, al horno con papas, arroz frito, pan árabe con salsa de yogur y pepino, y milanesa al horno en sándwich.
+- **Pescados y mariscos:** salmón teriyaki, atún en salsa de jitomate con pasta, pasta con camarones al chipotle, arroz con atún y elote, y quinoa con camarones.
+- **Res:** bowl tex-mex de carne molida, papa rellena de carne molida y los huaraches.
+- **Bowl de quinoa:** con pollo, elote y frijol.
+
+**Nota:** este lote no incluye opciones vegetarianas; los lotes anteriores de post-entreno sí las tienen (tofu, soya, huevo y lenteja).
+
+**Pruebas:** recetas 130/0.
+
 ## 26 de diciembre de 2026: versión 2.171.0, 10 artículos nuevos de Pérdida de grasa
 
 **Por qué Pérdida de grasa:** estaba empatada con Salud y movimiento como la categoría con menos artículos de investigación (45). Ahora tiene 55 y la app suma **541 artículos**.
