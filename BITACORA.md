@@ -2,6 +2,30 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.156.0, 10 artículos nuevos de Salud y movimiento
+
+**Por qué Salud y movimiento:** volvió a ser la categoría con menos artículos de investigación (35). Ahora tiene 45 y la app suma **481 artículos**.
+
+**Bloque 23 (`data/articulos_inv22.py`):** el ejercicio en distintas enfermedades. Todos los estudios son de 2017 a 2025, comprobados en PubMed y con cifras del resumen oficial.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| EPOC grave | He 2023 (6 ensayos) | +53 m de caminata y menos falta de aire |
+| Insuficiencia cardiaca | Molloy 2024, Cochrane (60 ensayos) | Hospitalizaciones: 15.9 % frente a 23.8 % |
+| Parkinson | Ernst 2024, Cochrane (154 ensayos) | El baile y la marcha con equilibrio ayudan más |
+| Esclerosis múltiple | Razazian 2020 (31 estudios) | Menos fatiga |
+| Disfunción eréctil | Silva 2017 (7 ensayos) | +3.9 puntos en el índice de función |
+| Artritis reumatoide | Hu 2021 (10 revisiones) | Cualquier ejercicio es mejor que ninguno |
+| Dolor de hombro (manguito rotador) | Zhang 2025 (red de 7 ejercicios) | El fortalecimiento es lo más eficaz |
+| Defensas | Chastin 2021 | −31 % de infecciones y mejor respuesta a vacunas |
+| Escritorios de pie | Shrestha 2018, Cochrane (34 estudios) | −100 min sentado al día |
+| Dejar de fumar | Ussher 2019, Cochrane (24 ensayos) | El ejercicio no mostró ayudar a dejarlo |
+
+**Honestidad en las cifras:**
+- En esclerosis múltiple no se citan los números del resumen, porque están presentados de forma confusa.
+- En dejar de fumar, el artículo dice claramente que el ejercicio no mostró ayudar.
+- Se quitó un consejo que el estudio no respaldaba (que el ejercicio ayuda con el antojo).
+
 ## 26 de diciembre de 2026: versión 2.155.0, auditoría completa
 
 **Resultado:** 0 hallazgos en toda la página: 140 páginas por rol (cliente, profesional y público), en computadora y en celular, en tema claro y oscuro, y 341 enlaces sin problemas. Incluye el contenido de las versiones 2.151 a 2.154: 20 artículos y 40 recetas.
