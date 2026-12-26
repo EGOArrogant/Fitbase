@@ -2,6 +2,36 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.162.0, estilo de vidrio (bordes de luz y transparencias)
+
+**Pedido del dueño:** tomar como inspiración el estilo de una página de referencia que le gustó, sin cambiar el diseño ni los apartados de FitBase: solo los bordes y las transparencias, en tema claro y oscuro, y también en la portada. Revisó la vista previa de antes y después y la aprobó («me parece excelente diseño»).
+
+**De la referencia solo se tomó la técnica**, no su contenido ni su estructura:
+- Superficies translúcidas.
+- Borde fino de luz (blanco al 10–16 %) con un reflejo interior arriba.
+- Sombras suaves y desenfoque en lo que flota.
+
+**Nueva hoja `static/css/vidrio.css`:** se carga al final de `servidor_go/plantillas/base.html`, después de las hojas propias de cada página, como la portada. No borra estilos anteriores.
+- **Fondo ambiental:** fijo y en su propia capa, teñido con el color de cada sección (azul en Hoy, verde en Comer, naranja en Entrenar…), para que las transparencias se noten.
+- **Translúcidos sin desenfoque:**
+  - tarjetas, indicadores, barra lateral y recetas;
+  - botones secundarios, pestañas y campos.
+
+  Con fondo translúcido, borde de luz y reflejo interior. No llevan desenfoque porque en la 2.101 se vio que vuelve lenta la página.
+- **Con desenfoque:** solo lo que flota sobre el contenido. Las barras superior e inferior del celular son translúcidas. El buscador, las notificaciones, el menú y la invitación de la guía son más opacos para que su texto se lea bien.
+- **Portada:**
+  - barra superior de vidrio con borde de luz;
+  - botones secundarios translúcidos y tarjetas flotantes de vidrio sobre el teléfono;
+  - tarjetas de ejercicios y de planes, y etiquetas de perfiles, con el mismo vidrio.
+- **Accesibilidad:** si el sistema pide reducir transparencias, las superficies vuelven a ser sólidas. Al imprimir o guardar en PDF, el fondo es blanco y sin efectos.
+
+**Contraste:** la auditoría completa con el vidrio encontró 17 hallazgos, todos en tema claro. El naranja de «Entrenamiento de hoy», la píldora del grupo muscular en Ejercicios y el «Porciones y detalle» de Alimentos bajaron de 3:1 al quedar sobre superficies translúcidas. Se oscurecieron un poco solo esos textos chicos y solo en tema claro. Se volvió a medir con la misma función de la auditoría en 8 páginas, en claro y oscuro y en computadora y celular: 0 problemas de contraste. Solo queda la pantalla blanca del teléfono de muestra en la portada, que ya estaba aceptada por diseño.
+
+**Pruebas:**
+- Navegación 464/0.
+- Diagnóstico.
+- Prueba de actualización desde la 2.161.0.
+
 ## 26 de diciembre de 2026: versión 2.161.0, 10 artículos nuevos de Suplementos
 
 **Por qué Suplementos:** era la categoría con menos artículos de investigación (36). Ahora tiene 46 y la app pasa los **500 artículos (501)**.
