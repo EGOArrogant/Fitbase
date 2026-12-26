@@ -2,6 +2,30 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.179.0, 10 artículos nuevos de Suplementos
+
+**Por qué Suplementos:** era la categoría con menos artículos de investigación (46). Ahora tiene 56 y la app suma **571 artículos**.
+
+**Bloque 32 (`data/articulos_inv31.py`):** todos los estudios son de 2017 a 2025, comprobados en PubMed y con cifras del resumen oficial.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Magnesio y presión | Argeros 2025, Hypertension (38 ensayos) | −2.8 mmHg; −7.7 mmHg en hipertensos con medicamento |
+| Omega-3 y presión | Zhang 2022, JAHA (71 ensayos) | Dosis óptima de 2 a 3 g al día |
+| Cúrcuma y artrosis de rodilla | Wai 2025 (17 estudios) | Menos dolor, con certeza baja |
+| Cromo | Tsang 2019 (21 ensayos) | −0.75 kg; relevancia dudosa |
+| Bebidas energéticas | Fletcher 2017, JAHA (18 personas) | QT más largo y presión más alta que la cafeína sola |
+| Jengibre y cólicos | Moshfeghinia 2024 (24 estudios) | Tan eficaz como un antiinflamatorio |
+| Espirulina | Shiri 2025 | Mejora lípidos, presión y peso como complemento |
+| Vitamina K con D | Kuang 2020 (8 ensayos) | Más densidad ósea, mejor con K2 |
+| Leucina en sarcopenia | Huang 2025 (11 estudios) | Posible mejora, con evidencia baja |
+| Creatina y hueso en la posmenopausia | Chilibeck 2023 (237 mujeres, 2 años) | No cambió la densidad ósea |
+
+**Seguridad:**
+- Se advierte de interacciones con anticoagulantes (omega-3, cúrcuma y vitamina K).
+- Se pide no suspender los medicamentos para la presión.
+- Se recomienda elegir espirulina con certificación de pureza.
+
 ## 26 de diciembre de 2026: versión 2.178.0, auditoría completa
 
 **Resultado:** 0 hallazgos con 140 páginas por rol (cliente, profesional y público), en computadora y celular, en tema claro y oscuro, y 341 enlaces revisados sin problemas. Incluye el contenido de las versiones 2.174 a 2.177 y la corrección de la miel de maple.
