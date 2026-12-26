@@ -2,6 +2,29 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.189.0, 10 artículos nuevos de Pérdida de grasa
+
+**Por qué Pérdida de grasa:** junto con Salud y movimiento, era la categoría con menos artículos de investigación (55). Ahora tiene 65 y la app suma **612 artículos**.
+
+**Bloque 36 (`data/articulos_inv35.py`):** todos los estudios son de 2017 a 2024, comprobados en PubMed y con cifras del resumen oficial. Antes de escribir se revisó por DOI, PMC y PMID que ninguno estuviera ya en la app; el de vinagre de manzana ya existía y se descartó.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Horario de 8 horas o contar calorías | Liu 2022, NEJM (139 personas, 1 año) | Sin diferencia |
+| Comer temprano, de 7:00 a 15:00 | Jamshed 2022, JAMA IM (90 adultos) | −2.3 kg más |
+| Ayuno en días alternos | Trepanowski 2017, JAMA IM (100 adultos) | Igual peso, más abandono |
+| Dieta 5:2 | Sundfør 2018 (112 adultos, 1 año) | Igual peso, más hambre |
+| Cuánto cardio para bajar de peso | Jayedi 2024, JAMA Netw Open (116 ensayos) | −0.52 kg por cada 30 min/semana |
+| HIIT y grasa abdominal | Maillard 2018, Sports Med (39 estudios) | Menos grasa visceral |
+| Refresco sin azúcar en lugar de normal | McGlynn 2022, JAMA Netw Open (17 ensayos) | −1.06 kg |
+| Calorías en los menús | Crockett 2018, Cochrane (28 estudios) | −47 kcal por comida |
+| Semaglutida y músculo | Bikou 2024 (6 estudios) | Hasta 40 % del peso perdido puede ser masa magra |
+| Bajar 5 % ya mejora la salud | Ryan 2017 | Beneficios desde 5 % |
+
+**Descartado:** un ensayo de 2023 que dice que los abdominales reducen un poco la grasa del abdomen. Es un solo estudio y contradice al artículo de mito sobre la grasa localizada; se revisará si salen más estudios.
+
+**Pruebas:** artículos 50/0.
+
 ## 26 de diciembre de 2026: versión 2.188.0, auditoría completa
 
 **Resultado:** 0 hallazgos. Se revisaron 140 páginas por rol (cliente, profesional y público), en computadora y celular, en tema claro y oscuro, y 341 enlaces sin problemas. Incluye el contenido de las versiones 2.184 a 2.187.
