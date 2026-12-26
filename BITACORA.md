@@ -2,6 +2,19 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.159.0, 20 colaciones más
+
+**Por qué:** las colaciones eran el segundo tipo con menos recetas (92). Con este lote suben a 112 y la app llega a **630 recetas**.
+
+**Lote 2.159.0** (`scripts/recetas/recetas_t.py` y `construir_t.py`): de 133 a 232 kcal. Se evitaron las variantes de yogur con fruta, cottage, hummus y edamame, que ya eran muchas.
+- **Con proteína:** ensalada de atún con jícama, taco de atún con pico de gallo, galletas de arroz con salmón ahumado, toronja con cottage, pan de centeno con requesón, dip de requesón con hierbas, calabacitas asadas con panela y mini sándwich de pavo.
+- **Dulces sin azúcar añadida:** mug cake de avena y cacao, galletas de avena y plátano, chips de manzana horneados, brochetas de fruta con yogur, leche con cacao y plátano, y chocolate oscuro con almendras y mandarina.
+- **Semillas y fruta:** apio con crema de cacahuate, ciruelas con almendras, pera con girasol, palomitas con cacao, mezcla casera de semillas y kéfir con mango y linaza.
+
+**Advertencia añadida:** la receta con toronja avisa que puede interactuar con algunos medicamentos.
+
+**Pruebas:** recetas 110/0. Ahora revisa este lote: entre 100 y 300 kcal, y nada con pan o avena marcado sin gluten.
+
 ## 26 de diciembre de 2026: versión 2.158.0, 10 artículos nuevos de Mujeres y etapas de vida
 
 **Por qué esta categoría:** estaba empatada con Suplementos como la que tenía menos artículos (36). Ahora tiene 46 y la app suma **491 artículos**.
