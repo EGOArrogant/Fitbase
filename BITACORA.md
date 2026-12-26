@@ -2,6 +2,31 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.174.0, 10 artículos nuevos de Salud y movimiento
+
+**Por qué Salud y movimiento:** era la categoría con menos artículos de investigación (45). Ahora tiene 55 y la app suma **551 artículos**.
+
+**Bloque 30 (`data/articulos_inv29.py`):** el ejercicio en más enfermedades y lesiones comunes. Todos los estudios son de 2017 a 2024, comprobados en PubMed y con cifras del resumen oficial.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Asma | Hansen 2020 (11 estudios) | Mejor control y algo de función pulmonar |
+| Enfermedad renal crónica | Villanego 2020 | No daña el riñón y mejora capacidad y calidad de vida |
+| Tendón de Aquiles | van der Vlist 2021 (29 ensayos) | Ejercicios de pantorrilla como primer tratamiento |
+| Esguince de tobillo | de Vasconcelos 2018 (12 estudios) | El equilibrio lo previene 38 % |
+| Fibrilación auricular | Elliott 2023 (120 pacientes) | Sin arritmia al año: 40 % frente a 20 % |
+| Claudicación (mala circulación) | Lane 2017, Cochrane (32 ensayos) | Caminas más distancia sin dolor |
+| Colon irritable | Nunan 2022, Cochrane (11 ensayos) | Menos síntomas, con evidencia muy incierta |
+| Esquizofrenia | Yang 2024 (47 estudios) | Mejoran síntomas, ánimo y cognición |
+| COVID persistente | Zheng 2024 (23 estudios) | Menos fatiga y falta de aire |
+| Dolor en la parte de enfrente de la rodilla | Manojlović 2021 | Fortalecer la cadera además de la rodilla |
+
+**Descartados:**
+- Un estudio de Aquiles que medía frecuencia y no tratamiento.
+- La versión 2014 de la revisión de claudicación, porque se usó la de 2017.
+
+**Honestidad en las cifras:** se quitó una equivalencia en minutos de caminata que no venía en el resumen del estudio de esquizofrenia.
+
 ## 26 de diciembre de 2026: versión 2.173.0, auditoría completa
 
 **Resultado:** 0 hallazgos con 140 páginas por rol (cliente, profesional y público), en computadora y celular, en tema claro y oscuro, y 341 enlaces revisados sin problemas. Incluye el contenido de las versiones 2.169 a 2.172 y la corrección de las cremas vegetales.
