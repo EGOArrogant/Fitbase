@@ -2,6 +2,20 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.192.0, 20 cenas más
+
+**Por qué:** las cenas eran el tipo con menos recetas (160). Con este lote suben a 180 y la app llega a **870 recetas**.
+
+**Lote 2.192.0** (`scripts/recetas/recetas_af.py` y `construir_af.py`): de 288 a 516 kcal.
+- **Sopas y cremas:** caldo de albóndigas de pescado, crema de espinaca con huevo pochado, sopa de garbanzo con acelgas, caldo verde de pollo, crema de coliflor con pollo y sopa de cebolla ligera.
+- **Platos fuertes:** salmón con costra de ajonjolí, rollitos de pechuga con espárragos, pechuga en salsa de champiñones con arroz de coliflor, pollo al curry con yogur, fideos de calabacita con camarón y zarzuela de pescado.
+- **Ensaladas:** nizarda con atún, y quinoa con betabel y queso de cabra.
+- **Vegetarianas:** 7 (tortitas de brócoli, nopales rellenos de panela, ensalada de quinoa y 4 veganas: tofu con ejotes, calabaza bellota rellena, setas a la mexicana y berenjena rellena de lenteja).
+
+**Ajuste:** el chile de árbol seco no está en la base de alimentos y quedó como especia en los pasos.
+
+**Pruebas:** recetas 175/0. Hay una prueba nueva para que lo que lleva caldo de pollo o de res no se marque vegetariano.
+
 ## 26 de diciembre de 2026: versión 2.191.0, 10 artículos nuevos de Salud y movimiento
 
 **Por qué Salud y movimiento:** era la categoría con menos artículos de investigación (55). Ahora tiene 65 y la app suma **622 artículos**.
