@@ -2,6 +2,27 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.153.0, 10 artículos nuevos de Pérdida de grasa
+
+**Por qué Pérdida de grasa:** estaba empatada como la categoría con menos artículos (35). Ahora tiene 45 y la app suma **471 artículos**.
+
+**Bloque 22 (`data/articulos_inv21.py`):** todos los estudios son de 2018 a 2022, comprobados en PubMed, con cifras del resumen oficial y sin repetir temas.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Tirzepatida | Jastreboff 2022, NEJM (2,539 personas) | −15 a −21 % de peso frente a −3 % con placebo |
+| Dejar la semaglutida | Wilding 2022 (327 personas) | Se recuperan dos tercios del peso en un año |
+| Comer 12 % menos durante 2 años (CALERIE) | Kraus 2019 (218 personas) | −7.5 kg y mejor presión, colesterol e insulina |
+| Remisión de la diabetes (DiRECT) | Lean 2018, Lancet (306 personas) | 46 % en remisión; 86 % de quienes bajaron 15 kg |
+| Dietas bajas en carbohidratos y diabetes | Goldenberg 2021, BMJ (23 ensayos) | 57 % frente a 31 % de remisión a 6 meses; menos al año |
+| Nueces y peso | Li 2018 (68 estudios) | No engordan; ligera reducción de peso |
+| Dormir más | Tasali 2022 (80 personas) | 1.2 h más de sueño: −270 kcal al día |
+| Cafeína y peso | Tabrizi 2019 (13 ensayos) | Ayuda un poco; resultados muy variables |
+| Lácteos y peso | Geng 2018 (37 ensayos) | Ayudan solo dentro de un déficit |
+| Índice glucémico bajo | Perin 2022 (10 ensayos) | Ventaja solo en personas con obesidad |
+
+**Cuidados:** los artículos de medicamentos (tirzepatida y suspensión de semaglutida) y de diabetes (DiRECT y carbohidratos) aclaran que requieren receta o supervisión médica y que no se deben suspender medicamentos por cuenta propia.
+
 ## 26 de diciembre de 2026: versión 2.152.0, 20 comidas nuevas
 
 **Por qué:** las 161 comidas que había eran sobre todo variantes de bowl, tacos, caldos, pasta y arroz salteado. Este lote trae platillos distintos y la app llega a **570 recetas**.
