@@ -2,6 +2,19 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.180.0, 20 colaciones más
+
+**Por qué:** las colaciones eran el tipo con menos recetas (132). Con este lote suben a 152 y la app llega a **770 recetas**.
+
+**Lote 2.180.0** (`scripts/recetas/recetas_aa.py` y `construir_aa.py`): de 125 a 299 kcal. Se evitaron más variantes de yogur con fruta, cottage, hummus, edamame y galletas de arroz.
+- **Con proteína:** huevos rellenos de aguacate, chicharrones de panela al horno, tostadas de nopal con atún, champiñones rellenos de atún, pinchos de pollo con piña, bolitas de arroz con atún (estilo onigiri), brochetas de melón con jamón de pavo, rollos de jamón con espárragos, muffins de calabacita y queso, y gelatina de yogur con fresas.
+- **Dulces sin azúcar o con muy poca:** mango con «chamoy» casero, plátano congelado con chocolate oscuro, bolitas de requesón con coco, y yogur con durazno y pistache.
+- **Otras:** mini pizzas de pan pita, nachos de camote horneados, sándwich de requesón y pepino, licuado de pepino y piña, ensalada de frutas con chile y ceviche de champiñón (vegano).
+
+**Nota:** la gelatina lleva grenetina, que es de origen animal, y la app no la marca como vegetariana. Se agregó una prueba para comprobarlo.
+
+**Pruebas:** recetas 146/0.
+
 ## 26 de diciembre de 2026: versión 2.179.0, 10 artículos nuevos de Suplementos
 
 **Por qué Suplementos:** era la categoría con menos artículos de investigación (46). Ahora tiene 56 y la app suma **571 artículos**.
