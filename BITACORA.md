@@ -2,6 +2,31 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.181.0, 10 artículos nuevos de Ganar músculo
+
+**Por qué Ganar músculo:** era la categoría con menos artículos de investigación (47). Ahora tiene 57 y la app suma **581 artículos**.
+
+**Bloque 33 (`data/articulos_inv32.py`):** todos los estudios son de 2017 a 2025, comprobados en PubMed y con cifras del resumen oficial.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Curl femoral sentado o acostado | Maeo 2021, MSSE (20 adultos) | Sentado: +14 % frente a +9 % |
+| Tríceps por encima de la cabeza | Maeo 2023, EJSS (21 adultos) | Crecimiento sustancialmente mayor, con menos carga |
+| Hip thrust o sentadilla | Plotkin 2023, Front Physiol (34 jóvenes) | Mismo crecimiento de glúteos |
+| Sentadilla profunda o media | Kubo 2019, EJAP | Glúteo +6.7 % frente a +2.2 % |
+| Pantorrilla de pie o sentado | Kinoshita 2023, Front Physiol | Gemelo lateral +12.4 % frente a +1.7 % |
+| Pantorrilla en la parte baja | Kassiano 2023, JSCR (mujeres) | +15.2 % frente a +6.7 % con rango completo |
+| Volante de inercia | Núñez Sánchez 2017 (13 estudios) | Más músculo y fuerza en poco tiempo |
+| Velocidad o porcentaje del 1RM | Liao 2021, PLoS One (6 estudios) | Resultados iguales |
+| Electroestimulación tras la cirugía de ligamento cruzado | Li 2025 | Más fuerza de cuádriceps, sobre todo si se empieza pronto |
+| Volumen en adultos mayores | Radaelli 2025, Sports Med (151 ensayos) | Poco volumen ya mejora la función y el músculo |
+
+**Revisión:**
+- No se repitió ningún estudio: los artículos de Kassiano que ya existían son otros estudios.
+- Todos los artículos citados en «Revisa también» existen en la app.
+
+**Pruebas:** artículos 47/0.
+
 ## 26 de diciembre de 2026: versión 2.180.0, 20 colaciones más
 
 **Por qué:** las colaciones eran el tipo con menos recetas (132). Con este lote suben a 152 y la app llega a **770 recetas**.
