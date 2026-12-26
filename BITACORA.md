@@ -2,6 +2,27 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.164.0, 10 artículos nuevos de Ganar músculo
+
+**Por qué Ganar músculo:** era la categoría con menos artículos de investigación (37). Ahora tiene 47 y la app suma **511 artículos**.
+
+**Bloque 26 (`data/articulos_inv25.py`):** dudas prácticas de entrenamiento que no estaban cubiertas. Todos los estudios son de 2018 a 2025, comprobados en PubMed y con cifras del resumen oficial.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Ganar músculo con déficit | Murphy y Koehler 2022 | Con unas 500 kcal/día de déficit no se gana masa magra; la fuerza sí sube |
+| Unilateral o bilateral | Kassiano 2025 (9 estudios) | Mismo músculo; la fuerza es específica |
+| Mañana o tarde | Grgic 2019 (11 estudios) | Mismos resultados a cualquier hora |
+| Series en racimo | Davies 2021 (29 estudios) | Mismos resultados, posiblemente con menos fatiga |
+| Saltos (pliometría) | Arntz 2022 (15 estudios) | Crecimiento pequeño a moderado en cuádriceps |
+| 100 g de proteína de una vez | Trommelen 2023 | Respuesta mayor y de más de 12 h que con 25 g |
+| Parciales en estiramiento | Wolf 2025 (30 personas) | Igual que el rango completo |
+| Estiramiento crónico | Warneke 2024 (42 estudios) | Crecimiento pequeño, solo con mucho tiempo |
+| Estirar con peso entre series | Wadhi 2022 (26 personas) | No suma músculo |
+| Pesas antes que cardio | Eddens 2018 | +6.9 % de fuerza de piernas; mismo músculo |
+
+**Descartados por repetidos:** descarga, superávit, calentamiento y proteína antes de dormir, que ya tienen artículo en Recuperación o Nutrición.
+
 ## 26 de diciembre de 2026: versión 2.163.0, auditoría completa con el estilo de vidrio
 
 **Resultado:** 0 hallazgos con 140 páginas por rol (cliente, profesional y público), en computadora y celular, en tema claro y oscuro, y 341 enlaces revisados sin problemas. Confirma en toda la página que el estilo de vidrio de la 2.162.0 no deja textos con poco contraste, bloques blancos en tema oscuro ni desbordes, después del ajuste de los textos chicos de color.
