@@ -2,6 +2,29 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.186.0, 10 artículos nuevos de Nutrición (602 en total)
+
+**Por qué Nutrición:** era la categoría con menos artículos de investigación (52). Ahora tiene 62 y la app pasa de los 600: **602 artículos**.
+
+**Bloque 35 (`data/articulos_inv34.py`):** todos los estudios son de 2017 a 2025, comprobados en PubMed y con cifras del resumen oficial. Antes de escribir se revisó por DOI y PMC que ninguno estuviera ya en la app.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Ultraprocesados y 32 problemas de salud | Lane 2024, BMJ (9.9 millones de personas) | Evidencia convincente para muerte cardiovascular, diabetes y ansiedad |
+| Dos kiwis al día para el estreñimiento | Bayer 2022 (56 adultos) | Igual que el psyllium |
+| Impuesto a los refrescos en México | Colchero 2017, Health Affairs (6,645 hogares) | −7.6 % de compras en dos años |
+| Carne vegetal en lugar de carne | Fernández-Rodríguez 2025, AJCN (7 ensayos) | LDL −12 % |
+| Verduras de hoja verde y cerebro | Morris 2018, Neurology (960 adultos) | Equivale a 11 años menos de deterioro |
+| Nueces con diabetes tipo 2 | Fernández-Rodríguez 2022 (15 ensayos) | No hacen subir de peso |
+| Hongos y cáncer | Ba 2021 (17 estudios) | −34 % de riesgo (observacional) |
+| Avena y colesterol | Yu 2022 (13 ensayos) | LDL −0.27 mmol/L |
+| Aceite de coco | Neelakantan 2020, Circulation | LDL +10.5 mg/dL frente a otros aceites |
+| Tuna y nopal | Gouws 2020 (11 estudios) | La tuna baja el colesterol; la penca, poco |
+
+**Contenido mexicano:** el impuesto a los refrescos, la tuna y el nopal, los quelites dentro de las verduras de hoja verde y el huitlacoche dentro de los hongos.
+
+**Pruebas:** artículos 49/0.
+
 ## 26 de diciembre de 2026: versión 2.185.0, 20 desayunos más y corrección del muffin inglés
 
 **Por qué:** los desayunos eran el tipo con menos recetas (146). Con este lote suben a 166 y la app llega a **810 recetas**.
