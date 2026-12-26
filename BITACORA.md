@@ -2,6 +2,31 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.158.0, 10 artículos nuevos de Mujeres y etapas de vida
+
+**Por qué esta categoría:** estaba empatada con Suplementos como la que tenía menos artículos (36). Ahora tiene 46 y la app suma **491 artículos**.
+
+**Bloque 24 (`data/articulos_inv23.py`):** temas que no estaban cubiertos. Todos los estudios son de 2017 a 2025, comprobados en PubMed y con cifras del resumen oficial.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Síndrome premenstrual | Pearce 2020 (15 ensayos) | Menos síntomas, con estudios de baja calidad |
+| Endometriosis | Tennfjord 2021 (3 estudios) | Todavía no se sabe si alivia el dolor |
+| Depresión en el embarazo | Sánchez-Polán 2021 (15 estudios) | Las embarazadas inactivas tienen 16 % más depresión prenatal |
+| Diabetes gestacional | Brown 2017, Cochrane (11 ensayos) | Baja la glucosa de la madre; no hay datos del bebé |
+| Sueño en el embarazo | Yang 2020 (7 ensayos) | Mejor calidad del sueño; sin cambio en el insomnio |
+| Suelo pélvico en el embarazo | Woodley 2020, Cochrane | −62 % de escapes al final del embarazo |
+| Prolapso | ShahAli 2025 (8 estudios) | Mejor soporte del suelo pélvico |
+| Sueño en la menopausia | Qian 2023 (17 ensayos) | Menos insomnio |
+| Peso y fertilidad | Espinós 2020 (8 ensayos) | Más embarazos, sin más nacimientos y con más abortos |
+| Baile y deterioro cognitivo | Tao 2023 (29 estudios) | Mejor memoria, equilibrio y ánimo |
+
+**Descartados:** memoria después de los 50 (Northey) y hueso en la menopausia (LIFTMOR), porque ya se citan en otros artículos. Tampoco entraron la fatiga por cáncer, porque no es un tema específico de mujeres, ni el tai chi, porque el resultado era solo un protocolo.
+
+**Honestidad en las cifras:**
+- Endometriosis y fertilidad dicen claramente lo que no se ha demostrado.
+- El artículo de fertilidad advierte que los programas se asociaron con más abortos espontáneos.
+
 ## 26 de diciembre de 2026: versión 2.157.0, 20 desayunos más
 
 **Por qué:** el desayuno era el tipo principal con menos recetas (106). Con este lote sube a 126 y la app llega a **610 recetas**.
