@@ -2,6 +2,17 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.152.0, 20 comidas nuevas
+
+**Por qué:** las 161 comidas que había eran sobre todo variantes de bowl, tacos, caldos, pasta y arroz salteado. Este lote trae platillos distintos y la app llega a **570 recetas**.
+
+**Lote 2.152.0** (`scripts/recetas/recetas_q.py` y `construir_q.py`): de 417 a 618 kcal por comida, con macros de la base de alimentos y etiquetas calculadas con `restricciones.py`.
+- **Mexicanas:** tinga de pollo con arroz integral, pollo adobado al horno, carne asada con nopales y frijoles de la olla, rajas con pollo y elote (con yogur en lugar de crema), sopa seca de fideo con pollo, pescado al pastor con piña, lomo en salsa de naranja, salmón al chipotle y enchiladas rojas de panela al horno.
+- **Otras cocinas:** pollo al limón, pechuga rellena de espinaca y panela, ensalada César ligera (aderezo de yogur), bowl mediterráneo, pollo al jengibre, ensalada de coditos con yogur (sin mayonesa) y pavo con puré de camote.
+- **Veganas:** quinoa con frijol negro y mango, tacos de coliflor al pastor, guiso de calabaza de Castilla con garbanzo y tofu en pipián verde.
+
+**Revisión:** lo que lleva fideo, pasta, pan o salsa de soya no se marca sin gluten. La prueba de recetas (95/0) lo comprueba para este lote, junto con el rango de 350 a 700 kcal.
+
 ## 25 de diciembre de 2026: versión 2.151.0, 10 artículos nuevos de Nutrición
 
 **Por qué Nutrición:** era la categoría con menos artículos de investigación (32). Ahora tiene 42 y la app suma **461 artículos**.
