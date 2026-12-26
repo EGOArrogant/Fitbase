@@ -2,6 +2,18 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.167.0, 20 cenas más
+
+**Por qué:** con las cenas (120) se completa la ronda de tipos de receta. Con este lote suben a 140 y la app llega a **670 recetas**.
+
+**Lote 2.167.0** (`scripts/recetas/recetas_v.py` y `construir_v.py`): de 243 a 409 kcal, cenas ligeras con buena proteína. Se evitaron las fajitas, quesadillas, tostadas y sándwiches, que ya eran muchos, y se revisaron los nombres contra todas las recetas. El caldo de pollo, la ensalada César y la pechuga rellena ya existían y se cambiaron por otras.
+- **Sopas y cremas:** caldo de res ligero, sopa de fideo con pollo, crema de champiñones sin crema, minestrone con frijol, sopa de tofu y espinaca estilo oriental, y gazpacho con huevo.
+- **Ensaladas y frescas:** pollo con vinagreta de mostaza, espinaca con pollo, fresa y nuez, rollitos de lechuga con camarón y mango, salpicón de pollo y aguacate relleno de atún.
+- **Al horno o a la plancha:** pizza de tortilla con pollo, huevos al horno en salsa de jitomate (estilo shakshuka), brochetas de camarón, pollo a las finas hierbas, portobello relleno y pescado al ajillo.
+- **Bajas en carbohidrato:** tacos de lechuga con carne molida, arroz de coliflor con pollo y espagueti de calabacita.
+
+**Pruebas:** recetas 120/0. Ahora revisa este lote: entre 200 y 600 kcal, y nada con soya, pasta, pan, fideo o tortilla de harina marcado sin gluten.
+
 ## 26 de diciembre de 2026: versión 2.166.0, 10 artículos nuevos de Recuperación y sueño
 
 **Por qué Recuperación y sueño:** era la categoría con menos artículos de investigación (38). Ahora tiene 48 y la app suma **521 artículos**.
