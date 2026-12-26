@@ -2,6 +2,12 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.160.0, auditoría completa
+
+**Resultado:** 0 hallazgos con 140 páginas por rol (cliente, profesional y público), en computadora y celular, en tema claro y oscuro, y 341 enlaces revisados sin problemas. Incluye el contenido de las versiones 2.156 a 2.159: 20 artículos y 40 recetas.
+
+**Totales:** 491 artículos y 630 recetas.
+
 ## 26 de diciembre de 2026: versión 2.159.0, 20 colaciones más
 
 **Por qué:** las colaciones eran el segundo tipo con menos recetas (92). Con este lote suben a 112 y la app llega a **630 recetas**.
