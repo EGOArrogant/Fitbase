@@ -2,6 +2,27 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.191.0, 10 artículos nuevos de Salud y movimiento
+
+**Por qué Salud y movimiento:** era la categoría con menos artículos de investigación (55). Ahora tiene 65 y la app suma **622 artículos**.
+
+**Bloque 37 (`data/articulos_inv36.py`):** todos los estudios son de 2017 a 2024, comprobados en PubMed y con cifras del resumen oficial. Antes de escribir se revisó por DOI, PMC y PMID que ninguno estuviera ya en la app.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Fascitis plantar | Siriphorn 2020 (8 ensayos) | Estirar la planta del pie alivia más que estirar la pantorrilla |
+| Codo de tenista | Yoon 2021 (6 estudios, 429 personas) | Los excéntricos reducen el dolor |
+| Después de un infarto cerebral | Saunders 2020, Cochrane (75 estudios) | Mejor marcha y equilibrio |
+| TDAH en niños | Zhu 2023 (59 estudios) | Mejor atención y menos hiperactividad |
+| Subir escaleras | Arafa 2023 (7,282 adultos, 16.6 años) | Menos enfermedad cardiovascular (observacional) |
+| Caminata nórdica con sobrepeso | Sánchez-Lastra 2020 (12 estudios) | Mejora, pero no más que otros ejercicios |
+| Baile y salud mental | Fong Yan 2024, Sports Med (27 estudios) | Igual o mejor que otros ejercicios |
+| Deterioro cognitivo y demencia | Huang 2022 (71 ensayos) | Las pesas protegen más la cognición |
+| Incontinencia tras cirugía de próstata | Kannan 2018, Phys Ther | Los ejercicios de piso pélvico ayudan |
+| Lupus | O'Dwyer 2017 (11 estudios) | Seguro, con menos fatiga y depresión |
+
+**Pruebas:** artículos 51/0.
+
 ## 26 de diciembre de 2026: versión 2.190.0, 20 colaciones más
 
 **Por qué:** las colaciones eran el tipo con menos recetas (152). Con este lote suben a 172 y la app llega a **850 recetas**.
