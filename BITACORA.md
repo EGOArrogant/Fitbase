@@ -2,6 +2,10 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.163.0, auditoría completa con el estilo de vidrio
+
+**Resultado:** 0 hallazgos con 140 páginas por rol (cliente, profesional y público), en computadora y celular, en tema claro y oscuro, y 341 enlaces revisados sin problemas. Confirma en toda la página que el estilo de vidrio de la 2.162.0 no deja textos con poco contraste, bloques blancos en tema oscuro ni desbordes, después del ajuste de los textos chicos de color.
+
 ## 26 de diciembre de 2026: versión 2.162.0, estilo de vidrio (bordes de luz y transparencias)
 
 **Pedido del dueño:** tomar como inspiración el estilo de una página de referencia que le gustó, sin cambiar el diseño ni los apartados de FitBase: solo los bordes y las transparencias, en tema claro y oscuro, y también en la portada. Revisó la vista previa de antes y después y la aprobó («me parece excelente diseño»).
