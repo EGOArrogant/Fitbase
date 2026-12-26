@@ -2,6 +2,22 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.187.0, 20 post-entrenos más
+
+**Por qué:** los post-entrenos eran el tipo con menos recetas (151). Con este lote suben a 171 y la app llega a **830 recetas**.
+
+**Lote 2.187.0** (`scripts/recetas/recetas_ad.py` y `construir_ad.py`): de 420 a 568 kcal y de 28 a 57 g de proteína. No incluye licuados.
+- **Cocina mexicana:** carne en su jugo ligera, mixiote de pollo (con papel para hornear en lugar de la hoja), pollo pibil, puntas de res a la mexicana y pollo a la parrilla con elote y nopal.
+- **Cocina de otros países:** sopa estilo ramen, bibimbap coreano, lasaña de pavo con calabacita, arroz cremoso de champiñones, paella ligera, pollo kung pao, pad thai de tofu y casamiento centroamericano.
+- **Pescado y mariscos:** pasta con salmón, quinoa con salmón y espárragos, pescado en salsa de mango y tortitas de papa con atún al horno.
+- **Vegetarianas:** 4 (casamiento, pad thai, y dos veganas: tempeh kung pao endulzado con miel de maple y tofu a la diabla).
+
+**Ajustes:**
+- Tres recetas pasaban de 600 kcal: el ramen, el casamiento y el tempeh. Se redujo la porción de fideo, de arroz o de plátano.
+- Tres ingredientes no estaban en la base: eneldo seco, jarabe de agave y germinado de soya. Se cambiaron por eneldo fresco, miel de maple y germinado de frijol mungo.
+
+**Pruebas:** recetas 164/0.
+
 ## 26 de diciembre de 2026: versión 2.186.0, 10 artículos nuevos de Nutrición (602 en total)
 
 **Por qué Nutrición:** era la categoría con menos artículos de investigación (52). Ahora tiene 62 y la app pasa de los 600: **602 artículos**.
