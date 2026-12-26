@@ -2,6 +2,21 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.177.0, 20 post-entrenos (16 vegetarianos) y corrección de la miel de maple
+
+**Por qué:** el post-entreno seguía siendo el tipo con menos recetas (131) y el lote anterior no tenía opciones vegetarianas. Este lote trae 16 vegetarianas, 9 de ellas veganas. El post-entreno sube a 151 y la app llega a **750 recetas**.
+
+**Lote 2.177.0** (`scripts/recetas/recetas_z.py` y `construir_z.py`): de 438 a 587 kcal y 21 g o más de proteína.
+- **Veganos:** bowl de tofu teriyaki, tempeh salteado con arroz, tofu en salsa verde, burrito de frijol, arroz y tofu, curry de garbanzo, tacos de lenteja a la mexicana, ensalada de quinoa con edamame y mango, y bowl de soya texturizada.
+- **Vegetarianos:** pasta con lentejas y espinaca, pasta con requesón, hamburguesa de garbanzo, pan pita con falafel horneado, cuscús con garbanzo y huevo, garbanzos con espinaca y huevo, ensalada de pasta con huevo y garbanzo, y huevos con frijoles y plátano macho.
+- **Con carne o pescado:** pollo tikka con yogur, tacos de pescado empanizado al horno, bistec en salsa roja y pollo en salsa de cacahuate con fideos de arroz.
+
+**Error corregido en el clasificador** (`restricciones.py` y `servidor_go/nutricion_base.go`): la «Miel de maple» y la «Miel de caña» se marcaban como miel de abeja, así que quitaban la etiqueta vegana. Ahora no cuentan como miel. La paridad entre Go y Python se mantiene en los 1451 alimentos.
+
+**Ajustes:** cuatro recetas pasaban de 600 kcal y el curry no llegaba a 20 g de proteína. Se ajustaron arroz, aguacate y garbanzo.
+
+**Pruebas:** recetas 141/0, con comprobaciones nuevas de al menos 12 opciones vegetarianas y de que el tofu con maple es vegano.
+
 ## 26 de diciembre de 2026: versión 2.176.0, 10 artículos nuevos de Mujeres y etapas de vida
 
 **Por qué esta categoría:** estaba empatada con Suplementos como la que tenía menos artículos (46). Ahora tiene 56 y la app suma **561 artículos**.
