@@ -2,6 +2,25 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.176.0, 10 artículos nuevos de Mujeres y etapas de vida
+
+**Por qué esta categoría:** estaba empatada con Suplementos como la que tenía menos artículos (46). Ahora tiene 56 y la app suma **561 artículos**.
+
+**Bloque 31 (`data/articulos_inv30.py`):** embarazo, posparto, infancia, adolescencia y vejez. Todos los estudios son de 2017 a 2025, comprobados en PubMed y con cifras del resumen oficial.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Embarazo y parto prematuro | Wen 2017 (37 estudios) | −17 % en cohortes; los ensayos no lo confirman |
+| Mayores hospitalizados | Sáez de Asteasu 2024 (130 pacientes de 88 años) | Unos días de ejercicio mejoran la movilidad |
+| Pesas tras cáncer de mama | Hasenoehrl 2020 | No empeoran el linfedema y aumentan la fuerza |
+| Niños con TDAH | Sun 2022 (15 ensayos) | Mejor atención y funciones ejecutivas |
+| Niños con autismo | Ji 2023 (13 estudios) | Mejores habilidades motrices |
+| Pesas y mente después de los 60 | Coelho-Junior 2022 (18 estudios) | Mejor función cognitiva |
+| Especialización deportiva temprana | Bell 2018, Pediatrics | +81 % de lesiones por sobreuso |
+| Deporte en adolescentes | Panza 2020 (122,056 adolescentes) | Menos ansiedad y depresión |
+| Pantallas en la adolescencia | Haghjoo 2022 (44 estudios) | +27 % de sobrepeso |
+| Suelo pélvico después del parto | Beamish 2025, BJSM | −37 % de escapes y −56 % de prolapso |
+
 ## 26 de diciembre de 2026: versión 2.175.0, 20 desayunos más
 
 **Por qué:** el desayuno era el tipo con menos recetas (126). Con este lote sube a 146 y la app llega a **730 recetas**.
