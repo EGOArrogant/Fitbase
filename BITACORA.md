@@ -2,6 +2,12 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.188.0, auditoría completa
+
+**Resultado:** 0 hallazgos. Se revisaron 140 páginas por rol (cliente, profesional y público), en computadora y celular, en tema claro y oscuro, y 341 enlaces sin problemas. Incluye el contenido de las versiones 2.184 a 2.187.
+
+**Totales:** 602 artículos y 830 recetas.
+
 ## 26 de diciembre de 2026: versión 2.187.0, 20 post-entrenos más
 
 **Por qué:** los post-entrenos eran el tipo con menos recetas (151). Con este lote suben a 171 y la app llega a **830 recetas**.
