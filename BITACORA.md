@@ -2,6 +2,35 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.171.0, 10 artículos nuevos de Pérdida de grasa
+
+**Por qué Pérdida de grasa:** estaba empatada con Salud y movimiento como la categoría con menos artículos de investigación (45). Ahora tiene 55 y la app suma **541 artículos**.
+
+**Bloque 29 (`data/articulos_inv28.py`):** todos los estudios son de 2017 a 2025, comprobados en PubMed y con cifras del resumen oficial.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Cirugía bariátrica y diabetes | Schauer 2017, NEJM (150 pacientes, 5 años) | Glucosa controlada: 29 % con bypass y 23 % con manga frente a 5 % |
+| Keto o mediterránea con diabetes | Gardner 2022 (40 personas, cruzado) | La glucosa mejoró igual; la keto sube el LDL y cuesta más sostenerla |
+| Orforglipron en pastilla | Wharton 2025, NEJM (3,127 personas) | Hasta −11.2 % de peso; con receta |
+| Semaglutida en adolescentes | Weghuber 2022, NEJM (201 adolescentes) | IMC −16.1 %; con receta |
+| Programas conductuales | LeBlanc 2018, JAMA (122 ensayos) | −2.4 kg y −33 % de diabetes en prediabetes |
+| Sustitutos de comida | Astbury 2019 (23 ensayos) | −1.4 kg; −6.1 kg con apoyo intensivo |
+| Platos chicos | Vargas-Alvarez 2021 | Los platos chicos solos no ayudan; tazones y cucharas chicas, un poco |
+| Artrosis de rodilla y peso | Messier 2022, JAMA (823 personas) | −8 % de peso; mejora del dolor pequeña |
+| Bajar de peso en pareja o grupo | Jensen 2024 (24 ensayos) | Efecto al final del programa |
+| Relojes de actividad | Yen y Chiu 2019 (19 ensayos) | Ayudan, sobre todo con 12 semanas o más |
+
+**Descartados:**
+- La alimentación con horario restringido (Lowe 2020) ya estaba citada.
+- Un estudio de apetito era demasiado técnico (variante genética).
+- Otros resultados no respondían la pregunta: análisis de costos y estudios de evento cerebral.
+
+**Seguridad:**
+- Los artículos de medicamentos aclaran que requieren receta y seguimiento.
+- El de adolescentes, que la decisión es de un especialista.
+- El de cirugía menciona que el estudio tuvo financiamiento de la industria.
+
 ## 26 de diciembre de 2026: versión 2.170.0, 20 colaciones más y corrección de las cremas vegetales
 
 **Por qué:** las colaciones eran el tipo con menos recetas (112) después de la ronda de post-entrenos y cenas. Con este lote suben a 132 y la app llega a **690 recetas**.
