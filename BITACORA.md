@@ -2,6 +2,31 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.194.0, 10 artículos nuevos de Mujeres y etapas de vida
+
+**Por qué Mujeres y etapas de vida:** junto con Suplementos, era la categoría con menos artículos de investigación (56). Ahora tiene 66 y la app suma **632 artículos**.
+
+**Bloque 38 (`data/articulos_inv37.py`):** todos los estudios son de 2018 a 2025, comprobados en PubMed y con cifras del resumen oficial. Antes de escribir se revisó por DOI, PMC y PMID que ninguno estuviera ya en la app.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Entrar más tarde a la escuela | Yip 2022, Pediatrics (28 estudios) | Más sueño y mejor ánimo en adolescentes |
+| Ejercicio en el embarazo y el bebé | Davenport 2018, BJSM (135 estudios) | −39 % de bebés de más de 4 kg |
+| Yoga en el embarazo | Corrigan 2022 (29 estudios) | Menos ansiedad y un parto más corto |
+| Ejercicio intenso en el embarazo | Liu 2025 (16 ensayos) | Seguro; −55 % de diabetes gestacional |
+| Videojuegos de ejercicio en mayores | Chen 2021 (20 estudios) | Mejor equilibrio |
+| Terapia hormonal y músculo | Javed 2019, JAMA Netw Open (12 estudios) | No protege el músculo |
+| Mochilas escolares | Yamato 2018, BJSM (69 estudios) | No hay pruebas de que causen dolor de espalda |
+| Actividad física y fertilidad | Mena 2020, Hum Reprod (6,130 mujeres) | −18 % de problemas con peso normal |
+| Intervalos antes y después de la menopausia | Dupuit 2020 (38 estudios) | Más efecto antes de la menopausia |
+| Volver a correr después del parto | Woodroffe 2025, Sports Health | Regreso por etapas (recomendación de expertos) |
+
+**Revisión:**
+- Se descartó un protocolo de estudio sobre fertilidad que todavía no tenía resultados.
+- Se corrigió un título citado en «Revisa también» para que coincida con el artículo que ya existe.
+
+**Pruebas:** artículos 52/0.
+
 ## 26 de diciembre de 2026: versión 2.193.0, auditoría completa
 
 **Resultado:** 0 hallazgos. Se revisaron 140 páginas por rol (cliente, profesional y público), en computadora y celular, en tema claro y oscuro, y 341 enlaces sin problemas. Incluye el contenido de las versiones 2.189 a 2.192.
