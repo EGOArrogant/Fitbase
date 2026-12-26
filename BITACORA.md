@@ -2,6 +2,29 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.166.0, 10 artículos nuevos de Recuperación y sueño
+
+**Por qué Recuperación y sueño:** era la categoría con menos artículos de investigación (38). Ahora tiene 48 y la app suma **521 artículos**.
+
+**Bloque 27 (`data/articulos_inv26.py`):** todos los estudios son de 2017 a 2026, comprobados en PubMed y con cifras del resumen oficial.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Terapia para el insomnio en app | Hwang 2025 (29 ensayos, 9,475 personas) | Funciona; mejor con apoyo de un terapeuta |
+| Relojes de sueño | Chinoy 2021 (7 dispositivos) | Detectan bien el sueño, no tanto las fases |
+| Respiración lenta | Laborde 2022 (223 estudios) | Activa el sistema de descanso |
+| Yoga en mujeres | Wang 2020 (19 estudios) | Mejor calidad del sueño; sin efecto claro en el insomnio |
+| Tai chi | Li 2020 (20 ensayos) | Mejor calidad del sueño |
+| Aceite de lavanda | Shen 2026 (11 ensayos) | Ayuda un poco; evidencia limitada |
+| Manta con peso | Wong 2024 (9 estudios) | Menos ansiedad; efecto incierto en el sueño |
+| Agua fría o alternada | Higgins 2017 (23 estudios) | Agua fría para rendir al día siguiente; la alternada solo baja la fatiga percibida |
+| Dormir poco y dolor | Chang 2022 (31 estudios) | Más sensibilidad al dolor |
+| Jet lag en deportistas | Janse van Rensburg 2020 | Todavía no hay una estrategia probada |
+
+**Descartados:** el estudio de pistola de masaje (era de cuello, no de recuperación), uno de cronotipo (era de presión arterial) y uno de yoga solo en cáncer de mama.
+
+**Ajuste:** el consejo de luz para el jet lag dice «en los horarios de día del destino», porque la mejor hora depende de la dirección del viaje.
+
 ## 26 de diciembre de 2026: versión 2.165.0, 20 post-entrenos más
 
 **Por qué:** el post-entreno seguía siendo el tipo con menos recetas (91). Con este lote sube a 111 y la app llega a **650 recetas**.
