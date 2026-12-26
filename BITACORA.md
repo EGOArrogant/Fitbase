@@ -2,6 +2,18 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 26 de diciembre de 2026: versión 2.175.0, 20 desayunos más
+
+**Por qué:** el desayuno era el tipo con menos recetas (126). Con este lote sube a 146 y la app llega a **730 recetas**.
+
+**Lote 2.175.0** (`scripts/recetas/recetas_y.py` y `construir_y.py`): de 323 a 514 kcal. Se revisaron los nombres contra las 710 recetas para evitar más variantes de omelette, avena, hot cakes y bowls de yogur.
+- **Mexicanos:** gorditas horneadas de huevo con frijol, quesadillas de huevo y espinaca, huevos a la diabla, tacos de huevo con champiñones, molletes con champiñones y panela, burrito de claras con pavo, y tofu revuelto a la mexicana (vegano).
+- **Horneados sin azúcar añadida:** pan de elote, avena horneada de zanahoria (sabor a pastel de zanahoria) y hot cakes de camote.
+- **Salados:** crepas de espinaca y panela, huevos estrellados con papas al horno, bowl de huevo con arroz integral, omelette de papa y pan pita con hummus y huevo.
+- **Rápidos:** sándwich de cottage con fresas, sándwich de huevo y pavo, huevos cocidos con pan de centeno, licuado de papaya con avena y kéfir con avena y fresas.
+
+**Pruebas:** recetas 135/0.
+
 ## 26 de diciembre de 2026: versión 2.174.0, 10 artículos nuevos de Salud y movimiento
 
 **Por qué Salud y movimiento:** era la categoría con menos artículos de investigación (45). Ahora tiene 55 y la app suma **551 artículos**.
