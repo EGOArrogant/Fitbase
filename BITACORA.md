@@ -2,6 +2,21 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.204.0, 20 comidas más
+
+**Por qué:** las comidas eran el tipo con menos recetas (181). Con este lote suben a 201 y la app llega a **970 recetas**.
+
+**Lote 2.204.0** (`scripts/recetas/recetas_ak.py` y `construir_ak.py`): de 401 a 641 kcal. Se evitaron más bowls, tacos con salsa verde y arroces salteados.
+- **Cocina mexicana:** mole de olla, cochinita pibil con maciza magra, chiles en nogada ligeros (pavo y nogada de yogur), enmoladas de pollo, bistec ranchero, puerco con calabacitas, pescado zarandeado, pescado en salsa roja, lentejas con plátano macho, pollo asado con guacamole y soya guisada con papas.
+- **Cocina de otros países:** estofado de res, pollo rostizado con ensalada de papa con yogur, pulpo a la gallega, hamburguesa de salmón, ropa vieja, salmón glaseado con miel y mostaza, y camarones empanizados con coco al horno.
+- **Veganas:** tofu en mole, hamburguesa de frijol negro y quinoa, y soya guisada.
+
+**Ajustes:**
+- El pescado zarandeado quedaba en 349 kcal, por debajo del mínimo de una comida, así que se subió el arroz.
+- Se quitó un «:=» de la receta de chiles en nogada, siguiendo la regla del proyecto.
+
+**Pruebas:** recetas 201/0.
+
 ## 27 de diciembre de 2026: versión 2.203.0, auditoría completa
 
 **Resultado:** 0 hallazgos. Se revisaron 140 páginas por rol (cliente, profesional y público), en computadora y celular, en tema claro y oscuro, y 341 enlaces sin problemas. Incluye el contenido de las versiones 2.199 a 2.202.
