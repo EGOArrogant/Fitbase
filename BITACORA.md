@@ -2,6 +2,23 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.226.0, 20 comidas más
+
+**Por qué:** terminado el 3D, se vuelve al contenido. Entre las comidas predominaban los bowls, los tacos y la pechuga con arroz, así que este lote suma platillos distintos. Las comidas pasan de 201 a 221 y la app llega a **1,050 recetas**.
+
+**Lote 2.226.0** (`scripts/recetas/recetas_ao.py` y `construir_ao.py`): de 402 a 605 kcal; 7 vegetarianas (5 veganas) y 13 con carne o pescado.
+- **Mexicanas:** sopa de tortilla con pollo, caldo tlalpeño con garbanzo, tlacoyos de frijol con nopales, fajitas de arrachera, muslos de pollo con verdolagas, pechuga con flor de calabaza y elote, tilapia a la talla y tacos de setas al pastor (vegana).
+- **Pescados:** salmón sobre lentejas guisadas, atún sellado con ensalada de nopal y sardinas en salsa de tomate con arroz.
+- **Vegetales:** curry de garbanzo y coliflor, pasta integral con brócoli y garbanzo, fideos de arroz con tofu y berenjenas rellenas de lenteja.
+- **Otras:** pollo al ajillo con champiñones, lomo con piña al horno y camote, wrap de pollo con hummus, calabacitas rellenas de pavo y moros con cristianos con huevo.
+
+**Ajustes:**
+- Una receta repetía el nombre de otra que ya existía, así que se renombró a «Salmón a la plancha sobre lentejas guisadas».
+- El queso panela tiene valores distintos en las recetas y en la base. Para no modificar datos históricos, se usó queso fresco.
+- El ajo, el comino y el epazote se indican en los pasos.
+
+**Pruebas:** recetas 221/0 (con 6 revisiones nuevas del lote), navegación 464/0 y diagnóstico 30/0.
+
 ## 27 de diciembre de 2026: versión 2.225.0, sentadilla hack a 45°: las 29 máquinas del catálogo ya tienen modelo 3D
 
 **Qué se hizo:**

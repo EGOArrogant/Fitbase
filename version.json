@@ -1,35 +1,35 @@
 {
-  "version": "2.225.0",
-  "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/versiones/fitapp-2.225.0.zip",
-  "sha256": "26d1b72a1e3007e666f1e154f88cf66190cedd9611201f7e50d013e89d6f33fa",
-  "notas": "Sentadilla hack a 45° en 3D: todas las máquinas del catálogo tienen modelo",
+  "version": "2.226.0",
+  "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/versiones/fitapp-2.226.0.zip",
+  "sha256": "ff69c1ebdf69d8757e9c6ddc42cc239f46569da0d12f25f08a26f49a0fa0fc25",
+  "notas": "20 comidas más: 1,050 recetas",
   "go": {
-    "version": "2.225.0",
+    "version": "2.226.0",
     "archivos": {
       "windows-amd64": {
         "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/binarios/fitbase-go-windows-amd64.gz",
-        "sha256": "be1334624246cad15d0d305772dcf074e3475231bb53b556e4d5d06838dd5e59",
-        "bytes": 12577617
+        "sha256": "2414ebaa85760677b57b8dcfbd8997e57ad57c9ceb0965d1bf11ef35d9ebff22",
+        "bytes": 12583067
       },
       "linux-amd64": {
         "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/binarios/fitbase-go-linux-amd64.gz",
-        "sha256": "f115ecdf1dd4fbed591b2f487e0bae53fbde22646d1ff4fe750c9c2ce627895b",
-        "bytes": 12450098
+        "sha256": "5868dc3b1b053fba6222b5e9e4d3b2673cce2fef78d23c792fec3f602ea54e84",
+        "bytes": 12454185
       },
       "linux-arm64": {
         "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/binarios/fitbase-go-linux-arm64.gz",
-        "sha256": "48ed9f28f846b4a1aae58ca4a1e65f0ec5d5a6949f6de738b9192f9941c96ae4",
-        "bytes": 11414617
+        "sha256": "3d705bf144cba26ecf92b21725b2f64684b16c68893e79875f356073cf221083",
+        "bytes": 11419733
       },
       "darwin-arm64": {
         "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/binarios/fitbase-go-darwin-arm64.gz",
-        "sha256": "731ef81373a8f7636d2560e3d537079aa750c966a0c06055f291f45d1ff232c4",
-        "bytes": 11832791
+        "sha256": "383e3d02cd771527d0c98bbc6a776a0a618e09157772bbed28afa2bcd0c83eeb",
+        "bytes": 11837140
       },
       "darwin-amd64": {
         "url": "https://raw.githubusercontent.com/EGOArrogant/Fitbase/main/binarios/fitbase-go-darwin-amd64.gz",
-        "sha256": "281fa9f5dc8d0b7ca0cfab4e4c045cd32c56532d7a6b9c5ed13b4b6de522a2c3",
-        "bytes": 12562042
+        "sha256": "7042585eaebeb065bc7babbbe441fe97f682cdecdfc576e81e3f0eefc2e9ed53",
+        "bytes": 12568242
       }
     }
   }
