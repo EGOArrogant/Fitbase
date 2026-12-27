@@ -2,6 +2,29 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.197.0, 10 artículos nuevos de Ganar músculo
+
+**Por qué Ganar músculo:** volvió a ser la categoría con menos artículos de investigación (57). Ahora tiene 67 y la app suma **652 artículos**.
+
+**Bloque 40 (`data/articulos_inv39.py`):** todos los estudios son de 2018 a 2026, comprobados en PubMed y con cifras del resumen oficial. Antes de escribir se revisó por DOI, PMC y PMID que ninguno estuviera ya en la app; uno sobre diferencias entre sexos ya existía y se descartó.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Qué tan cerca del fallo | Robinson 2024, Sports Med | Importa más para el músculo que para la fuerza |
+| Una semana sin entrenar | Coleman 2024, PeerJ (39 entrenados) | Mismo músculo, un poco menos de fuerza |
+| Curl nórdico | Cuthbert 2020, Sports Med (13 estudios) | Poco volumen basta |
+| Subir repeticiones o subir peso | Plotkin 2022, PeerJ (43 entrenados) | Las dos formas funcionan |
+| Press inclinado | Chaves 2020 (47 hombres) | Más crecimiento en la parte alta del pecho |
+| Sentadilla o extensión de rodilla | Kassiano 2026, JSCR (63 mujeres) | Cada una hace crecer una parte distinta |
+| Creatina con pesas | Burke 2023 (10 estudios) | Un poco más de grosor muscular |
+| Pesas en mujeres | Hagstrom 2020, Sports Med (24 estudios) | Grandes mejoras de fuerza y músculo |
+| Proteína antes de dormir en mayores | Holwerda 2018, J Nutr (41 hombres) | No sumó más músculo |
+| Una sesión por semana durante años | Steele 2023 (14,690 personas) | +50 a 60 % de fuerza a los 6 años |
+
+**Revisión:** se quitó una frase sobre el consumo de proteína de los participantes que no aparecía en el resumen del estudio.
+
+**Pruebas:** artículos 54/0.
+
 ## 27 de diciembre de 2026: versión 2.196.0, 10 artículos nuevos de Suplementos
 
 **Por qué Suplementos:** volvió a ser la categoría con menos artículos de investigación (56). Ahora tiene 66 y la app suma **642 artículos**.
