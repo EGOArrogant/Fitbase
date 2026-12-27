@@ -2,6 +2,21 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.225.0, sentadilla hack a 45°: las 29 máquinas del catálogo ya tienen modelo 3D
+
+**Qué se hizo:**
+- **Pose nueva de la sentadilla hack:** el tronco va recargado en el respaldo a unos 50° y los pies adelante, en la plataforma. Antes era casi una sentadilla vertical que no correspondía a la máquina.
+  - La pose se ajustó con mediciones de la figura para que la cadera baje en la misma línea que la espalda (trayectoria a 50°, tronco a 49.6°). Así la espalda se desliza por los rieles, como en la máquina real.
+- **Máquina en 3D:**
+  - estructura fija: rieles a 50°, bastidor, postes traseros, base de 2.1 m, plataforma inclinada 15°, topes de seguridad y porta discos de almacenamiento;
+  - carro que sigue la espalda en cada cuadro: respaldo, hombreras, asas y porta discos.
+
+  Medidas dentro de las fichas: Hammer Strength ≈ 2160 × 1550 × 1530 mm y BodyKore CF2175 ≈ 2057 × 1397 × 1626 mm.
+- **Animación del ejercicio y vista 3D de la ficha** con rieles, plataforma y un respaldo que acompaña la espalda (`respaldo` en la pose, también en `scripts/anatomia/pagina.js`). Se generaron otra vez sus imágenes, miniaturas, videos y animación estudio.
+- Con esta versión, **las 29 máquinas y equipos del catálogo tienen su modelo 3D**. La prueba ahora revisa que una dirección inexistente no muestre visor.
+
+**Lo que sigue:** volver al contenido (bloques de artículos y lotes de recetas) y la auditoría cada 5 versiones.
+
 ## 27 de diciembre de 2026: versión 2.224.0, banco predicador y suspensión TRX en 3D; curl predicador sentado
 
 **Qué se hizo:**
