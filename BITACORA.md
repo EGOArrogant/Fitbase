@@ -2,6 +2,20 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.199.0, 20 post-entrenos más
+
+**Por qué:** los post-entrenos eran el tipo con menos recetas (171). Con este lote suben a 191 y la app llega a **910 recetas**.
+
+**Lote 2.199.0** (`scripts/recetas/recetas_ah.py` y `construir_ah.py`): de 387 a 581 kcal y de 30 a 56 g de proteína. No incluye licuados.
+- **Cocina mexicana:** tacos árabes de pollo, lomo en adobo, puchero ligero de res, carnitas ligeras con maciza, quesadillas de tinga, arroz con pollo a la jardinera, pescado con arroz verde y pollo en salsa verde con papas.
+- **Cocina de otros países:** hamburguesa de res magra con camote, pasta al pesto con pollo, res teriyaki, pollo shawarma, sándwich cubano ligero, arroz caldoso de mariscos, albóndigas de pavo con pasta y ensalada de pasta con pollo.
+- **Pescado:** salmón al horno con papas y ejotes, y pasta con camarón al ajillo.
+- **Veganas:** tofu al curry y burrito de tempeh.
+
+**Ajuste:** 4 recetas pasaban de 600 kcal (el tofu al curry, las quesadillas de tinga, las albóndigas y el burrito). Se redujeron un poco las porciones de arroz, tortilla, pasta, leche de coco y aguacate.
+
+**Pruebas:** recetas 185/0.
+
 ## 27 de diciembre de 2026: versión 2.198.0, auditoría completa
 
 **Resultado:** 0 hallazgos. Se revisaron 140 páginas por rol (cliente, profesional y público), en computadora y celular, en tema claro y oscuro, y 341 enlaces sin problemas. Incluye el contenido de las versiones 2.194 a 2.197.
