@@ -2,6 +2,25 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.220.0, peso libre en 3D (26 fichas con 3D)
+
+**Qué se hizo:**
+- **Catálogo:** tres fichas nuevas, sin quitar nada.
+
+  | Ficha | Ejercicio en 3D | Qué tiene |
+  |---|---|---|
+  | Mancuernas y su rack | Curl con mancuernas | Rack de 3 niveles con 15 pares hexagonales |
+  | Pesas rusas y su rack | Swing con pesa rusa | Rack de 2 niveles con 8 pesas |
+  | Barra olímpica, barra Z y discos | Peso muerto | Árbol de discos con porta barras, barra Z y barra olímpica guardadas |
+
+- **Peso en las manos:** con la figura anatómica, las mancuernas y pesas siguen sus manos, y la barra de la mancuerna queda perpendicular al antebrazo.
+- **Encuadre:** abarca la máquina y la figura completa en las 26 fichas con 3D.
+- **Medición:** lo guardado en los racks no cuenta para sus medidas, igual que en las fichas técnicas.
+
+**Pruebas:**
+- Máquinas 3D: 110/0 en el peso libre, banca y caminadora, con el encuadre nuevo.
+- Para los racks se piden al menos 5 piezas, porque tienen menos que una máquina.
+
 ## 27 de diciembre de 2026: versión 2.219.0, cardio en 3D (23 máquinas)
 
 **Máquinas nuevas:**
