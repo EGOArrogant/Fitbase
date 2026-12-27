@@ -2,6 +2,20 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.206.0, 20 desayunos más
+
+**Por qué:** los desayunos eran el tipo con menos recetas (186). Con este lote suben a 206 y la app llega a **990 recetas**.
+
+**Lote 2.206.0** (`scripts/recetas/recetas_al.py` y `construir_al.py`): de 319 a 480 kcal.
+- **Cocina mexicana:** huevos en caldillo de jitomate, tortitas de plátano macho con queso al horno (inspiradas en Veracruz), huevos cocidos con aguacate y tortilla tostada, licuado de guayaba y bowl de amaranto con yogur y mango.
+- **Con proteína:** burrito de huevo y pollo, omelette de jamón de pavo, hash de papa con pavo y huevo, sándwich de pollo con aguacate y muffin inglés con huevo y pavo.
+- **Dulces:** crepas de avena con plátano, bowl de quinoa con frutos rojos, pan de centeno con requesón y fresas, yogur con mango y coco, licuado de betabel con fresa y ensalada de frutas con requesón.
+- **Veganos:** arroz con leche de soya, pudín de chía con café, tofu revuelto en pan pita y avena con bebida de almendra.
+
+**Ajuste:** se quitó una expresión con «:=» que se había colado en la receta de tortitas de plátano.
+
+**Pruebas:** recetas 206/0.
+
 ## 27 de diciembre de 2026: versión 2.205.0, 10 artículos nuevos de Nutrición
 
 **Por qué Nutrición:** volvió a ser la categoría con menos artículos de investigación (62). Ahora tiene 72 y la app suma **672 artículos**.
