@@ -2,6 +2,31 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.212.0, 10 artículos nuevos de Mujeres y etapas de vida (702 artículos)
+
+**Por qué Mujeres y etapas de vida:** junto con Ganar músculo, era de las categorías con menos artículos de investigación (66). Ahora tiene 76 y la app pasa de **700 artículos (702)**.
+
+**Bloque 45 (`data/articulos_inv44.py`):** todos los estudios son de 2017 a 2025, comprobados en PubMed y con cifras del resumen oficial. Se revisó por DOI, PMC y PMID que ninguno estuviera ya en la app y que el tema no repitiera un artículo existente.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| SOP y dieta de índice glucémico bajo | Kazemi 2021 (10 ensayos) | Mejora la insulina, el colesterol, la cintura y la testosterona |
+| Moverse en el embarazo y cesáreas | Weng 2024 (62 estudios) | Menos cesáreas |
+| Fuerza de agarre en mayores | Lee 2020 (194,767 personas) | Más fuerza, 18 % menos mortalidad |
+| Actividad física en la escuela | Pozuelo-Carrascosa 2018, BJSM | Mejor condición física, sobre todo en niñas |
+| Niños que duermen poco | Li 2017 (12 estudios de seguimiento) | Más riesgo de obesidad |
+| Lactancia materna | Horta 2023 (159 estudios, para la OMS) | Menos sobrepeso en la infancia |
+| Adolescentes mujeres y programas escolares | Owen 2017 | Efecto muy pequeño |
+| Yoga en la menopausia | Wang 2025 (24 ensayos) | Menos síntomas, pero no menos bochornos |
+| Proteína y fragilidad | Coelho-Junior 2022 (46,469 personas) | Más proteína, menos riesgo |
+| Dieta y actividad física en el embarazo | Teede 2022, JAMA Intern Med (117 ensayos) | Menos peso de más y menos diabetes gestacional |
+
+**Descartado:** un metaanálisis sobre falta de energía en deportistas con sobreentrenamiento, que no era específico de mujeres.
+
+**Cifras:** los porcentajes que no aparecen en el resumen se escribieron con el riesgo relativo o la razón de momios original.
+
+**Pruebas:** artículos 59/0.
+
 ## 27 de diciembre de 2026: versión 2.211.0, 20 colaciones más
 
 **Por qué:** las colaciones eran el tipo con menos recetas (192). Con este lote suben a 212 y la app llega a **1,030 recetas**.
