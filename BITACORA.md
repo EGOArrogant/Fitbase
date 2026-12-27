@@ -2,6 +2,21 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.195.0, 20 desayunos más
+
+**Por qué:** los desayunos eran el tipo con menos recetas (166). Con este lote suben a 186 y la app llega a **890 recetas**.
+
+**Lote 2.195.0** (`scripts/recetas/recetas_ag.py` y `construir_ag.py`): de 325 a 490 kcal.
+- **Cocina mexicana:** enchiladas verdes de requesón, tacos de huevo con rajas y elote, licuado verde de nopal y piña, y bowl de frijol con huevo y totopos horneados.
+- **Con huevo:** quiche sin masa de brócoli, revueltos con espárragos y queso de cabra, shakshuka verde con feta, omelette de jitomate y albahaca, rollitos de omelette con pavo, huevos pochados sobre camote y tostada de aguacate con huevo.
+- **Dulces sin azúcar o con muy poca:** hot cakes de cacao con proteína, hot cakes de calabaza, avena horneada de pera y jengibre, bowl de requesón con mango, smoothie bowl verde y pan con requesón e higos.
+- **Veganos:** pudín de quinoa con coco y licuado de cacao con crema de almendra.
+- **Salado distinto:** waffles de calabacita y queso.
+
+**Ajuste:** el licuado de nopal quedaba en 291 kcal, por debajo del mínimo de un desayuno, así que se subió la avena.
+
+**Pruebas:** recetas 180/0.
+
 ## 26 de diciembre de 2026: versión 2.194.0, 10 artículos nuevos de Mujeres y etapas de vida
 
 **Por qué Mujeres y etapas de vida:** junto con Suplementos, era la categoría con menos artículos de investigación (56). Ahora tiene 66 y la app suma **632 artículos**.
