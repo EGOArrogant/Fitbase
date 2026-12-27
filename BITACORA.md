@@ -2,6 +2,29 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.210.0, 10 artículos nuevos de Salud y movimiento
+
+**Por qué Salud y movimiento:** era la categoría con menos artículos de investigación (65). Ahora tiene 75 y la app suma **692 artículos**.
+
+**Bloque 44 (`data/articulos_inv43.py`):** todos los estudios son de 2017 a 2025, comprobados en PubMed y con cifras del resumen oficial. Se revisó por DOI, PMC y PMID que ninguno estuviera ya en la app.
+- **Descartados por tema repetido:** baile y Parkinson, fatiga en esclerosis múltiple y codo de tenista (este estudio ya estaba citado).
+- **Descartado por ser solo comparativo:** fuerza y capacidad aeróbica en personas con VIH.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Artrosis de manos | Østerås 2017 (Cochrane, 7 ensayos) | El ejercicio alivia un poco el dolor y la rigidez |
+| Cáncer de próstata con terapia hormonal | Ussing 2022 (18 ensayos, 1,477 pacientes) | El ejercicio supervisado mejora la calidad de vida y la marcha |
+| Espondilitis anquilosante | Boudjani 2023 | Flexibilidad y fuerza mejoran la movilidad de la columna |
+| Diabetes tipo 1 y glucosa tras el ejercicio | Valli 2021 (12 estudios con monitoreo continuo) | Entrenar en la mañana y bajar la insulina rápida reduce las hipoglucemias |
+| Prehabilitación para prótesis de rodilla | Gränicher 2022 (16 ensayos) | Mejor función antes y hasta 3 meses después |
+| Recuperación tras fractura de cadera | Zhang 2022 (1,198 personas) | Pesas progresivas y ejercicios funcionales |
+| Rehabilitación vestibular tras infarto cerebral | Meng 2023, BMC Med (15 ensayos) | Mejor equilibrio y marcha |
+| Dolor de mandíbula | Idáñez-Robles 2023 (16 ensayos) | Menos dolor y más apertura de la boca |
+| Fibromialgia y pesas | Rodríguez-Domínguez 2024 (15 ensayos) | Menos dolor y gravedad |
+| Gota | Wang 2025 (97,387 personas con acelerómetro) | Moverse con regularidad se asocia con menos riesgo |
+
+**Pruebas:** artículos 58/0.
+
 ## 27 de diciembre de 2026: versión 2.209.0, 20 post-entrenos más y más de 1,000 recetas
 
 **Por qué:** los post-entrenos eran el tipo con menos recetas (191). Con este lote suben a 211 y la app llega a **1,010 recetas**.
