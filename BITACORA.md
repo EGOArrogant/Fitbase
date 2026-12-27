@@ -2,6 +2,29 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.205.0, 10 artículos nuevos de Nutrición
+
+**Por qué Nutrición:** volvió a ser la categoría con menos artículos de investigación (62). Ahora tiene 72 y la app suma **672 artículos**.
+
+**Bloque 42 (`data/articulos_inv41.py`):** todos los estudios son de 2019 a 2025, comprobados en PubMed y con cifras del resumen oficial. Antes de escribir se revisó por DOI, PMC y PMID que ninguno estuviera ya en la app.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Colon irritable y FODMAP | Cuffe 2025, Lancet Gastroenterol Hepatol (28 ensayos) | La dieta baja en FODMAP es la de más evidencia |
+| Carne blanca o roja | Bergeron 2019, AJCN (113 adultos) | El LDL subió igual con las dos |
+| Vitamina B12 en veganos | Niklewicz 2024 (17 estudios) | El suplemento hace la diferencia |
+| Arroz blanco o integral | Yu 2022, BMJ Open | El integral se asocia con menos diabetes |
+| Dieta paleo | de Menezes 2019 (11 ensayos) | −3.5 kg, faltan estudios largos |
+| Dieta cetogénica con diabetes | Zhou 2022 (8 ensayos) | Menos peso y mejor glucosa |
+| Crucíferas y cáncer de colon | Lai 2025 | −20 % de riesgo (observacional) |
+| Pescado en el embarazo | O'Connor 2025, Adv Nutr (40 artículos) | Mejor desarrollo del bebé |
+| Frutas deshidratadas | Mossine 2020 (16 estudios) | Menos cáncer digestivo (evidencia inicial) |
+| Dieta sin gluten | Aljada 2021 | Necesaria para celíacos, no para todos |
+
+**Descartado:** una revisión sobre la dieta nórdica y la demencia, con resultados mixtos.
+
+**Pruebas:** artículos 56/0.
+
 ## 27 de diciembre de 2026: versión 2.204.0, 20 comidas más
 
 **Por qué:** las comidas eran el tipo con menos recetas (181). Con este lote suben a 201 y la app llega a **970 recetas**.
