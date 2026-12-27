@@ -2,6 +2,30 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.215.0, figura anatómica realista en las máquinas 3D (pedido del dueño)
+
+**Qué pidió el dueño:** una figura muy realista, fiel a las imágenes que mandó: figura clara con los músculos separados, el músculo trabajado resaltado en naranja y equipo negro sobre fondo claro (o máquinas blancas sobre fondo oscuro).
+
+**Qué se hizo:**
+- **Figura:** en «La máquina en 3D» la figura ahora es el modelo anatómico human-muscle-rig (261 estructuras, 76 articulaciones), que hace el ejercicio en vivo con las mismas poses validadas del visor.
+  - Músculos en gris claro, huesos y tendones casi blancos.
+  - Músculo principal en naranja y los secundarios en naranja claro.
+  - Cabeza lisa, sin rasgos de ninguna persona.
+- **Agarre:** la barra y el cable siguen los nudillos de la figura anatómica, y las anclas de la máquina se calculan con sus manos.
+- **Equipo según el tema:** con fondo claro, equipo negro; con fondo oscuro, máquinas blancas.
+- **Peso del modelo:** `scripts/anatomia/aligerar_glb.py` (código propio) guarda normales, coordenadas de textura y pesos en menos bits con KHR_mesh_quantization, y quita las 8 animaciones que no se usan.
+  - Pasa de 5.8 MB a 3.5 MB (1.8 MB comprimido) sin cambiar la forma.
+  - Ya estaba construido, así que no se volvió a correr Blender.
+- **Fallo de carga:** si la figura no carga, el visor usa el maniquí de antes.
+- **Licencia CC BY 4.0:**
+  - Crédito en la ficha de la máquina, en `/creditos` (actualizado: el programa ahora incluye el modelo) y en `static/anatomia3d/CREDITOS.txt`, con los cambios hechos por FitBase.
+  - three.js: se agregan `GLTFLoader` y `BufferGeometryUtils` (r160, MIT) en `static/vendor/three/`.
+- **Banco:** los ganchos se recalcularon con las manos de la figura nueva (4 alturas) para que el alto siga en el rango de las fichas.
+
+**Pruebas:** máquinas 3D 70/0, navegación 464/0, ilustraciones 56/0 y diagnóstico 30/0. Las de las máquinas revisan que la figura sea la anatómica, que el modelo se sirva con menos de 4 MB y que los créditos estén.
+
+**Siguiente:** más máquinas y equipo de peso libre (tarea 88) con la misma figura.
+
 ## 27 de diciembre de 2026: versión 2.214.0, piloto de máquinas en 3D con medidas reales (pedido del dueño)
 
 **Qué pidió el dueño:** investigar las medidas de las máquinas y sus variantes para renderizarlas en 3D, con una figura musculosa haciendo bien el ejercicio. Pidió empezar con un piloto.
