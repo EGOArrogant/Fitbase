@@ -2,6 +2,30 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.227.0, 10 artículos nuevos de Ganar músculo
+
+**Por qué Ganar músculo:** era la categoría de investigación con menos artículos (67). Ahora tiene 77 y la app suma **712 artículos**.
+
+**Bloque 46 (`data/articulos_inv45.py`):** todos los estudios son de 2017 a 2023, comprobados en PubMed (título, autores, año, DOI y PMC) y con cifras del resumen oficial. Se revisó por DOI, PMC y PMID que ninguno estuviera ya en la app.
+- **Descartados por estar ya citados:** Roberts 2020 (diferencias por sexo), Lamon 2021 (sueño y síntesis de proteína), Morton 2018 (proteína) y Hagstrom 2020 (mujeres).
+- En el estudio de lagartijas, el resumen repite por error las cifras del pecho de un grupo en el otro; por eso no se usaron.
+- La revisión de Slater sobre el superávit no trae cifras en el resumen; se citan solo sus conclusiones.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Cualquier forma de entrenar con pesas da músculo | Currier, BJSM 2023 | 178 y 119 ensayos: todo funciona para crecer; cargas altas para fuerza máxima |
+| Entrenamiento alemán 10 × 10 | Amirthalingam, JSCR 2017 | 10 series no superan a 5; sugieren de 4 a 6 por ejercicio |
+| Pirámides y drop sets | Angleri, EJAP 2017 | Con el mismo volumen: 7.5 a 7.8 % de crecimiento en los tres métodos |
+| Rest-pause | Prestes, JSCR 2019 | Misma fuerza; muslo 11 % frente a 1 % (estudio pequeño) |
+| Pérdida de velocidad de 20 % frente a 40 % | Pareja-Blanco, SJMSS 2017 | Misma fuerza con 40 % menos repeticiones; con 40 % crece más parte del cuádriceps |
+| Lagartijas o press ligero | Kikuchi, JESF 2017 | Mismo crecimiento y fuerza con carga parecida |
+| Pesas después de los 75 años | Grgic, Sports Med 2020 | Más fuerza (también en mayores de 80) y más músculo |
+| Mayores: pesas con proteína | Liao, AJCN 2017 | Más masa magra y más fuerza de piernas con proteína |
+| El momento de la proteína | Wirth, J Nutr 2020 | La masa magra sube igual sin importar el horario |
+| Superávit para ganar músculo | Slater, Front Nutr 2019 | Ayuda, pero el superávit ideal no está comprobado |
+
+**Pruebas:** artículos 61/0 (con la revisión del bloque 46), navegación 464/0 y diagnóstico 30/0.
+
 ## 27 de diciembre de 2026: versión 2.226.0, 20 comidas más
 
 **Por qué:** terminado el 3D, se vuelve al contenido. Entre las comidas predominaban los bowls, los tacos y la pechuga con arroz, así que este lote suma platillos distintos. Las comidas pasan de 201 a 221 y la app llega a **1,050 recetas**.
