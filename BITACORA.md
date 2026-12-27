@@ -2,6 +2,25 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.230.0, cuatro equipos de la imagen del dueño: banco ajustable, banco con desarrollador de piernas, colchoneta y barra Z
+
+**Por qué:** el dueño volvió a mandar su imagen de 21 equipos como guía para las máquinas. Casi todos ya existían; faltaban estos cuatro. Se hicieron con diseño propio y genérico, con el kit de detalle y el acabado de la imagen (tubo gris acero y cojines oscuros).
+- **Banco ajustable (plano, inclinado y declinado):**
+  - columna central, patas, respaldo con escalera de ajuste de 7 muescas, asiento, ruedas y asa;
+  - entrega mancuernas hexagonales detalladas para el press con mancuernas;
+  - medidas dentro de Body-Solid GFID100B, Force USA Pro, Titan e IRONAX: 1295–1780 × 597–716 × 432–483 mm.
+- **Banco olímpico con desarrollador de piernas:**
+  - cojín de 1100 mm, postes con ganchos a tres alturas y desarrollador con eje en la rodilla y rodillos dobles que siguen los talones en el curl femoral acostado;
+  - medidas de la ficha de Body-Solid Best Fitness (1727 × 1041–1067 × 1448–1473 mm).
+- **Colchoneta plegable** de tres paneles con uniones y asas: 1829 × 610 × 51 mm, la medida común de 6 × 2 pies y 2 pulgadas. Se usa en el crunch en el suelo; la figura queda sobre la espuma.
+- **Barra Z con su soporte:**
+  - barra de 47 pulgadas (1194 mm) con curvas en el agarre, mangas, discos de 10 kg y collarines (fichas de Force USA y RitFit);
+  - soporte con ganchos y una barra de repuesto;
+  - el soporte no tiene ficha de referencia y sus medidas se marcan como aproximadas.
+- Ya son 34 equipos con modelo 3D. Se generaron otra vez las animaciones del press con mancuernas, el crunch en el suelo y el curl con barra Z.
+
+**Pruebas:** máquinas 3D 758/0 (34 equipos), estudio 32/0, navegación 464/0 y diagnóstico 30/0.
+
 ## 27 de diciembre de 2026: versión 2.229.0, animaciones grabadas desde el visor 3D con las máquinas detalladas
 
 **Qué pidió el dueño:** GIF propios con el mismo nivel de detalle que los de Kovo y FitCron.
