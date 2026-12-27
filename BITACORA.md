@@ -2,6 +2,25 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.232.0, tres poses corregidas y sus equipos: pantorrilla sentado, banco de hiperextensión y banco olímpico inclinado
+
+**Qué se encontró:** tres ejercicios tenían en el visor 3D una pose que no correspondía a su máquina:
+- la **elevación de talones sentado** se animaba de pie;
+- las **hiperextensiones** eran una bisagra de pie;
+- el **press inclinado con barra y con mancuernas** era plano.
+
+Las animaciones antiguas ya tenían poses correctas, pero el visor y las fichas no las usaban.
+
+**Qué se hizo:**
+- **Poses nuevas en el visor** (`talones_sentado`, `hiperextension` y `press_inclinado`), las mismas que ya estaban ajustadas en `scripts/anatomia/pagina.js`. Los cuatro ejercicios se asignaron a ellas en `data/animaciones.py`. El press inclinado en Smith sigue en su máquina.
+- **Pantorrilla sentado de palanca:** asiento bajo, escalón para las puntas, agarraderas y una palanca con cojín que sigue las rodillas y lleva discos a los dos lados. Medidas de Hammer Strength, Signature Series y EXCEED (1240–1475 × 765–840 × 845–1120 mm).
+- **Banco de hiperextensión a 45°:** cojín de cadera, plataforma, rodillos para los talones, columna inclinada y agarraderas. Medidas de Body-Solid GHYP345 y Powertec (1267–1346 × 737–869 × 909–914 mm).
+- **Banco olímpico inclinado:** respaldo a 35°, asiento, postes con ganchos a dos alturas detrás de la cabeza, reposapiés y porta discos. Entrega la barra olímpica detallada. Medidas de Precor DBR0410, Signature Series, Body-Solid Pro Clubline y Magnum (1700–2060 × 1260–1740 × 1450–1600 mm). Es el banco inclinado de la imagen del dueño.
+- Se generaron otra vez las imágenes (figura y vista anatómica), miniaturas, videos y animaciones de la elevación de talones sentado, las hiperextensiones y los dos press inclinados.
+- Ya son **41 equipos con modelo 3D**.
+
+**Pruebas:** máquinas 3D 912/0 (41 equipos), ilustraciones 56/0, estudio 32/0, navegación 464/0, entrenar 21/0 y diagnóstico 30/0.
+
 ## 27 de diciembre de 2026: versión 2.231.0, primer lote de máquinas de palanca: jalón, remo, press de hombro e hip thrust
 
 **Por qué:** son máquinas de palanca con discos del catálogo de Kovo y FitCron que FitBase no tenía. Todas tienen diseño propio y genérico, con el kit de detalle.
