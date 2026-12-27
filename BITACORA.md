@@ -2,6 +2,32 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.216.0, cinco máquinas más en 3D
+
+**Qué se hizo:** «La máquina en 3D» llega a 8 máquinas. Las nuevas, con la figura anatómica haciendo el ejercicio:
+
+| Máquina | Ejercicio | Detalle |
+|---|---|---|
+| Rack de sentadilla | Sentadilla con barra | Postes de 75 × 75 mm, ganchos J y soportes de seguridad a la altura que marca la sentadilla, barra para dominadas y porta discos |
+| Máquina Smith | Sentadilla | Guías verticales, carros de la barra y topes de seguridad; la barra solo sube y baja |
+| Remo en polea baja | Remo en polea baja | Plataforma inclinada para los pies, polea baja, maneral en V, torre con pila que sube al jalar |
+| Extensión de cuádriceps | Extensión | Eje alineado con la rodilla, brazo móvil con rodillo arriba del tobillo, rodillo para los muslos y pila a un lado |
+| Press de pecho | Press de pecho en máquina | Eje alto por fuera de los hombros, brazos de la máquina que siguen las manos, torre con pila detrás |
+
+**Cambios en el visor:**
+- La barra sobre la espalda sigue la vértebra superior de la figura anatómica.
+- Las palancas y los cables siguen las manos de la figura.
+- Las máquinas reciben la posición de la rodilla y del tobillo en cada momento, para el brazo de la extensión.
+- Hay una torre de pila de peso reutilizable para las máquinas con cable.
+
+**Medidas:** las cinco quedan dentro del rango de las fichas técnicas. Rangos y fuentes en `docs/22_MAQUINAS_3D.md`.
+
+**Ajustes durante la prueba:**
+- A la extensión le faltaba largo (940 mm): se alargó la base.
+- Los brazos del press de pecho pasaban junto a la cabeza: su eje se movió por fuera de los hombros.
+
+**Pruebas:** máquinas 3D 170/0 en computadora y celular.
+
 ## 27 de diciembre de 2026: versión 2.215.0, figura anatómica realista en las máquinas 3D (pedido del dueño)
 
 **Qué pidió el dueño:** una figura muy realista, fiel a las imágenes que mandó: figura clara con los músculos separados, el músculo trabajado resaltado en naranja y equipo negro sobre fondo claro (o máquinas blancas sobre fondo oscuro).
