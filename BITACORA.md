@@ -2,6 +2,22 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.223.0, bancos fieles en las animaciones y auditoría completa sin hallazgos
+
+**Qué se corrigió:** en la 2.222.0, las animaciones de banca usaban un banco en forma de T. La figura quedaba arqueada sobre él y el press inclinado se veía plano.
+- **Banco plano** con patas, regatones y travesaño. La cadera queda casi extendida (−12°) y los pies apoyados en el piso, delante del banco. Aplica a press de banca, press cerrado, press con mancuernas y aperturas.
+- **Soportes** para la barra en el press de banca y el press cerrado.
+- **Banco inclinado a 35°** con respaldo, asiento y poste, y el tronco a 35° del piso. Aplica al press inclinado con barra (con soportes altos) y al press inclinado con mancuernas.
+- Se generaron otra vez las 6 animaciones (`scripts/anatomia/pagina.js`: variantes `banca_plana`, `banca_plana_rack`, `aperturas_plana`, `banca_inclinada` y `banca_inclinada_mancuernas`).
+
+**Auditoría completa (sobre la 2.222.0):**
+- **0 hallazgos.**
+- 840 páginas revisadas: cliente, profesional y público, en computadora y celular, con tema claro y oscuro.
+- 1,491 apartados con contenido y 341 enlaces sin problemas.
+- La auditoría anterior fue la 2.213.0.
+
+**Lo que sigue:** máquinas pendientes (hack a 45°, predicador y TRX) y después el contenido (artículos y recetas).
+
 ## 27 de diciembre de 2026: versión 2.222.0, animaciones estilo estudio, ficha del ejercicio renovada y tabla de alimentos con orden y calculadora (pedido del dueño)
 
 **Qué pidió el dueño:** que el modelo quede «idéntico» a sus imágenes de referencia (figura anatómica blanca sobre fondo negro y el músculo trabajado en rojo). También pidió estudiar FitCron y Kovo Fitness e integrar en FitBase lo mejor de sus fichas con GIF y de su tabla de alimentos, «sin robar», tomando la inspiración y creando todas las animaciones, con transiciones más suaves.
