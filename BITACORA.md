@@ -2,6 +2,19 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.209.0, 20 post-entrenos más y más de 1,000 recetas
+
+**Por qué:** los post-entrenos eran el tipo con menos recetas (191). Con este lote suben a 211 y la app llega a **1,010 recetas**.
+
+**Lote 2.209.0** (`scripts/recetas/recetas_am.py` y `construir_am.py`): de 397 a 585 kcal y de 25 a 60 g de proteína. No incluye licuados.
+- **Cocina mexicana:** tacos de cerdo al pastor con lomo magro, burrito de bistec, quesadillas de pollo y champiñones, picadillo de pollo, pavo a la mexicana, bowl de fajitas de res y bowl de camote con frijol y huevo.
+- **Cocina de otros países:** pizza de pollo en pan pita, lasaña de pollo y espinaca, atún a la vizcaína, pescado al curry, pollo con jitomate y aceitunas, arroz al curry con pollo y piña, pollo al ajillo y fideos de arroz con res.
+- **Fríos o de alacena:** ensalada de lentejas con pollo y pasta con atún y garbanzo.
+- **Pescado:** salmón con lentejas y espinaca.
+- **Veganos:** fideos soba con tempeh y chili de soya con camote.
+
+**Pruebas:** recetas 211/0. Se agregó una prueba que confirma que la app pasa de 1,000 recetas.
+
 ## 27 de diciembre de 2026: versión 2.208.0, auditoría completa
 
 **Resultado:** 0 hallazgos. Se revisaron 140 páginas por rol (cliente, profesional y público), en computadora y celular, en tema claro y oscuro, y 341 enlaces sin problemas. Incluye el contenido de las versiones 2.204 a 2.207.
