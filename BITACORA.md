@@ -2,6 +2,22 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.211.0, 20 colaciones más
+
+**Por qué:** las colaciones eran el tipo con menos recetas (192). Con este lote suben a 212 y la app llega a **1,030 recetas**.
+
+**Lote 2.211.0** (`scripts/recetas/recetas_an.py` y `construir_an.py`): de 109 a 225 kcal.
+- **Frutas de temporada:** tunas con queso fresco, kiwi con requesón y pistache, higos con queso de cabra, cottage con mandarina, zarzamoras con yogur y cacao, pera con ricotta y licuado de melón con kéfir.
+- **Con proteína:** tostada de comal con atún, rollitos de jamón de pavo con panela y nopal, revuelto de clara y huevo en tortilla, avena fría con proteína y champiñones rellenos de queso.
+- **Para llevar:** dátiles con crema de almendra, ciruelas pasas con almendras, chabacanos con nuez de la India, jícama con pepitas y manzana con crema de cacahuate.
+- **Vegetales:** betabel asado con queso fresco, edamames con limón y tofu marinado con ajonjolí.
+
+**Ajustes:**
+- La base no tiene grenetina sin sabor ni hielo: la gelatina de leche se cambió por pera con ricotta, y el hielo del licuado se indica en los pasos.
+- La «Tostada horneada» tiene un valor distinto en las recetas y en la base. Para no modificar datos históricos, se usó tortilla de maíz tostada en el comal.
+
+**Pruebas:** recetas 216/0.
+
 ## 27 de diciembre de 2026: versión 2.210.0, 10 artículos nuevos de Salud y movimiento
 
 **Por qué Salud y movimiento:** era la categoría con menos artículos de investigación (65). Ahora tiene 75 y la app suma **692 artículos**.
