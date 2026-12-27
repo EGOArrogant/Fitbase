@@ -2,6 +2,12 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.208.0, auditoría completa
+
+**Resultado:** 0 hallazgos. Se revisaron 140 páginas por rol (cliente, profesional y público), en computadora y celular, en tema claro y oscuro, y 341 enlaces sin problemas. Incluye el contenido de las versiones 2.204 a 2.207.
+
+**Totales:** 682 artículos y 990 recetas.
+
 ## 27 de diciembre de 2026: versión 2.207.0, 10 artículos nuevos de Pérdida de grasa
 
 **Por qué Pérdida de grasa:** junto con Salud y movimiento, era la categoría con menos artículos de investigación (65). Ahora tiene 75 y la app suma **682 artículos**.
