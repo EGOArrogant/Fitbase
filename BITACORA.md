@@ -2,6 +2,12 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.213.0, auditoría completa
+
+**Resultado:** 0 hallazgos. Se revisaron 140 páginas por rol (cliente, profesional y público), en computadora y celular, en tema claro y oscuro, y 341 enlaces sin problemas. Incluye el contenido de las versiones 2.209 a 2.212.
+
+**Totales:** 702 artículos y 1,030 recetas.
+
 ## 27 de diciembre de 2026: versión 2.212.0, 10 artículos nuevos de Mujeres y etapas de vida (702 artículos)
 
 **Por qué Mujeres y etapas de vida:** junto con Ganar músculo, era de las categorías con menos artículos de investigación (66). Ahora tiene 76 y la app pasa de **700 artículos (702)**.
