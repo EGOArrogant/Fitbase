@@ -2,6 +2,31 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.218.0, cinco máquinas más en 3D (18 en total)
+
+**Máquinas nuevas:**
+
+| Máquina | Qué tiene |
+|---|---|
+| Pantorrilla de pie | Cojines sobre los hombros que suben con el cuerpo por una guía, y plataforma antiderrapante |
+| Remo con apoyo de pecho | Cojín de pecho y brazos de la máquina que siguen cada mano desde un eje al frente |
+| Elevaciones laterales | Cojín de pecho, ejes alineados con cada hombro y cojines arriba del codo |
+| Dominadas y fondos asistidos | Plataforma de rodillas que sube con el cuerpo, agarres de dominadas y de fondos, y escalones |
+| Cruce de poleas | Dos torres con pila, poleas ajustables altas, cables hasta cada mano y barra de dominadas |
+
+**Cambios en el visor:**
+- Las máquinas reciben cada mano, cada codo y la espalda en cada momento.
+- El cruce define su propio origen de los cables.
+- La barra alta simple ya no se dibuja cuando hay máquina.
+
+**Sentadilla hack:** queda pendiente, porque la pose actual no corresponde a una hack real con rieles a 45°. Se hará al rehacer la pose.
+
+**Medidas:** las cinco quedan dentro del rango de las fichas técnicas (`docs/22_MAQUINAS_3D.md`).
+
+**Ajuste durante la prueba:** al cruce le faltaban piezas en la lista; se agregaron la barra de dominadas y las tapas de los tubos.
+
+**Pruebas:** máquinas 3D 108/0 en las cinco nuevas y 30/0 en el cruce después del ajuste.
+
 ## 27 de diciembre de 2026: versión 2.217.0, cinco máquinas más en 3D (13 en total)
 
 **Máquinas nuevas** (todas con la figura anatómica haciendo el ejercicio):
