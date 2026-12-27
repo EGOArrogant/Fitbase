@@ -2,6 +2,29 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.219.0, cardio en 3D (23 máquinas)
+
+**Máquinas nuevas:**
+
+| Máquina | Qué tiene |
+|---|---|
+| Caminadora | Banda de 152 × 56 cm, rodillos, motor, consola, pasamanos, llave de paro y niveladores |
+| Bicicleta fija | Volante, bielas y pedales que giran con los pies, perilla de resistencia y ruedas de transporte |
+| Elíptica | Pedales y brazos móviles que siguen pies y manos, volante delantero y agarres con sensor |
+| Remo ergómetro | Medidas Concept2 (244 × 61 cm, asiento a 36 cm), asiento que corre con la cadera, volante de aire y monitor |
+| Escaladora | Escalones bajo cada pie, escalera inclinada, pasamanos, botón de paro y niveladores |
+
+**Mejoras generales:**
+- El encuadre incluye siempre a la figura completa, aunque la máquina sea baja.
+- Las medidas sin dato de referencia se marcan así en vez de inventarse (alto del remo).
+
+**Ajustes durante la prueba:**
+- Al cardio le faltaban piezas reales en la lista: se agregaron rodillos, niveladores, ruedas, perilla, llave y botón de paro.
+- La escaladora medía 900 mm de ancho: se angostó a 830.
+- La bicicleta medía 1262 mm de largo: se acortó su base.
+
+**Pruebas:** máquinas 3D 108/0 en el cardio y 70/0 después de los ajustes.
+
 ## 27 de diciembre de 2026: versión 2.218.0, cinco máquinas más en 3D (18 en total)
 
 **Máquinas nuevas:**
