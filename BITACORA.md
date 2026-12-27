@@ -2,6 +2,40 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.228.0, máquinas con detalle profesional, press de pecho de palanca con discos y auditoría sin hallazgos
+
+**Qué pidió el dueño:** máquinas, GIF y modelo con el mismo nivel de detalle que las ilustraciones de Kovo y FitCron, «lo más profesional posible». No se copian archivos ni modelos de esos sitios: tienen derechos de autor de quien los hizo. Se estudió su nivel de detalle y su catálogo, y FitBase construye sus propias versiones.
+
+**Qué se estudió:**
+- El catálogo de Kovo tiene 4,363 ejercicios en 12 tipos de equipo; en máquinas son 287. Su estilo: estructura gris de tubo rectangular con ángulos y refuerzos, cojines negros acolchados, discos olímpicos con borde y buje, y luz suave con contornos limpios.
+- La diferencia con FitBase no era de capacidad: sus máquinas están modeladas pieza por pieza y las nuestras usaban cajas y cilindros simples.
+
+**Qué se hizo (kit de detalle, se aplica a las 29 máquinas a la vez):**
+- **Tubos** con esquinas redondeadas (extrusión con radio de ~22 % del lado menor), en vez de cajas de arista viva.
+- **Cojines acolchados** con bordes redondeados y bisel, en asientos, respaldos, atriles y rodilleras.
+- **Discos olímpicos** con perfil torneado: borde grueso, cara rebajada y buje con labio.
+- **Pila de pesas** con placas biseladas, vástago selector y pasador con jaladera.
+- **Contorno fino** en las aristas, como en las ilustraciones técnicas.
+- **Entorno de estudio propio** (caja clara con tres paneles de luz) para que el acero y el vinil tengan reflejos suaves.
+- **Tema claro:** estructura en gris acero y cojines negros, para que se lean los volúmenes.
+
+**Máquina nueva: press de pecho de palanca con discos** (diseño propio y genérico):
+- bastidor en A con cartabones;
+- eje alto sobre el punto medio del recorrido de las manos, así el brazo es rígido y sigue a la mano;
+- dos brazos independientes con agarradera neutral, porta discos y disco de 20 kg;
+- asiento ajustable y porta discos de almacenamiento.
+
+Sus medidas están dentro de las fichas de Precor DPL0540, Hammer Strength Iso-Lateral Bench Press y Cybex: 1100–1530 × 1500–1750 × 1320–1830 mm. Ya son 30 máquinas con modelo 3D.
+
+**Auditoría completa (sobre la 2.227.0):** 0 hallazgos en 840 páginas y 341 enlaces.
+
+**Pruebas:** máquinas 3D 670/0 (30 máquinas, computadora y celular), ilustraciones 56/0, estudio 32/0, navegación 464/0 y diagnóstico 30/0.
+
+**Lo que sigue:**
+1. GIF propios con las máquinas detalladas: cada ejercicio con su máquina del catálogo, no cajas simples.
+2. Máquinas de palanca nuevas por lotes: press inclinado y declinado, jalón, remo, press de hombro, sentadilla péndulo, belt squat, sissy squat, hip thrust, prensa de pantorrilla, extensión de espalda, hiperextensión inversa, crunch y patada de glúteo.
+3. Lote de cenas.
+
 ## 27 de diciembre de 2026: versión 2.227.0, 10 artículos nuevos de Ganar músculo
 
 **Por qué Ganar músculo:** era la categoría de investigación con menos artículos (67). Ahora tiene 77 y la app suma **712 artículos**.
