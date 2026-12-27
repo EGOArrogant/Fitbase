@@ -2,6 +2,19 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.202.0, 20 cenas más
+
+**Por qué:** las cenas eran el tipo con menos recetas (180). Con este lote suben a 200 y la app llega a **950 recetas**.
+
+**Lote 2.202.0** (`scripts/recetas/recetas_aj.py` y `construir_aj.py`): de 262 a 462 kcal.
+- **Sopas y cremas:** crema de zanahoria y jengibre con pollo, sopa de hongos con epazote y huevo, crema de chícharo con jamón de pavo y sopa de nopal con huevo.
+- **Pescado y mariscos:** pescado al cilantro, pescado a la naranja, pescado con costra de pepita, tacos de lechuga con pescado, ensalada César con camarón y ensalada de arúgula con salmón.
+- **Aves:** pechuga al limón con espárragos, pavo con champiñones, ensalada de pollo con mango y calabacitas con elote y pollo.
+- **Al horno:** pimientos rellenos de atún, coliflor gratinada con jamón de pavo y huevos al horno con espinaca.
+- **Vegetarianas:** 6, incluidas 2 veganas (ensalada tibia de garbanzo con kale y shiitake con tofu).
+
+**Pruebas:** recetas 196/0. Hay una prueba nueva para que nada con caldo o jamón se marque vegetariano.
+
 ## 27 de diciembre de 2026: versión 2.201.0, 10 artículos nuevos de Recuperación y sueño
 
 **Por qué Recuperación y sueño:** volvió a ser la categoría con menos artículos de investigación (59). Ahora tiene 69 y la app suma **662 artículos**.
