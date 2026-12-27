@@ -2,6 +2,12 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.203.0, auditoría completa
+
+**Resultado:** 0 hallazgos. Se revisaron 140 páginas por rol (cliente, profesional y público), en computadora y celular, en tema claro y oscuro, y 341 enlaces sin problemas. Incluye el contenido de las versiones 2.199 a 2.202.
+
+**Totales:** 662 artículos y 950 recetas.
+
 ## 27 de diciembre de 2026: versión 2.202.0, 20 cenas más
 
 **Por qué:** las cenas eran el tipo con menos recetas (180). Con este lote suben a 200 y la app llega a **950 recetas**.
