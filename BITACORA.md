@@ -2,6 +2,22 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.224.0, banco predicador y suspensión TRX en 3D; curl predicador sentado
+
+**Qué se hizo:**
+- **Banco predicador (Scott) en 3D** con base, asiento ajustable a 470 mm, perilla, atril a 48°, soporte del atril, apoyos para la barra, regatones y niveladores. Medidas generales dentro de los rangos de las fichas públicas: 920–1070 mm de largo, 737–940 mm de ancho y 864–910 mm de alto (Precor DBR0202, Body-Solid GPCB329B, Gymgear Elite).
+- **Curl predicador con pose propia:** la persona va sentada, con el tronco algo inclinado y la parte de atrás del brazo apoyada en el atril; solo se mueve el codo (de 14° a 125°). Antes usaba el curl de pie. Se generaron otra vez sus imágenes (figura hombre y mujer, vista anatómica, miniaturas, videos y animación estudio) y su animación 3D tiene asiento y atril.
+- **Suspensión TRX en 3D** (Remo invertido en TRX):
+  - viga a 2.5 m, placa de anclaje, cinta y mosquetón;
+  - dos correas con hebilla, asas y estribos que siguen las manos en cada cuadro.
+
+  El anclaje va entre 2.13 y 2.74 m, según la guía del fabricante. Se quitó la barra corta entre las manos, que no corresponde a este equipo.
+- El visor acepta que una máquina reemplace el cable genérico (`reemplaza: ['cable']`).
+
+**Pruebas:** máquinas 3D con 28 equipos (computadora y celular), ilustraciones, estudio, navegación y diagnóstico.
+
+**Lo que sigue:** sentadilla hack a 45° (pose nueva) y después el contenido.
+
 ## 27 de diciembre de 2026: versión 2.223.0, bancos fieles en las animaciones y auditoría completa sin hallazgos
 
 **Qué se corrigió:** en la 2.222.0, las animaciones de banca usaban un banco en forma de T. La figura quedaba arqueada sobre él y el press inclinado se veía plano.
