@@ -2,6 +2,43 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.214.0, piloto de máquinas en 3D con medidas reales (pedido del dueño)
+
+**Qué pidió el dueño:** investigar las medidas de las máquinas y sus variantes para renderizarlas en 3D, con una figura musculosa haciendo bien el ejercicio. Pidió empezar con un piloto.
+
+**Qué se hizo:** la ficha de tres máquinas muestra ahora «La máquina en 3D», con la figura haciendo el ejercicio:
+- `/maquinas/banca`: banco olímpico plano con press de banca.
+- `/maquinas/prensa`: prensa a 45° con prensa de piernas.
+- `/maquinas/polea_alta`: jalón al pecho.
+
+**Cómo se armaron las máquinas:**
+- Pieza por pieza, en milímetros, con tubo de 100 × 50 mm, ganchos, rieles, carro, poleas, cable y pila de peso.
+- Las piezas se colocan alrededor de la figura: los ganchos del banco quedan sobre la cabeza, los rieles de la prensa siguen la línea de la plataforma y el rodillo del jalón queda sobre los muslos.
+- El carro de la prensa se mueve con los pies, y la pila del jalón sube lo mismo que baja la barra.
+
+**Controles y piezas:**
+- Botones: Inicio, Lado, Frente, Arriba, Separar piezas, Medir (cotas), Ocultar figura y Pausa.
+- Al tocar una pieza se resalta y se ven sus medidas, con la indicación de si salen de una ficha técnica o son aproximadas.
+
+**Medidas:** salen de fichas técnicas públicas de 15 modelos comerciales y de reglas de competencia (detalle y fuentes en `docs/22_MAQUINAS_3D.md`). El modelo es propio de FitBase y no copia ninguna marca. Las medidas generales caen dentro del rango de las fichas:
+
+| Máquina | Modelo FitBase | Rango de las fichas |
+|---|---|---|
+| Banco | 1474 × 1406 × 1312 mm | 1300–1910 × 1250–1740 × 1300–1315 |
+| Prensa | 2182 × 1449 × 1537 mm | 2108–2702 × 1300–2191 × 1349–1600 |
+| Jalón | 1706 × 1040 × 2260 mm | 1524–2310 × 1010–1270 × 2160–2440 |
+
+**Estilo:** máquinas en blanco mate, como en los ejemplos que mandó el dueño.
+
+**Investigación del modelo humano realista** (para la siguiente etapa; tabla completa en `docs/22_MAQUINAS_3D.md`):
+- **Sirven:** MakeHuman (CC0), Anny (Apache 2.0), Blender Human Base Meshes (CC0, sin esqueleto) y human-muscle-rig (CC BY 4.0, ya usado en las ilustraciones; su GLB ya está construido, así que no hace falta volver a correr Blender).
+- **Se descartan:** SMPL-X (solo no comercial), Mixamo (no permite redistribuir) y MetaHuman (muy pesado para la web y con dudas en su licencia).
+
+**Referencias del dueño** (escultura gris con músculos definidos, zona trabajada resaltada, y los catálogos de 21 máquinas): se modelarán máquinas propias con medidas reales. No se usan los paquetes comerciales de los ejemplos, porque son de pago.
+
+**Pruebas:**
+- `qa/prueba_maquinas3d.js` (nueva): 60/0 en computadora y celular. Revisa medidas dentro del rango, piezas, vistas, separar, medir, figura y que no haya errores de JavaScript.
+
 ## 27 de diciembre de 2026: versión 2.213.0, auditoría completa
 
 **Resultado:** 0 hallazgos. Se revisaron 140 páginas por rol (cliente, profesional y público), en computadora y celular, en tema claro y oscuro, y 341 enlaces sin problemas. Incluye el contenido de las versiones 2.209 a 2.212.
