@@ -2,6 +2,28 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.229.0, animaciones grabadas desde el visor 3D con las máquinas detalladas
+
+**Qué pidió el dueño:** GIF propios con el mismo nivel de detalle que los de Kovo y FitCron.
+
+**Cómo se hizo:** en lugar de rehacer cada máquina dentro del generador, las 151 animaciones se graban ahora desde el **visor 3D real** (`scripts/anatomia/gifs_visor.js`). Así salen con la figura anatómica, el músculo trabajado en rojo con brillo y las máquinas con el kit de detalle de la 2.228.0, en el estilo estudio (tema oscuro, fondo negro).
+- Cada ejercicio se dibuja en la ficha de su máquina: primero la máquina cuyo ejercicio principal es ese y después cualquiera del catálogo que lo liste. Si no usa máquina, se toma solo el equipo de mano detallado (barra, mancuernas o pesa rusa), y su banco o apoyo se dibuja con cojines acolchados.
+- **Visor:**
+  - `?ej=<slug>` muestra otro ejercicio con la misma máquina;
+  - `?solo=1` oculta la máquina y deja su equipo de mano;
+  - `?captura=1` pone fondo negro, quita el piso y deja que el generador dibuje cada instante sin depender del reloj.
+- **Formato:** MP4 de 480 × 480 a 20 cuadros por segundo y miniatura WebP animada de 200 × 200 (5.9 MB en total). La cámara se encuadra con lo que ocupan la figura y el equipo en todo el recorrido.
+- Se corrigió un caso: la elevación de talones de pie se dibujaba en la prensa (que espera una plataforma) y ahora usa la máquina de pantorrilla.
+
+**También en esta versión: 20 cenas más** (`scripts/recetas/recetas_ap.py`, lote 2.229.0). Las cenas eran el tipo con menos recetas (200); ahora tienen 220 y la app llega a **1,070 recetas**.
+- Van de 235 a 462 kcal: 5 vegetarianas (3 veganas) y 15 con carne o pescado.
+- Algunas: tostadas horneadas de tinga, crema de poro sin crema, ensalada de nopal asado con camarón, tortitas de atún con avena, omelette de claras con salmón ahumado, res con brócoli y ajonjolí, tofu a la mexicana, pozole de hongos, espagueti de calabaza con boloñesa de lenteja, salmón con puré de coliflor y pollo en pipián verde.
+- Las tostadas se hornean con tortilla de maíz, porque la «tostada horneada» tiene valores distintos en las recetas y en la base. El ajo y las especias van en los pasos.
+
+**Pruebas:** estudio 32/0, recetas 226/0, máquinas 3D 670/0, ilustraciones 56/0, navegación 464/0 y diagnóstico 30/0.
+
+**Pendiente:** en el curl predicador la barra todavía es la genérica del visor; se reemplazará por la barra detallada. Siguen las máquinas nuevas (banco ajustable, banco con desarrollador de piernas, colchoneta, barra Z y las de palanca).
+
 ## 27 de diciembre de 2026: versión 2.228.0, máquinas con detalle profesional, press de pecho de palanca con discos y auditoría sin hallazgos
 
 **Qué pidió el dueño:** máquinas, GIF y modelo con el mismo nivel de detalle que las ilustraciones de Kovo y FitCron, «lo más profesional posible». No se copian archivos ni modelos de esos sitios: tienen derechos de autor de quien los hizo. Se estudió su nivel de detalle y su catálogo, y FitBase construye sus propias versiones.
