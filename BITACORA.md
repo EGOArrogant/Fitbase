@@ -2,6 +2,30 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.217.0, cinco máquinas más en 3D (13 en total)
+
+**Máquinas nuevas** (todas con la figura anatómica haciendo el ejercicio):
+
+| Máquina | Qué tiene |
+|---|---|
+| Pec deck | Ejes verticales en los hombros y torre alta |
+| Press de hombro | Eje bajo detrás del respaldo, por fuera de los hombros |
+| Curl femoral sentado | Rodillo detrás del talón y rodillo sobre los muslos |
+| Curl femoral acostado | Banco boca abajo con las rodillas fuera del borde y rodillo sobre el tendón de Aquiles |
+| Abductores | Brazos de eje vertical hasta los cojines de las rodillas y reposapiés |
+
+**Partes móviles:** en las cinco se mueven la pila de peso y los brazos o rodillos de la máquina.
+
+**Medidas:** las cinco quedan dentro del rango de las fichas técnicas. Rangos y fuentes en `docs/22_MAQUINAS_3D.md`.
+
+**Ajustes durante la prueba:**
+- El curl acostado medía 2210 mm: se acortaron el banco y la base.
+- El eje del press de hombro se movió por fuera de los hombros.
+
+**Pruebas:**
+- Máquinas 3D: 108/0 en las cinco nuevas (computadora y celular) y 50/0 después de los ajustes.
+- La prueba ahora acepta `SOLO=` para probar solo algunas máquinas.
+
 ## 27 de diciembre de 2026: versión 2.216.0, cinco máquinas más en 3D
 
 **Qué se hizo:** «La máquina en 3D» llega a 8 máquinas. Las nuevas, con la figura anatómica haciendo el ejercicio:
