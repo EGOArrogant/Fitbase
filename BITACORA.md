@@ -2,6 +2,19 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.200.0, 20 colaciones más
+
+**Por qué:** las colaciones eran el tipo con menos recetas (172). Con este lote suben a 192 y la app llega a **930 recetas**.
+
+**Lote 2.200.0** (`scripts/recetas/recetas_ai.py` y `construir_ai.py`): de 110 a 247 kcal. Las 20 son vegetarianas y 9 de ellas son veganas, con el recordatorio de vitamina B12.
+- **Mexicanas:** rollitos de tortilla con frijol, ceviche de nopal, tostada de nopal asado con frijol y queso, y pepino con chamoy casero sin azúcar (hecho con flor de jamaica).
+- **Saladas:** ensalada de lentejas en vasito, guacamole de chícharo sobre galletas de arroz, mix mediterráneo con aceitunas y feta, hummus de calabaza, habas tostadas, chips de kale, mini wraps de lechuga con huevo, tofu frío con jengibre, huevo cocido con hummus y calabacita rellena de requesón.
+- **Dulces y bebidas:** paletas de yogur con frutos rojos, licuado de kéfir con fresa, pera con chocolate oscuro, sandía con feta, mandarinas con nuez de la India y té chai con leche.
+
+**Ajuste:** el té chai quedaba en 76 kcal, por debajo del mínimo de una colación, así que se aumentó la leche.
+
+**Pruebas:** recetas 190/0.
+
 ## 27 de diciembre de 2026: versión 2.199.0, 20 post-entrenos más
 
 **Por qué:** los post-entrenos eran el tipo con menos recetas (171). Con este lote suben a 191 y la app llega a **910 recetas**.
