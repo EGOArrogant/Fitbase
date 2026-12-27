@@ -2,6 +2,55 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.222.0, animaciones estilo estudio, ficha del ejercicio renovada y tabla de alimentos con orden y calculadora (pedido del dueño)
+
+**Qué pidió el dueño:** que el modelo quede «idéntico» a sus imágenes de referencia (figura anatómica blanca sobre fondo negro y el músculo trabajado en rojo). También pidió estudiar FitCron y Kovo Fitness e integrar en FitBase lo mejor de sus fichas con GIF y de su tabla de alimentos, «sin robar», tomando la inspiración y creando todas las animaciones, con transiciones más suaves.
+
+**Qué se estudió (sin copiar archivos ni textos):**
+- **FitCron:** la ficha muestra una animación en bucle, datos clave (tipo, grupo muscular, músculos involucrados, equipo, dificultad de 1 a 3), las instrucciones y una rejilla de ejercicios relacionados con miniatura animada. Su tabla de alimentos tiene buscador, filtro por categoría, orden por nombre y por cada macro, vista en cuadrícula o en lista, y cálculo por cantidad.
+- **Kovo Fitness:** ficha compacta con chips de datos (equipo, dificultad, mecánica), músculos por nivel (primario, de apoyo y menor) y estándares de fuerza.
+- Las animaciones de esos sitios son propietarias y las bibliotecas de GIF que se encontraron en internet piden licencia comercial. Por eso **todas las animaciones de FitBase se generan con su propio modelo** (human-muscle-rig, CC BY 4.0, con crédito).
+
+**Qué se hizo:**
+- **151 animaciones estilo estudio** (`scripts/anatomia/gifs.js`), una por ejercicio animado:
+  - figura blanca mate con el volumen muscular de la 2.221.0;
+  - músculo principal en rojo con brillo y halo, secundarios en rojo claro;
+  - fondo negro con viñeta y luz de estudio con contraluz que recorta la silueta;
+  - equipo blanco.
+- **Formatos:** MP4 de 480 × 480 a 20 cuadros por segundo para la ficha (más fluido que un GIF y mucho más ligero) y miniatura WebP animada de 200 × 200 para listas y relacionados. Cada animación es un ciclo completo con las mismas fases, pausas y curva suave del visor 3D.
+- **Ficha del ejercicio:**
+  - abre con la pestaña «Animación» (con cámara lenta 0.5× y pausa);
+  - las pestañas «Ilustración», «3D interactivo» y «Video» se conservan;
+  - debajo del título hay datos clave: tipo, grupo muscular, músculos involucrados, equipo, dificultad x/3 con puntos y mecánica;
+  - las alternativas llevan miniatura animada y se añadió «Otros ejercicios de…» con hasta 12 relacionados del mismo grupo.
+- **Catálogo:** selector «Animación: Estudio | Ilustración». Estudio es la opción por omisión y la elección se recuerda.
+- **Visor 3D de máquinas:** con el tema oscuro, el músculo trabajado se ve en rojo con brillo, como en las referencias.
+- **Tabla de alimentos:**
+  - 11 órdenes: relevancia, A-Z, Z-A, y más o menos calorías, proteína, carbohidratos y grasa;
+  - vista en tarjetas o en lista;
+  - botón «Restablecer»;
+  - calculadora por gramos en cada alimento (kcal y macros al instante).
+- Créditos actualizados (`/creditos` y `static/ilustraciones/anat/estudio/CREDITOS.txt`).
+- La 2.221.0 se publica junto con esta versión.
+
+**Pruebas:** nueva `qa/prueba_estudio.js`. Se adaptó la de ilustraciones a la nueva primera pestaña. También pasaron navegación, entrenar, máquinas 3D y el diagnóstico.
+
+**Lo que sigue:** auditoría completa; máquinas pendientes (hack a 45°, predicador y TRX); entregar al dueño la forma de abrir FitBase.
+
+## 27 de diciembre de 2026: versión 2.221.0, figura más musculosa y movimiento más suave (pedido del dueño)
+
+**Qué pidió el dueño:** «añádele un poco de musculatura, ejecuciones de ejercicios más suaves o mejor diseñadas».
+
+**Qué se hizo:**
+- **Más musculatura:**
+  - Al cargar la figura, cada músculo grande se infla entre 4 y 9.5 mm a lo largo de su superficie, en la pose de reposo y antes del esqueleto, así que se mueve igual.
+  - Los que más crecen son deltoides laterales y cuádriceps (9.5 mm); siguen pectorales, deltoides anteriores, dorsales, bíceps, tríceps, glúteos y pantorrillas (8.5 mm).
+  - Se revisó de cerca que no se crucen las capas en las articulaciones.
+- **Movimiento más suave:** la curva de los movimientos de dos posiciones arranca y frena sin tirones (aceleración cero en los extremos). Los movimientos por fases ya usaban una curva suave.
+- **Fases bien marcadas:** el visor de máquinas muestra una barra con las fases y su duración (por ejemplo, ida 1.3 s, pausa 0.2 s, regreso 0.9 s, pausa 0.4 s) y resalta en naranja la actual.
+
+**Pruebas:** máquinas 3D en las 26 fichas con 3D, que ahora también revisan la barra de fases; navegación y diagnóstico.
+
 ## 27 de diciembre de 2026: versión 2.220.0, peso libre en 3D (26 fichas con 3D)
 
 **Qué se hizo:**
