@@ -2,6 +2,29 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.207.0, 10 artículos nuevos de Pérdida de grasa
+
+**Por qué Pérdida de grasa:** junto con Salud y movimiento, era la categoría con menos artículos de investigación (65). Ahora tiene 75 y la app suma **682 artículos**.
+
+**Bloque 43 (`data/articulos_inv42.py`):** todos los estudios son de 2018 a 2025, comprobados en PubMed y con cifras del resumen oficial. Antes de escribir se revisó por DOI, PMC y PMID que ninguno estuviera ya en la app; el de pesas y grasa visceral ya existía y se descartó.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Proteína de suero con sobrepeso | Wirunsawanya 2018 (9 ensayos) | Un poco menos de peso y grasa |
+| Comida vegetal en diabetes tipo 1 | Kahleova 2025 (58 adultos) | Más comida vegetal saludable, más peso perdido |
+| Medicamentos para la obesidad | Shi 2024, Lancet (132 ensayos) | Fentermina-topiramato y GLP-1 son los más eficaces |
+| Prevenir la obesidad infantil | Brown 2019, Cochrane (153 ensayos) | Dieta y actividad física juntas |
+| Un aguacate al día | Lichtenstein 2022, JAHA (1,008 adultos) | No reduce la grasa visceral |
+| Bajar de peso despacio | Ashtary-Larky 2020, BJN | Más grasa perdida, metabolismo mejor conservado |
+| Huevo entero y peso | Emrani 2023 (32 ensayos) | No hace subir de peso |
+| Apnea en adolescentes con obesidad | Roche 2020, IJO (10 estudios) | Bajar de peso la mejora |
+| Ejercicio para bajar de peso | Bellicha 2021, Obes Rev (149 estudios) | −1.5 a −3.5 kg; las pesas protegen el músculo |
+| Mascar chicle | Jiménez-Ten Hoevel 2025 (9 ensayos) | Reduce un poco el hambre, sin efecto claro en el peso |
+
+**Descartado:** un metaanálisis sobre programas familiares para la obesidad infantil, sin diferencias significativas.
+
+**Pruebas:** artículos 57/0.
+
 ## 27 de diciembre de 2026: versión 2.206.0, 20 desayunos más
 
 **Por qué:** los desayunos eran el tipo con menos recetas (186). Con este lote suben a 206 y la app llega a **990 recetas**.
