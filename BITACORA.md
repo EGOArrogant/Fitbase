@@ -2,6 +2,29 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.196.0, 10 artículos nuevos de Suplementos
+
+**Por qué Suplementos:** volvió a ser la categoría con menos artículos de investigación (56). Ahora tiene 66 y la app suma **642 artículos**.
+
+**Bloque 39 (`data/articulos_inv38.py`):** todos los estudios son de 2017 a 2024, comprobados en PubMed y con cifras del resumen oficial. Antes de escribir se revisó por DOI, PMC y PMID que ninguno estuviera ya en la app.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Arándano rojo e infecciones urinarias | Williams 2023, Cochrane (50 estudios) | −30 %; no en mayores ni embarazadas |
+| Probióticos con antibióticos | Goldenberg 2017, Cochrane (31 ensayos) | −60 % de diarrea por Clostridium difficile |
+| Inositol en SOP | Greff 2023 (26 ensayos) | Ciclos más regulares, comparable a la metformina |
+| Selenio en Hashimoto | Huwiler 2024, Thyroid (35 estudios) | Bajan los anticuerpos |
+| L-teanina | Williams 2020 (9 ensayos) | Posible ayuda con el estrés |
+| Rhodiola y ejercicio | Lu 2022 (10 estudios) | Posibles beneficios, evidencia limitada |
+| Ácido alfa lipoico | Namazi 2018 (12 ensayos) | −0.69 kg, poco costo-efectivo |
+| Psyllium y colesterol | Jovanovski 2018, AJCN (28 ensayos) | LDL −0.33 mmol/L |
+| Metformina y vitamina B12 | Yang 2019 (31 estudios) | Riesgo de deficiencia 2 veces mayor; medirla cada año |
+| Ginseng y fatiga por cáncer | Sadeghian 2021 (8 estudios) | Prometedor, con pocos estudios |
+
+**Descartados:** un metaanálisis de ginkgo con subgrupos de pacientes de ensayos del fabricante, y la palma enana americana (saw palmetto), que no dio resultados en la búsqueda.
+
+**Pruebas:** artículos 53/0.
+
 ## 27 de diciembre de 2026: versión 2.195.0, 20 desayunos más
 
 **Por qué:** los desayunos eran el tipo con menos recetas (166). Con este lote suben a 186 y la app llega a **890 recetas**.
