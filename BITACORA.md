@@ -2,6 +2,29 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.201.0, 10 artículos nuevos de Recuperación y sueño
+
+**Por qué Recuperación y sueño:** volvió a ser la categoría con menos artículos de investigación (59). Ahora tiene 69 y la app suma **662 artículos**.
+
+**Bloque 41 (`data/articulos_inv40.py`):** todos los estudios son de 2017 a 2025, comprobados en PubMed y con cifras del resumen oficial. Antes de escribir se revisó por DOI, PMC y PMID que ninguno estuviera ya en la app.
+
+| Artículo | Estudio | Conclusión |
+|---|---|---|
+| Dormir poco y la insulina | Sondrup 2022, Sleep Med Rev (35 artículos) | Baja la sensibilidad a la insulina |
+| Sueño y testosterona | Su 2021, Sleep Med (18 estudios) | Una noche en vela la baja; poco sueño por pocos días, no |
+| Proteína alrededor del entrenamiento | Pearson 2023, EJCN (29 estudios) | Conserva la fuerza, no quita las agujetas |
+| Cuántas horas dormir | Yin 2017, JAHA | El menor riesgo está cerca de 7 horas |
+| Sueño y vacunas | Spiegel 2023, Curr Biol | Menos anticuerpos con poco sueño |
+| Tapones y antifaz | Locihová 2018, J Sleep Res (19 estudios) | Mejor calidad de sueño percibida |
+| Recargar glucógeno | Craven 2021 (10 y 19 ensayos) | Lo clave son los carbohidratos |
+| Relajación en el embarazo | Tan 2021, Midwifery (11 ensayos) | Mejor sueño |
+| Pantallas y sueño en niños | Lund 2021 (49 estudios) | Menos horas de sueño |
+| Acupresión en la oreja | Zhang 2025 (14 ensayos) | Posible ayuda, con evidencia de baja calidad |
+
+**Descartado:** un metaanálisis sobre sueño e hipertensión cuyos resultados se invertían al quitar cualquiera de los estudios.
+
+**Pruebas:** artículos 55/0.
+
 ## 27 de diciembre de 2026: versión 2.200.0, 20 colaciones más
 
 **Por qué:** las colaciones eran el tipo con menos recetas (172). Con este lote suben a 192 y la app llega a **930 recetas**.
