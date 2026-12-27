@@ -2,6 +2,29 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.231.0, primer lote de máquinas de palanca: jalón, remo, press de hombro e hip thrust
+
+**Por qué:** son máquinas de palanca con discos del catálogo de Kovo y FitCron que FitBase no tenía. Todas tienen diseño propio y genérico, con el kit de detalle.
+- **Pieza común para brazos de palanca:** cada brazo es rígido y gira en su eje. Su largo se toma de la primera posición real de la mano (o de la cadera), así acompaña a la figura en todo el recorrido. El eje se coloca en la mediatriz del recorrido de la mano, de modo que el arco coincide con el movimiento.
+- **Jalón de palanca con discos:**
+  - eje alto al frente, columnas y viga, asiento, rodillos para los muslos y dos brazos con agarradera, porta discos y disco;
+  - medidas de Hammer Strength Iso-Lateral Wide Pulldown (1800 × 1120 × 2010 mm).
+- **Remo de palanca con apoyo de pecho:**
+  - eje arriba de las manos y discos junto a las agarraderas, por fuera del cuerpo;
+  - medidas de los remos de discos Iso-Lateral Row, Low Row, High Row y D.Y. Row (1270–1630 × 1220–1550 × 1320–2030 mm).
+- **Press de hombro de palanca:**
+  - eje detrás del respaldo y brazos que suben en arco;
+  - medidas de Precor DPL0550, Cybex, Hammer Iso-Lateral y Life Fitness (1320–1550 × 1370–1680 × 1240–1850 mm).
+- **Hip thrust en máquina:**
+  - respaldo para la espalda alta, plataforma para los pies, agarraderas y una palanca con cojín sobre la cadera y discos a los dos lados;
+  - medidas de Hammer Glute Drive, Precor Hip Thrust Elite y TKO (1646–1960 × 1255–1700 × 932–1300 mm);
+  - su GIF sigue siendo el de la barra, porque el ejercicio se llama «Hip thrust con barra»; la máquina se ve en su ficha.
+- **Curl predicador:** ahora usa la barra Z detallada (antes, la genérica). Se generó otra vez su animación.
+- **Visor:** el banco bajo genérico ya no aparece cuando la máquina trae el suyo.
+- Ya son **38 equipos con modelo 3D**.
+
+**Pruebas:** máquinas 3D 846/0 (38 equipos), estudio 32/0, navegación 464/0 y diagnóstico 30/0.
+
 ## 27 de diciembre de 2026: versión 2.230.0, cuatro equipos de la imagen del dueño: banco ajustable, banco con desarrollador de piernas, colchoneta y barra Z
 
 **Por qué:** el dueño volvió a mandar su imagen de 21 equipos como guía para las máquinas. Casi todos ya existían; faltaban estos cuatro. Se hicieron con diseño propio y genérico, con el kit de detalle y el acabado de la imagen (tubo gris acero y cojines oscuros).
