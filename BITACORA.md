@@ -2,6 +2,48 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 28 de diciembre de 2026: versión 2.242.0, FitBase compacto, sin Python y con instalador .exe
+Pedido del dueño: entregar FitBase de forma compacta y limpia, con versiones sin tanto peso ni tantos archivos, sin lo que ya no depende de Python, sin la basura de versiones anteriores, y con un `.exe`.
+
+**¿Qué depende todavía de Python?** Nada para usar FitBase: desde la 2.75.0 todo lo atiende el servidor Go. Python solo queda en el equipo de desarrollo (generadores de contenido, constructores de recetas y artículos, pruebas). Ya no viaja a la computadora del dueño.
+
+**Paquete compacto** (`scripts/crear_paquete.py`):
+- Solo lleva lo necesario para funcionar: `VERSION`, `static/`, `idiomas/`, los iniciadores e instaladores y `LEEME.md`. El servidor ya trae dentro sus plantillas y datos.
+- Antes: 2,673 archivos y 41.7 MB. Ahora: **1,940 archivos y 35.7 MB**. Casi todo lo que pesa son las animaciones de los ejercicios.
+- Trae `fitbase.paquete`, la marca del paquete compacto, y un `servidor_go/main.go` mínimo para que los actualizadores anteriores (2.241.0 y antes) lo acepten.
+- Trae `retirar.txt` con lo que el paquete viejo traía y ya no se usa: 26 archivos de Python sueltos, `templates/`, `data/`, `modulos/`, `scripts/`, `qa/`, `docs/`, el código fuente de Go, `requirements*.txt` y el entorno `.venv`.
+
+**Limpieza al arrancar** (`servidor_go/limpieza.go`):
+- Borra lo que lista `retirar.txt`. Nunca toca la base, las fotos, los comprobantes, los respaldos de la base, la clave secreta ni la configuración.
+- Deja solo los **2 respaldos de código más recientes**. Antes cada actualización guardaba uno de unos 40 MB y nunca se borraban.
+- No corre en el equipo de desarrollo (marca `.desarrollo`).
+- El programa ya no necesita `app.py` para encontrar su carpeta: busca `VERSION` y `static/`.
+
+**Iniciadores e instaladores sin Python:** `iniciar_*` e `instalar_*` ya no crean ni usan el entorno de Python de respaldo.
+
+**`.exe` para Windows:**
+- **`FitBase.exe`:**
+  - abre FitBase con doble clic, sin la ventana negra, y abre el navegador;
+  - si FitBase ya está abierto, solo abre el navegador;
+  - tras una actualización se reinicia solo;
+  - lo que escribe el servidor queda en `respaldos/fitbase.log`.
+- **`FitBase-Instalador.exe`:** un solo archivo de unos 59 MB que trae todo (el paquete, el servidor y `FitBase.exe`).
+  - Instala sin internet y sin permisos de administrador en `%LOCALAPPDATA%\FitBase`.
+  - Crea los accesos «FitBase» en el Escritorio y en el menú Inicio, y abre FitBase.
+  - Si ya hay una instalación, actualiza el programa y deja los datos como están.
+- Se probó la misma lógica compilada para Linux: instalación nueva, arranque con el lanzador y reinstalación conservando fotos y base. **No se pudo probar en Windows real** desde aquí.
+
+**Publicación y peso del repositorio:**
+- El repositorio de GitHub ya pesa 12.3 GB porque cada versión guardó en el historial su zip y sus 5 programas. El historial no se reescribe: las reglas del proyecto prohíben borrar datos históricos.
+- Se intentó publicar como Release de GitHub para no guardar archivos pesados en el historial, pero la sesión no tiene permiso para crear Releases (403). `scripts/publicar_release.py` queda listo por si el dueño las habilita.
+- Mientras tanto se sigue publicando en el repositorio: el zip compacto (más chico) en `versiones/` y los programas en `binarios/`.
+- `FitBase-Instalador.exe` queda en `binarios/` con un enlace fijo y solo se vuelve a subir cuando cambie el instalador o en versiones importantes. Instalado, FitBase se actualiza solo a la versión más reciente.
+
+**Pruebas:**
+- **Actualización real desde la 2.241.0 con su programa viejo: CORRECTA.** Se retiraron los archivos viejos, incluido `.venv`; los datos sembrados (fotos, comprobantes, clave, `legal.json`, `pagos.json` y el respaldo de la base) siguieron intactos; quedaron 2 respaldos de código; `/app` y `/recetas` respondieron desde Go.
+- Actualizador Go: CORRECTA (su revisión de paquete ahora acepta el marcador compacto).
+- Navegación 464/0 y diagnóstico 30 pruebas, 0 fallas y 2 avisos.
+
 ## 28 de diciembre de 2026: versión 2.241.0, Ejercicios en galería de GIF, «Mi plan» con menos texto y recorrido por módulo
 Pedidos del dueño:
 - «que no se vean tan amontonados», con el orden de fitcron.com/exercises y GIF como los de las páginas de referencia;

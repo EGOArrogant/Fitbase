@@ -20,7 +20,8 @@
 - Secretos (Claude, Stripe, GitHub, redes sociales) nunca se piden por chat ni se suben al repositorio.
 - No incluir datos personales del dueño ni de los usuarios en peticiones a servicios externos.
 - Cada versión pasa el bot de diagnóstico y una prueba de actualización desde la versión anterior antes de publicarse.
-- En el repositorio solo se conserva el zip de la versión más reciente (`versiones/`): al publicar una nueva se retira la anterior (decisión del dueño, 13 de diciembre de 2026).
+- En el repositorio solo se conserva el zip de la versión más reciente (`versiones/`, desde la 2.242.0 el **paquete compacto**) y los programas en `binarios/`. Al publicar una nueva versión se retira el zip anterior (decisión del dueño, 13 de diciembre de 2026). `FitBase-Instalador.exe` (unos 60 MB, en `binarios/`) se vuelve a subir solo cuando cambie el instalador o en versiones importantes, para no engordar el historial. Las Releases de GitHub no se pueden crear desde la sesión; `scripts/publicar_release.py` queda listo por si el dueño las habilita (28 de diciembre de 2026).
+- El paquete del dueño solo lleva lo necesario para usar FitBase (sin Python ni archivos de desarrollo). Al actualizar, el servidor retira lo viejo con `retirar.txt` y deja solo 2 respaldos de código; nunca toca datos. La marca `.desarrollo` protege el equipo de trabajo.
 
 ## Decisiones del dueño (6 de diciembre de 2026)
 - **Orden de trabajo:** primero terminar la migración a Go (resto de G7 y G8, retirar Python); después, la reestructuración total de la web con sesión (más intuitiva, simple y completa) se hace una sola vez y solo en Go. Mientras tanto se estudian los libros y se prepara el diseño para su aprobación.

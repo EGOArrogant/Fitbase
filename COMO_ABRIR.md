@@ -1,81 +1,72 @@
 # Cómo abrir FitBase en tu computadora
 
-FitBase es un solo programa que se instala en tu computadora y se abre en el navegador. No necesitas saber programar ni instalar Python.
+FitBase es un solo programa que se abre en tu navegador. No necesitas saber programar ni instalar Python.
 
-## 1. Descarga
+## Windows: un solo archivo (recomendado)
 
-1. Entra a la carpeta **versiones** del repositorio: https://github.com/EGOArrogant/Fitbase/tree/main/versiones
-2. Abre el archivo `fitapp-X.Y.Z.zip`. Siempre está solo la versión más reciente.
-3. Pulsa **Download raw file**: es el ícono de descarga, a la derecha.
-4. Descomprime el zip en una carpeta fija, por ejemplo `Documentos\FitBase`. No la dejes en Descargas ni la abras desde dentro del zip.
+1. Descarga **FitBase-Instalador.exe**: https://github.com/EGOArrogant/Fitbase/raw/main/binarios/FitBase-Instalador.exe
+2. Ábrelo con doble clic.
+   - Si Windows muestra «Windows protegió tu PC», pulsa *Más información* → *Ejecutar de todas formas*. Aparece porque el archivo no tiene firma comercial.
+3. El instalador hace todo solo:
+   - trae todo dentro, así que no necesita internet;
+   - no pide permisos de administrador;
+   - instala FitBase en tu carpeta de usuario (`%LOCALAPPDATA%\FitBase`);
+   - crea el acceso directo **FitBase** en el Escritorio y en el menú Inicio;
+   - abre FitBase en tu navegador.
+4. Para abrirlo después, usa el acceso directo **FitBase**. Ya no aparece la ventana negra.
 
-## 2. Instala (una sola vez, con internet)
+Si vuelves a abrir el instalador sobre una instalación existente, actualiza el programa y deja tus datos como están.
 
-**Windows:**
-1. Abre la carpeta `fitapp` y haz doble clic en **`instalar_windows.bat`**.
-2. Si Windows muestra «Windows protegió tu PC», pulsa *Más información* → *Ejecutar de todas formas*. Aparece porque el archivo no tiene firma comercial.
-3. El instalador descarga el programa de FitBase para Windows (unos 12 MB), comprueba su huella SHA-256 y crea el acceso directo **FitBase** en el escritorio.
+**Para cerrar FitBase:** reinicia la computadora o, en el Administrador de tareas, termina «fitbase-go». No pasa nada si lo dejas abierto: casi no consume recursos.
 
-**Mac / Linux:** abre una terminal en la carpeta `fitapp` y escribe:
+## Mac o Linux
 
-```bash
-bash instalar_mac_linux.sh
-```
+1. Descarga el paquete más reciente desde la carpeta **versiones** del repositorio: https://github.com/EGOArrogant/Fitbase/tree/main/versiones (el archivo `fitapp-X.Y.Z.zip`, botón **Download raw file**).
+2. Descomprímelo en una carpeta fija, por ejemplo `Documentos/FitBase`.
+3. Abre una terminal en la carpeta `fitapp` y escribe:
 
-## 3. Abre FitBase
+   ```bash
+   bash instalar_mac_linux.sh
+   ```
 
-- Haz doble clic en el acceso directo **FitBase** del escritorio. También puedes usar `iniciar_windows.bat` o, en Mac/Linux, `bash iniciar_mac_linux.sh`.
-- Se abre una ventana negra: es el servidor. **No la cierres** mientras usas FitBase.
-- El navegador entra solo a **http://localhost:5000**. Si no se abre, escribe esa dirección en Chrome, Edge o Safari.
+4. Ábrelo con el acceso directo **FitBase** o con:
 
-## 4. Entra
+   ```bash
+   bash iniciar_mac_linux.sh
+   ```
+
+## Entra
 
 - **Para ver todo de inmediato:** usa la cuenta de demostración **demo@fitapp.local** con la contraseña **demo1234**. También sirve el botón «Ver demo» de la portada.
 - **Para tu propia cuenta de administrador:** en la pantalla de inicio de sesión pulsa «Crear administrador», o entra a http://localhost:5000/admin/crear.
 
-## 5. Revisa mientras sigo trabajando (actualización automática)
-
-Publico una versión nueva varias veces al día. Para que te lleguen solas, sin descargar ni reinstalar:
+## Actualizaciones: llegan solas y pesan poco
 
 1. Con FitBase abierto, entra a **http://localhost:5000/actualizaciones**. También llegas desde el menú lateral (**Actualizaciones**) o desde **Ajustes → Versión y actualizaciones**.
-2. En **Actualización automática**, activa **«Instalar las versiones nuevas automáticamente»** y en **«Revisar cada»** elige **hora**.
-3. Pulsa **Guardar**. El repositorio `EGOArrogant/Fitbase` ya viene configurado.
-4. Si quieres la versión nueva en ese momento, pulsa **«Buscar ahora»**. FitBase la descarga, comprueba su huella y se reinicia solo en unos segundos. Recarga la página del navegador.
+2. Activa **«Instalar las versiones nuevas automáticamente»** y en **«Revisar cada»** elige **hora**.
+3. Pulsa **Guardar**. Para tenerla en ese momento, pulsa **«Buscar ahora»**.
 
-En «Qué trae:» ves las novedades de cada versión. El historial completo está en [BITACORA.md](BITACORA.md).
+Lo que cambia con cada actualización:
+- **Ya no se guardan archivos que no sirven.** El paquete solo trae lo necesario (sin Python ni archivos de desarrollo).
+- **Se borran solos los archivos viejos** de versiones anteriores, y solo quedan los 2 respaldos de código más recientes.
+- **Tus datos nunca se tocan:** la base de datos, las fotos, los comprobantes y la configuración.
 
-**Tus datos no se pierden:** la base de datos, las fotos y la configuración nunca se borran ni se suben al actualizar.
+Si ya tenías FitBase instalado con el zip, la próxima actualización hace esta limpieza sola.
 
-## 6. Qué revisar de lo más reciente
+## Qué revisar de lo más reciente
 
-- **Ejercicios en 3D:** abre cualquier ejercicio (Entrenar → Ejercicios). Fíjate en:
-  - **Pies:** están planos y apoyados, sin deslizarse.
-  - **Espalda:** neutra al inclinarse.
-  - **Ritmo:** pausado y suave.
-- **Correcciones de técnica:**
-  - el peso muerto arranca desde el piso;
-  - el press de banca toca el pecho;
-  - el inclinado llega a la parte alta del pecho;
-  - en las lagartijas las manos quedan fijas bajo los hombros;
-  - en la zancada los dos pies se quedan en su lugar;
-  - la búlgara apoya el pie de atrás en el banco;
-  - la subida a escalón tiene su cajón;
-  - el remo a una mano apoya en el banco;
-  - la goblet lleva la pesa al pecho y el sumo tiene la postura abierta.
-- **Máquinas:** entra a Máquinas, elige una y baja a **«La máquina en 3D»**. Puedes girarla, separar las piezas, medirla y ver la barra de fases. Hay **46 equipos**. Los más nuevos:
-  - sentadilla péndulo, belt squat, crunch en máquina y press declinado;
-  - patada de glúteo;
-  - pantorrilla sentado, banco de hiperextensión y banco olímpico inclinado.
-- **Tema oscuro:** el músculo que trabaja se ve en rojo, como en tus imágenes de referencia.
-- **Recetas y artículos:** hay 20 desayunos nuevos (1,090 recetas en total) y bloques nuevos de artículos de suplementos y de recuperación y sueño (734 artículos).
+- **Ejercicios:** galería de GIF propios con fondo claro, tarjetas ordenadas y franja de color por dificultad (verde principiante, amarillo intermedio, rojo avanzado).
+- **Comer y Hoy:** plato, anillo de calorías, macros, comidas con «Registrar» y vasos de agua.
+- **Mi plan:** menos texto y recetas por color de tiempo de comida.
+- **Recorrido:** la primera vez en cada módulo, 3 pasos con íconos. El botón «?» lo vuelve a mostrar.
 
 ## Cómo mandarme tus comentarios
 
-Escríbeme el nombre del ejercicio, de la máquina o de la pantalla, y qué ves mal. Por ejemplo: «Peso muerto sumo: las rodillas se cierran al subir». Si puedes, agrega una captura de pantalla. Corrijo y te llega en la siguiente actualización.
+Escríbeme el nombre del ejercicio, de la máquina o de la pantalla, y qué ves mal. Si puedes, agrega una captura de pantalla. Corrijo y te llega en la siguiente actualización.
 
 ## Desde el celular
 
 1. Deja la computadora encendida con FitBase abierto.
 2. Conecta el celular al mismo wifi.
-3. Entra a la dirección `http://192.168.x.x:5000` que aparece en la ventana negra.
+3. Entra a `http://192.168.x.x:5000`, con la dirección de tu computadora en la red. En Windows la ves con el comando `ipconfig`.
 4. Si Windows pregunta por el firewall, permite **redes privadas**.
