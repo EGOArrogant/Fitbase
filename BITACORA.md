@@ -2,6 +2,35 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 28 de diciembre de 2026: versión 2.252.0, cucharadas en las recetas y selector de hora con un clic
+Pedidos del dueño: «modifica los aceites, azúcares, haz la equivalencia a cucharadas ya que en gramos es difícil, más que nada para las recetas» y «los horarios también, una pequeña pestaña para ponerlos con el clic».
+
+**Cuántas recetas hay:** 1,116.
+
+**Cucharadas en lugar de gramos**
+- Aceites, mieles, azúcares, mermelada, cremas de cacahuate y de almendra, mantequilla, mayonesa, cacao en polvo, coco rallado, semillas (chía, linaza, ajonjolí, cáñamo, girasol), salsa de soya, vinagre, mostaza y catsup se muestran en cucharadas o cucharaditas, con los gramos debajo.
+  - Ejemplo: aceite de oliva 8 g → «2 cucharaditas (8 g)»; miel 21 g → «1 cucharada».
+  - Las equivalencias usan el peso de una cucharada de 15 ml de cada alimento (aceite 13.5 g, miel 21 g, azúcar 12.5 g, crema de cacahuate 16 g, chía 12 g, cacao 5.5 g, etc.). 1 cucharada = 3 cucharaditas.
+  - Menos de una cucharadita se redondea a cuartos (¼, ½, ¾), como los juegos de cucharas medidoras.
+- Dónde se ve: la ficha de la receta, su PDF, el menú semanal, la lista de compras, el plan del día y su PDF, y el editor de dieta.
+- La medida casera que se había escrito a mano se reemplaza en esos ingredientes por la calculada, para que no aparezcan dos cantidades distintas (había casos como «1 cucharaditas» o «unas gotas»).
+- Hay una prueba automática nueva con 15 casos de equivalencias.
+
+**Selector de hora con un clic**
+- Al tocar cualquier campo de hora se abre una pestaña pequeña con las horas cada 30 minutos en formato de 12 horas (por ejemplo, «7:30 a. m.»). Un clic elige la hora y la pestaña se cierra.
+- La lista se abre cerca de la hora típica: desayuno 8:00, comida 14:00, cena 20:00, dormir 22:30, despertar 6:30 y entrenar 18:00.
+- Abajo tiene un campo para una hora exacta (por ejemplo, 7:45), un botón para borrar y otro de «Listo».
+- Se usa con el teclado (flechas, Enter y Escape) y en el celular no abre el teclado.
+- Dónde se ve: horarios de comida del sondeo, hora de dormir y de despertar en Hábitos, hora de síntomas y hora de entrenar en Suplementación.
+- Revisado en el navegador: elegir 10:30 p. m. en Hábitos y 7:30 a. m. en el desayuno guarda la hora correcta, sin errores.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: recetas 231, menú 12, Hoy 58, navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 47.7 MB. La actualización desde la 2.251.0 y el actualizador de Go salen correctos.
+
+**Lo que sigue:** tanda 7 de ejercicios (TRX, acostado de lado, zancada cruzada, equilibrio y otros).
+
 ## 28 de diciembre de 2026: versión 2.251.0, 50 ejercicios más (306 en total) y 40 % de la lista cubierta
 **Tandas 5 y 6 de la ampliación (50 ejercicios):** con ficha, técnica, pose y animación propias; de la lista solo se toma el nombre.
 - **Tanda 5:**
