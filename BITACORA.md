@@ -2,6 +2,44 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 28 de diciembre de 2026: versión 2.251.0, 50 ejercicios más (306 en total) y 40 % de la lista cubierta
+**Tandas 5 y 6 de la ampliación (50 ejercicios):** con ficha, técnica, pose y animación propias; de la lista solo se toma el nombre.
+- **Tanda 5:**
+  - zancadas hacia atrás (peso corporal, mancuernas, barra y goblet), con el paso del pie derecho y el apoyo en la punta;
+  - lagartijas inclinadas con agarre abierto y cerrado;
+  - abdominal completo, posición hueca y elevación de piernas acostado;
+  - pull-over con mancuerna y con barra;
+  - patada de tríceps con mancuernas y con banda;
+  - curl predicador martillo e inverso;
+  - remo al mentón con barra EZ y remo con agarre neutro;
+  - peso muerto desde soportes y con agarre de arranque;
+  - thruster con barra y con mancuernas;
+  - halo con kettlebell;
+  - elevación de talones con rodillas dobladas;
+  - sentadilla goblet con pausa y sentadilla frontal a tempo.
+- **Tanda 6:**
+  - lagartija con rodillas apoyadas;
+  - curl martillo alterno y cruzado, y curl con barra a tempo;
+  - press militar alterno, press de hombro a una mano, press de banca a una mano y remo al mentón a una mano;
+  - con pecho apoyado en banco inclinado: remo, pájaros y elevaciones Y-T;
+  - peso muerto con piernas rígidas con mancuernas;
+  - puente de glúteo con banda y almeja con banda (banda dibujada sobre las rodillas);
+  - encogimientos con barra por detrás;
+  - en paralelas: soporte, elevación de rodillas, L-sit y piernas estiradas;
+  - elevación lateral y frontal, y elevación frontal en banco inclinado;
+  - press Z y press cubano;
+  - elevación de talones con bajada lenta;
+  - abducción de cadera de pie.
+- **Cobertura de la lista:** 284 de 711 (40 %), incluidas 11 equivalencias de ejercicios que ya existían.
+- **Técnica medida:** los 50 pasan sus criterios.
+  - Hay criterios nuevos para la lagartija con rodillas (línea hombro-rodilla), los ejercicios alternados y los de un solo brazo, la patada de tríceps y el thruster.
+  - La lagartija con rodillas se ajustó dos veces: la cadera quedaba arriba de la línea y luego las rodillas no apoyaban.
+- **Pruebas:** todas las de la app, sin fallas (navegación 464, máquinas 3D 1022, recetas 231, estudio 43, ilustraciones 56, gimnasio 73 y las demás). Diagnóstico con 30 pruebas, 0 fallas y 2 avisos de siempre.
+- **Animaciones:** 306, en 11.75 MB. Paquete de 47.7 MB; la actualización desde la 2.250.0 y el actualizador de Go salen correctos.
+- **Lo que sigue:**
+  - tanda 7: ejercicios con TRX, acostado de lado, zancada cruzada y equilibrio;
+  - después, las tandas siguientes hasta completar la lista (faltan 427 nombres).
+
 ## 28 de diciembre de 2026: versión 2.250.0, 50 ejercicios más (256 en total), agarres corregidos y miniaturas más ligeras
 **Pedido del dueño:** continuar con los ejercicios de la lista de MoveKit.
 
