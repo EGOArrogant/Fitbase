@@ -2,6 +2,208 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 28 de diciembre de 2026: versión 2.249.0, figura realista en todas las animaciones, técnica revisada y 50 ejercicios nuevos
+**Resumen:**
+- Las **206 animaciones** se grabaron con la figura realista (MakeHuman, CC0) después de revisar la técnica de cada una: medición automática más revisión a ojo de 5 cuadros por ejercicio.
+- Son la animación principal de la ficha y del catálogo (`static/ilustraciones/anat/gif/`, 13.9 MB, dentro del límite de 15 MB).
+- **Ampliación del catálogo** (pedido del dueño: los ejercicios de la lista de MoveKit):
+  - **50 ejercicios nuevos** en dos tandas de 25: de 156 a **206**;
+  - fichas, técnica, poses y animación propias;
+  - de MoveKit solo se tomó el nombre.
+- Faltan unos 660 de la lista: siguen en tandas de 25 por versión.
+
+**Figura realista** (`?figura=mh` en el visor y `FIGURA=mh` en el generador; las animaciones grabadas ya la usan):
+- `static/js/figura_mh.js`: misma interfaz que la figura anatómica.
+  - Cada segmento copia la rotación del esqueleto del visor, con una corrección de reposo (los brazos de MakeHuman están en «A»).
+  - IK de brazos: las manos conservan su posición respecto al hombro, escalada al largo del brazo. Colgado de la barra, las manos quedan fijas en ella.
+  - Manos de apoyo planas en el piso (lagartija, plancha).
+  - IK de piernas fuera de la postura de pie (prensa, banco, hip thrust).
+  - Puño cerrado alrededor de la barra o la mancuerna, y pies planos en el piso.
+- `scripts/anatomia/figura_mh.py`:
+  - hombre atlético (músculo 1.0, peso 0.25, proporciones ideales, definición por región);
+  - sombreado de surcos horneado;
+  - 19 regiones musculares calculadas con reglas anatómicas (hueso dominante, altura, lado y orientación).
+  - Se pintan en rojo con borde suave.
+- Cámara por detrás en dominadas, jalón y peso muerto (`vista=auto`). Sin sombras dentadas del equipo sobre la piel.
+- **Técnica de dominadas** (referencia del dueño):
+  - cuelga con piernas casi rectas, juntas y puntas relajadas, con los pies lejos del piso;
+  - la barra se subió a 2.32 m;
+  - las manos no se mueven de la barra.
+- Créditos de MakeHuman (CC0) en /creditos y en `static/anatomia3d/CREDITOS.txt`.
+- Grabadas las 206 con la figura realista (`FIGURA=mh FONDO=catalogo`).
+
+**Revisión de técnica pedida por el dueño** («verifica las animaciones, veo malas técnicas»; comparar con MoveKit):
+- Los videos de cada ejercicio de MoveKit están protegidos (su servidor niega la descarga) y **no se intenta saltar esa protección**. Se compara con:
+  - sus 2 muestras gratuitas;
+  - los criterios profesionales (NSCA, ACSM y los libros del dueño);
+  - una medición automática sobre la figura que se ve.
+- `qa/tecnica_animaciones.js` mide ahora la figura realista (`FIGURA=mh`):
+  - articulaciones y punto de agarre;
+  - punto más bajo de la piel y qué parte del cuerpo es;
+  - pies fijos al estar de pie;
+  - rodillas respecto a la línea cadera-tobillo (valgo).
+- `gifs_visor.js` con `HOJA=1` saca 5 cuadros de cada ejercicio para revisarlos a ojo.
+- **Corregido:**
+  - **Pose equivocada:**
+    - curl inclinado (estaba de pie): ahora sentado en banco inclinado, con los brazos detrás del tronco;
+    - puente de glúteo y puente de hombros (se hacían sobre banco): ahora en el piso;
+    - plancha lateral (era una plancha normal): ahora de costado sobre el antebrazo;
+    - lagartija inclinada (iba en el piso): ahora con las manos en un banco de 45 cm;
+    - bicicleta reclinada (usaba la vertical): ahora con asiento bajo y respaldo.
+  - **Apoyos:**
+    - lagartijas: manos y pies fijos (las manos se deslizaban 11 cm), palma plana en el piso;
+    - plancha sobre antebrazos: antes flotaba 12 cm;
+    - dedos de manos y pies ya no se hunden en el piso: se gira la muñeca o el tobillo y, si no alcanza, se sube el tobillo;
+    - el cuerpo se sube solo si el tronco atraviesa el piso.
+  - **Brazos:** con equipo que sigue a la mano ya no se corrige el brazo, así que el codo se extiende completo al final del curl y del jalón.
+  - **Recorrido:**
+    - hiperextensión: la cabeza ya no baja al piso;
+    - sentadilla búlgara: más profunda;
+    - press militar con mancuernas: abajo, la mancuerna a la altura del hombro;
+    - elevación lateral: arriba, la mano a la altura del hombro.
+  - **Equipo que faltaba:**
+    - bosu en la lagartija, la plancha y la sentadilla;
+    - silla en la sentadilla a la silla;
+    - cuerda para saltar;
+    - banda elástica en el curl, el remo y la caminata lateral;
+    - discos en la pinza;
+    - en las aperturas se quitó la barra cargada del rack que estorbaba.
+  - **Segunda ronda:**
+    - dominadas asistidas: las manos no se sueltan de las agarraderas y la barbilla pasa la barra;
+    - press inclinado en Smith: arriba, la barra queda sobre los hombros;
+    - sentadilla goblet: hombros sobre el medio del pie;
+    - press de hombro con mancuernas y con kettlebell: abajo, la carga a la altura del hombro;
+    - elevaciones laterales: arriba, la mano a la altura del hombro;
+    - planchas y postura del niño: los dedos ya no atraviesan el piso (se gira la muñeca).
+  - **Zancadas y sentadilla dividida:**
+    - el pie de atrás se levantaba del piso al bajar; ahora queda fijo y en la punta (IK de la pierna de atrás);
+    - cámara de tres cuartos para que se vea.
+  - **Subida al escalón:** el pie de atrás quedaba a la altura del cajón; ahora está en el piso.
+  - **Rodillo de espuma en la espalda alta:**
+    - el rodillo queda bajo los omóplatos, con las manos detrás de la cabeza y los codos al frente;
+    - los pies vuelven al piso.
+  - **Burpees:** los pies ya no atraviesan el piso al regresar a la plancha. Si el tobillo de la pose queda bajo el piso, se sube.
+  - **Levantamiento turco:**
+    - antes pasaba de acostado a de pie como una tabla rígida;
+    - ahora va por fases: al codo y a la mano, puente alto, media rodilla, de pie y de regreso;
+    - el pie derecho queda fijo y la pesa siempre vertical.
+  - **Elevación de talones en máquina Smith:** su patrón había quedado dentro de un comentario desde la 2.248.0 y la Smith se armaba sin barra (error en el visor). Corregido.
+- **Medición:**
+  - de 100 de 155 ejercicios sin fallas al inicio a 146 en la segunda ronda;
+  - **medición final: 200 de 206 sin fallas.** Las 6 alertas que quedan:
+    - 4 son ejercicios que mueven un pie a propósito: caminata lateral, patada de glúteo, estiramiento de pantorrilla y guerrero II, al entrar en la postura. El revisor ya no los marca;
+    - en el slam y la pinza con discos los pies se deslizan 3 a 4 cm (el límite es 2.5).
+  - el revisor ahora también comprueba que los dos pies sigan apoyados todo el ciclo al estar de pie, medido sobre su apoyo (piso, plataforma o bosu).
+
+**Respuesta al dueño («¿qué necesitas para algo como MoveKit?»):** el nivel de MoveKit viene de tres cosas que no se logran solo con código:
+1. un modelo anatómico profesional esculpido a mano;
+2. movimiento capturado de personas reales;
+3. render de cine con tarjeta gráfica.
+
+Se le propusieron dos rutas y se espera su decisión:
+- **comprar MoveKit:** 319 USD hasta el 30 de diciembre. Hay que hacer privado el repositorio o servir los videos desde un servidor, porque su licencia prohíbe que se descarguen los originales;
+- **ruta propia:**
+  - un modelo profesional con licencia comercial (100 a 300 USD);
+  - grabaciones con el celular convertidas a movimiento con una app de captura por video;
+  - render en Blender en una computadora con tarjeta gráfica.
+
+**Decisión del dueño: ruta propia.** Preparado:
+- `docs/23_GUIA_GRABACION_EJERCICIOS.md`: cómo grabar (dos tomas, 3 repeticiones, ropa, luz y nombres de archivo) y piloto de 5 ejercicios.
+- `scripts/movimiento/extraer_pose.py`: extrae el movimiento de un video con MediaPipe (Apache 2.0, gratis, sin cuentas) y calcula los ángulos de las articulaciones.
+  - Se probó con una animación propia (curl): detectó la figura en los 93 cuadros y midió el codo de 91° a 155°. Con video del celular a 1080p será más preciso.
+  - Si no alcanza, Rokoko Vision (desde 10 USD al mes) queda como respaldo.
+- Modelo recomendado para comprar: «Muscle Anatomy – Ecorche Rigged» (Alexander Lashko, Blender, esqueleto con IK/FK y cada músculo por separado).
+  - Licencia estándar de 99 USD (una obra comercial, hasta 2,000 ventas o 20,000 vistas al mes) o extendida de 499 USD (sin límite), según ArtStation.
+  - No se pudo leer el texto de la licencia (las páginas bloquean la lectura automática): el dueño debe confirmar que permite mostrar los videos renderizados en una app de paga.
+- El modelo y los videos no van al repositorio público.
+
+**Ajuste del dueño: sin presupuesto, todo gratis.** No se compra nada:
+- **Cuerpo:** modelos libres que FitBase ya tiene. La figura realista de MakeHuman (CC0) y la figura de músculos human-muscle-rig (CC BY 4.0, con su crédito), mejoradas con el render de Blender (gratis, ya instalado).
+- **Movimiento:** videos del dueño grabados con su celular, convertidos con MediaPipe (gratis).
+- **Render:** en el servidor de trabajo (más lento, en tandas) o en la computadora del dueño si la conecta.
+- **Lo único que se pide al dueño:** grabar los 5 videos piloto y pasarlos conectando su computadora a la sesión (Remote Control, sin costo).
+
+**Ampliación del catálogo** (pedido del dueño: «acuérdate de añadir los casi 800 ejercicios que tiene MoveKit»):
+- **De dónde salen los nombres:** de la lista pública de su sitio (711 ejercicios). **Solo se toma el nombre.** La ficha la escribe FitBase con los criterios del glosario profesional:
+  - músculos (el principal primero), equipo y mecánica;
+  - claves de técnica;
+  - pose del visor y animación.
+- `data/ejercicios_ampliacion.py`: cada tanda tiene su ficha, su patrón del visor y sus atributos para la selección segura (carga axial, sobre la cabeza, suelo, equilibrio, rodilla profunda).
+- **Tanda 1 (25):**
+  - remos con mancuernas a dos manos y con barra supina;
+  - encogimientos con barra;
+  - remo al mentón con barra y con mancuernas;
+  - press de hombro con agarre neutro y elevación frontal con barra;
+  - aperturas en banco inclinado;
+  - press francés con mancuernas;
+  - curl inverso con barra y curl martillo con cuerda;
+  - extensión de tríceps con agarre inverso;
+  - sentadilla con mancuernas y sentadilla sumo;
+  - sentadilla dividida con mancuernas y con barra;
+  - peso muerto con mancuernas;
+  - peso muerto rumano con mancuernas y con kettlebell;
+  - peso muerto sumo con kettlebell;
+  - buenos días con barra;
+  - hip thrust con kettlebell;
+  - puente de glúteo con barra y a una pierna;
+  - elevación de talones con mancuernas.
+- **Tanda 2 (25):**
+  - curl de muñeca, curl predicador y curl inclinado martillo con mancuernas, y curl inverso en polea;
+  - extensión con cuerda en polea y press francés con barra EZ;
+  - jalón con agarre abierto y remo en polea con agarre abierto;
+  - encogimientos en Smith y con banda;
+  - press de banca con mancuernas en agarre neutro;
+  - lagartijas con agarre abierto;
+  - sentadilla con peso corporal, con pausa, a cajón y con banda;
+  - subida al cajón con mancuernas;
+  - peso muerto con piernas rígidas;
+  - peso muerto rumano y buenos días con banda;
+  - hip thrust a una pierna;
+  - elevación lateral y press de hombro con banda;
+  - press de hombro sentado con mancuernas y press militar sentado con barra.
+- **Poses nuevas del visor:**
+  - sentadilla con mancuernas;
+  - sentadilla sumo;
+  - sentadilla con peso corporal (brazos al frente como contrapeso);
+  - sentadilla con pausa (1.5 s abajo);
+  - sentadilla a cajón (muslo paralelo y tronco más inclinado);
+  - buenos días (bisagra con barra en la espalda);
+  - peso muerto con piernas rígidas;
+  - puente a una pierna;
+  - hip thrust a una pierna;
+  - aperturas inclinadas;
+  - remo al mentón (rotación interna del brazo, la barra pegada al cuerpo);
+  - lagartija abierta;
+  - press de hombro sentado y press militar sentado (con respaldo).
+  - Cada una se midió con criterios propios: por ejemplo, en el remo al mentón las manos no pasan el hombro y los codos van más altos que las manos.
+- **Cómo aparecen:**
+  - en el catálogo, la búsqueda y para agregarlos a mano a una rutina;
+  - marcados «biblioteca»: el generador automático de rutinas no los elige todavía, para no cambiar las rutinas de nadie;
+  - solo llevan la animación de la figura realista: las ilustraciones fijas y el estilo estudio son de los 156 originales.
+- **Catálogo y ficha:**
+  - el catálogo de ejercicios tiene el estilo nuevo **«Figura»** por omisión (figura realista sobre blanco); «Estudio» e «Ilustración» siguen disponibles;
+  - la ficha muestra primero la animación de la figura;
+  - en los ejercicios nuevos no aparece el 3D interactivo, que el dueño pidió quitar.
+
+**Pruebas de la 2.249.0:**
+- **Pruebas de la app (todas sin fallas):**
+  - Hoy 58, Comer 23, recetas 231, menú 12;
+  - navegación 464, recorrido 16, Entrenar 29;
+  - estilo estudio 43, ilustraciones 56, artículos 64, guías 23;
+  - Clientes y Admin 16, cerrar 6, Progreso 14, alimentos 17, avisos del diario 8;
+  - gimnasio 73, gestión de clientes 31, rechazos 12, IA 19, máquinas 3D 1022.
+- **Diagnóstico:** 30 pruebas, 0 fallas y 2 avisos de siempre (traducciones y datos del responsable legal).
+- **Actualización:** la prueba desde la 2.248.0 y la del actualizador de Go salen correctas.
+- **Paquete:** 49.8 MB; antes, 37.5 MB. La diferencia son las animaciones nuevas.
+- **Pruebas ajustadas al cambio:** la animación principal ahora es la de la figura; en la gestión de clientes se espera la página de resultados de las invitaciones.
+
+**Lo que sigue:**
+- tanda 3 de la ampliación (25 variantes de polea, máquinas y kettlebell) y las siguientes, hasta completar la lista;
+- revisar los deslizamientos de 3 a 4 cm del slam y la pinza con discos;
+- contenido continuo;
+- NOM-043 pendiente;
+- dominio y Stripe al final.
+
 ## 28 de diciembre de 2026: versión 2.248.0, recetas con filtros combinados y pre-entreno, 26 recetas para entrenar, flecha «Atrás», primeros pasos guiados y técnica medida
 **Pedido del dueño:**
 - Las animaciones deben verse como las presenta Gymvisual, con FitCron como referencia visual porque Gymvisual bloquea el acceso: figura con volumen, pero sin acabado de render.
