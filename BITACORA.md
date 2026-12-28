@@ -2,6 +2,38 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 28 de diciembre de 2026: versión 2.244.0, tablero del gimnasio, último respaldo y «Cerrar FitBase»
+Con esta versión quedan aplicadas las 8 pantallas del rediseño aprobado.
+
+**Gimnasio · Tablero:**
+- Cuatro indicadores con ícono, como en el prototipo:
+  - ingresos del mes, con los gastos;
+  - socios vigentes, con los nuevos;
+  - entradas de hoy, con los ingresos del día;
+  - **vencen esta semana**, que lleva a la lista «Por vencer».
+- La utilidad y el ingreso recurrente quedan en una línea debajo; la utilidad sale en rojo si es negativa.
+- La gráfica de ingresos y gastos (6 meses) y «De dónde viene el dinero» van en dos tarjetas del mismo tamaño.
+- Por vencer, Vencidos e Inventario bajo van en tres tarjetas parejas. Antes eran una columna larga junto a una angosta.
+- Recepción (personal sin acceso al dinero) ve los mismos indicadores sin los montos.
+- Archivos: `gimnasio.go` y `gimnasio.html`.
+
+**Administración:** la tarjeta de versión muestra el **último respaldo de datos** (la copia más reciente en `respaldos/`), como pedía el prototipo.
+
+**«Cerrar FitBase» (pendiente desde la 2.242.0):**
+- Quien abre FitBase con FitBase.exe no ve ninguna ventana y no tenía cómo apagarlo.
+- Ahora, en «Yo → Preferencias → Programa», aparece el botón **Cerrar FitBase**. Solo se muestra cuando FitBase corre con el lanzador y desde la misma computadora; desde otro equipo de la red la ruta responde 403.
+- Al usarlo, el servidor guarda, muestra «FitBase se cerró» y se apaga. Después, el lanzador termina.
+- Archivo: `servidor_go/cerrar.go`.
+
+**Prueba antigua corregida:**
+- La prueba del gimnasio fallaba desde la 2.241.0: el botón «Entendido» del recorrido por módulo también coincide con «form button.pri» y la prueba lo presionaba en lugar de «Crear mi gimnasio».
+- Ahora la prueba marca el recorrido como visto antes de empezar y pasa 73 de 73 (72 de antes y 1 nueva).
+
+**Pruebas:**
+- Gimnasio: 73/0. La revisión nueva confirma que «Vencen esta semana» coincide con la lista.
+- Clientes y Administración: 16/0, con la revisión nueva del respaldo.
+- «Cerrar FitBase»: prueba nueva `qa/prueba_cerrar.js` con 6 revisiones. Sin el lanzador, el botón no aparece y la ruta da 403. Con el lanzador, el botón aparece, la página confirma el cierre, el servidor termina con código 0 y deja de responder.
+
 ## 28 de diciembre de 2026: versión 2.243.0, Entrenar, Progreso, Yo, Clientes y Administración como en el rediseño aprobado
 Se siguen aplicando, pantalla por pantalla, el rediseño aprobado (prototipo «FitBase rediseño») y la regla de menos texto y filas parejas. No se quitó ninguna función.
 

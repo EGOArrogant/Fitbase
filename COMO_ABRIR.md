@@ -17,7 +17,7 @@ FitBase es un solo programa que se abre en tu navegador. No necesitas saber prog
 
 Si vuelves a abrir el instalador sobre una instalación existente, actualiza el programa y deja tus datos como están.
 
-**Para cerrar FitBase:** reinicia la computadora o, en el Administrador de tareas, termina «fitbase-go». No pasa nada si lo dejas abierto: casi no consume recursos.
+**Para cerrar FitBase:** desde la versión 2.244.0, entra a **Yo → Preferencias → Programa** y presiona **Cerrar FitBase**. Tus datos quedan guardados. En versiones anteriores, reinicia la computadora o termina «fitbase-go» en el Administrador de tareas. No pasa nada si lo dejas abierto: casi no consume recursos.
 
 ## Mac o Linux
 
