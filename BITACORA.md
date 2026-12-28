@@ -2,6 +2,18 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 28 de diciembre de 2026: versión 2.238.0, lagartijas con las manos fijas, zancada estática y sentadilla búlgara con banco
+
+Se midieron con el mismo método (posición de manos, codos, cadera, rodillas y tobillos al inicio, a la mitad y al final):
+- **Lagartijas (piso, TRX, bosu y pared):** las manos iban 41 cm por delante de los hombros, se movían entre el inicio y el final y se hundían 4 cm en el piso. Ahora quedan fijas en el piso bajo los hombros (1 cm de diferencia entre arriba y abajo), con los pies en punta. El pecho baja hasta unos 20 cm del piso, con los codos a ~45° del tronco.
+- **Zancada (con mancuernas y en Smith):** el cuerpo se deslizaba 19 cm, porque el visor centraba el punto medio entre los pies. Ahora el pie de adelante queda fijo (`pieZ`) y define la altura, y el de atrás queda en punta en el mismo lugar arriba y abajo (−0.56 y −0.55 m). La rodilla de atrás baja a 10 cm del piso. La regla nueva vale para el visor, la figura anatómica y el generador de ilustraciones.
+- **Sentadilla búlgara:** usaba la pose de la zancada, con el pie de atrás en el piso. Ahora tiene su propia pose, con el empeine de atrás sobre un banco de 46 cm. Ese tobillo queda fijo a 0.55 m de alto, calculado con las medidas de la pierna (muslo 0.48 m y espinilla 0.45 m).
+- **Peso muerto rumano:** ya estaba correcto (barra a 62 cm, bajo la rodilla, con la cadera atrás y las rodillas casi rectas).
+- Se rehízo el material de 8 ejercicios.
+- **Pendiente detectado:** la «Subida a escalón» usa la pose de la zancada y no tiene escalón.
+
+**Pruebas:** máquinas 3D 1022/0, estudio 32/0, ilustraciones 56/0, navegación 464/0, entrenar 21/0 y diagnóstico 30/0.
+
 ## 28 de diciembre de 2026: versión 2.237.0, bancos dentro de la Smith, press inclinado en Smith y patada de glúteo en máquina
 
 **Banco en la máquina Smith (error que ya existía).** En el press de banca en Smith y en el press inclinado en Smith la figura quedaba en el aire: la escena de la máquina oculta el banco genérico de la pose y la Smith no traía uno propio. Ahora, si la figura va acostada o reclinada (cadera por debajo de 0.8 m), la Smith pone el banco según el ángulo del tronco:
