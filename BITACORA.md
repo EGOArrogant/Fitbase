@@ -2,6 +2,28 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 28 de diciembre de 2026: versión 2.247.0, revisión de las 156 animaciones, estación de dominadas y programa con menos texto
+**Revisión visual de las 156 animaciones:**
+- Se armaron 7 hojas con dos cuadros de cada animación (inicio y mitad del movimiento) para buscar fallas a simple vista.
+- **Corregido en esta versión:**
+  - **Dominadas y elevación de piernas colgado:** la barra flotaba en el aire. Ahora va sobre una estación con dos postes y patas en el piso.
+  - **Escenario de los ejercicios con equipo de mano:** el generador ponía el exhibidor de mancuernas, de barras o de pesas rusas como si fuera una máquina, y eso ocultaba el banco o el apoyo del ejercicio. Ejemplo: en el remo con mancuerna a una mano, la rodilla y la mano se apoyaban en el aire. Ahora esos ejercicios dibujan su propio escenario junto al exhibidor.
+  - **Animaciones desactualizadas:** se regrabaron las 156 con el visor actual. Algunas no tenían correcciones que el visor ya traía.
+- **Pendiente** (fallas vistas que necesitan más trabajo):
+  - **Falta el accesorio:** bosu en lagartija, plancha y sentadilla sobre bosu; banco o pared en lagartija inclinada; silla en sentadilla a la silla; pared en el lanzamiento a la pared; cuerda en saltar la cuerda; banda en los ejercicios con banda.
+  - **Pose:** la plancha lateral se ve como plancha normal; la bicicleta reclinada es igual a la estática; en hiperextensiones la cabeza baja casi al piso.
+- Archivos: `static/js/visor3d.js` (estación de dominadas) y `scripts/anatomia/gifs_visor.js` (escenario con equipo de mano).
+
+**Programa con menos texto:**
+- **Revisión profesional** (programa y dieta): arriba solo lo que hay que corregir o revisar. Las reglas que se cumplen quedan plegadas en «Ver las reglas que se cumplen» y la explicación va detrás de «ⓘ».
+- **Volumen semanal por músculo:** cada músculo ocupa dos líneas en vez de tres («Pecho 12 · 2×/sem» con su barra). El detalle sale al pasar el cursor; la fórmula y las citas van detrás de «ⓘ».
+- **Rutina propuesta por la IA** y **Músculo protagonista:** una línea cada uno; el detalle va detrás de «ⓘ».
+- Pruebas:
+  - guías y revisión profesional: 23/0;
+  - Entrenar: 29/0;
+  - IA: 19/0.
+  - Esas tres pruebas usan ahora el programa indicado en FITAPP_BIN.
+
 ## 28 de diciembre de 2026: versión 2.246.0, piernas correctas en los ejercicios acostados en banco
 Primera corrección de técnica después del piloto en Blender.
 - **Antes:** en el press de banca, las aperturas y el press francés, los muslos bajaban 35° y las rodillas se doblaban 95°. Los pies quedaban metidos bajo el final del banco y las piernas parecían colgar.
