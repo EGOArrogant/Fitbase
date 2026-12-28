@@ -2,6 +2,39 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 27 de diciembre de 2026: versión 2.233.0, técnica 3D al nivel de las referencias (pies, cadera, ritmo y encuadre) y auditoría completa
+
+**Pedido del dueño:** analizar bien los modelos de FitCron y Kovo (pies, manos, cadera, movimientos suaves y realistas) para perfeccionar los nuestros. También: «verifica la posición de los pies, tiene los talones levantados en comparación con otros modelos».
+
+**Cómo se analizó:** se compararon cuadro por cuadro 12 animaciones de referencia de Kovo con las nuestras: press de banca, sentadilla, peso muerto, jalón, remo en polea, press de hombro, curl, zancada, hip thrust, talones, remo inclinado y elevación lateral. Las referencias se descargaron solo para estudiarlas en el área temporal; no se suben al repositorio ni se usan en la app. Se midió:
+- la postura en el inicio y en el punto final;
+- el perfil de velocidad (diferencia entre cuadros);
+- la altura del talón, de la punta del pie y de las manos en la figura 3D.
+
+**Qué se encontró:**
+1. **Pies:** la figura anatómica copiaba el ángulo del tobillo del maniquí antiguo, y sus articulaciones no están alineadas igual. Un ajuste de «equilibrio» además giraba el tobillo. Resultado: en el peso muerto el talón quedaba levantado unos 18°, en la sentadilla la punta subía unos 22° y, de pie, la planta quedaba de 4 a 10 cm bajo el piso.
+2. **Espalda:** de pie, toda la inclinación del tronco salía de la columna con la pelvis vertical, así que la espalda se veía redondeada en el peso muerto, el remo y la sentadilla. En las referencias la pelvis gira sobre la cadera y la espalda queda neutra.
+3. **Peso muerto:** la barra solo bajaba a 62 cm (sobre la rodilla). En la referencia arranca desde el piso.
+4. **Zancada:** la espinilla de atrás quedaba inclinada hacia arriba y el pie flotaba 23 cm.
+5. **Ritmo:** en las referencias cada fase dura unos 2.5 s, con una sola curva de velocidad en forma de campana y una pausa corta en cada extremo. Las nuestras subían en 0.8 s, como un golpe, y bajaban con dos o tres «jalones», porque cada tramo entre poses tenía su propia aceleración.
+6. **Encuadre:** la figura ocupaba menos de la mitad del cuadro. Los controles no dejaban acercar la cámara a menos de 2 m y la caja de encuadre era la de la pose de reposo.
+
+**Qué se corrigió:**
+- **Pies planos** (`static/js/figura_anatomica.js` y `scripts/anatomia/pagina.js`). Cada pie que pisa (de pie, sentado en el banco, hip thrust, crunch) queda con la planta horizontal, y el cuerpo se sube para que la planta toque el piso. De pie, el pie que queda más alto (el de atrás en la zancada) se apoya en la punta con el talón arriba. Medido: planta a 23.8° del tobillo a los dedos en todas las poses, igual que en la pose de reposo, y altura mínima de la figura en 0.
+- **Bisagra de cadera** (`movimiento()` en `static/js/visor3d.js`). En las poses de pie, el 70 % de la inclinación del tronco la gira la pelvis y la columna conserva el 30 %. El ángulo del tronco y de los muslos no cambia, pero la espalda queda neutra.
+- **Peso muerto desde el piso.** Pose calculada con las medidas de la figura (muslo 48 cm, espinilla 45 cm, brazo 56 cm): las manos bajan a 24 cm y los discos apoyan en el piso.
+- **Zancada:** la rodilla de atrás queda a unos 10 cm del piso y el pie de atrás en la punta.
+- **Ritmo:** los ejercicios de fuerza van 1.5 veces más pausados (ciclos de 5 a 6 s). Los balísticos (swing, clean, slam, wall ball, burpee) y los cíclicos (caminar, cuerda, elíptica) conservan su ritmo. Cada fase es una sola curva de velocidad en forma de campana; las poses intermedias solo marcan el camino.
+- **Encuadre de las animaciones** (`scripts/anatomia/gifs_visor.js`). Se proyectan las esquinas de cada pieza y la forma real de la figura en cada pose, y la cámara se acerca hasta que el conjunto ocupa el 84 % del cuadro. Se quitaron el límite de 2 m y la inercia de la cámara entre cuadros, y la duración máxima sube a 9 s para no cortar los ciclos.
+- **Excepción:** en las poses donde el tobillo es el movimiento (elevación de talones de pie, sentado y en Smith, puntas, estiramiento de pantorrilla, saltar la cuerda) y en las cíclicas (caminar, bicicleta, elíptica, remo, escaladora), se respeta el ángulo del tobillo. La prueba de estudio lo detectó: la miniatura de la elevación de talones sentado pesaba menos de 3 KB porque casi no se movía.
+- Se generaron de nuevo las ilustraciones, la vista anatómica, las miniaturas, los videos y las 151 animaciones.
+
+- **Peso:** las miniaturas animadas pasan a 10 cuadros por segundo y q 55. El material de las animaciones queda en 13.3 MB, bajo el límite de 15 MB.
+
+**Pruebas:** máquinas 3D 912/0, ilustraciones 56/0, estudio 32/0, navegación 464/0, entrenar 21/0 y diagnóstico 30/0.
+
+**Auditoría completa** (`qa/auditoria_completa.js`, sobre la 2.232.0): **0 hallazgos**. Se revisaron 840 páginas en tres perfiles (cliente, profesional y público), computadora y celular, temas claro y oscuro, 1,491 apartados con contenido y 341 enlaces sin problema.
+
 ## 27 de diciembre de 2026: versión 2.232.0, tres poses corregidas y sus equipos: pantorrilla sentado, banco de hiperextensión y banco olímpico inclinado
 
 **Qué se encontró:** tres ejercicios tenían en el visor 3D una pose que no correspondía a su máquina:
