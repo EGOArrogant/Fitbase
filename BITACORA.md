@@ -2,6 +2,67 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 28 de diciembre de 2026: versión 2.241.0, Ejercicios en galería de GIF, «Mi plan» con menos texto y recorrido por módulo
+Pedidos del dueño:
+- «que no se vean tan amontonados», con el orden de fitcron.com/exercises y GIF como los de las páginas de referencia;
+- menos texto y mejor equilibrio en toda la página;
+- recetas sugeridas más visuales, con un color por tiempo de comida;
+- un recorrido breve para las personas nuevas.
+
+**Ejercicios: galería de GIF propios.**
+- **Animaciones con fondo claro:** el generador (`scripts/anatomia/gifs_visor.js`) graba ahora por omisión con fondo blanco cálido, la figura gris y el músculo trabajado en rojo, como las referencias de Kovo y FitCron. Con `FONDO=negro` se graba el estilo estudio anterior.
+  - El visor acepta `fondo=claro` solo en modo de captura y usa una paleta propia (gris #cfd1d6 y rojo #e2311d).
+  - Se rehicieron las 156 animaciones con nuestro modelo y nuestras máquinas. No se copió ningún archivo de otras páginas.
+- **Galería al estilo de catálogo:**
+  - tarjetas iguales: 8 por fila en computadora grande y 4 en el celular;
+  - en cada tarjeta, una franja de color por dificultad, el grupo muscular arriba, la animación cuadrada sobre fondo claro y solo el nombre abajo;
+  - el equipo y los músculos secundarios siguen en la ficha de cada ejercicio;
+  - se muestran 48 al entrar y un botón para ver todos.
+- **Dificultad nueva**, calculada con los atributos del catálogo. Se filtra con botones y se conserva al cambiar de grupo.
+  - Avanzado: técnica compleja (9 ejercicios).
+  - Principiante: máquinas guiadas y aislamientos sin equilibrio, impacto ni carga sobre la columna (94).
+  - Intermedio: el resto (53).
+- **Menos renglones de botones:** dificultad y estilo de animación van en una sola fila. En el celular, el botón de filtros queda junto al buscador.
+
+**«Mi plan» con menos texto y filas parejas:**
+- Tus metas del día: 4 tarjetas con ícono de color, el dato grande y una línea.
+- Ajuste semanal automático en una sola línea.
+- Reparto y hábitos: 4 datos en fila con ícono; las citas van detrás de «ⓘ».
+- Dieta SMAE a todo lo ancho; la explicación del semáforo va detrás de «ⓘ».
+- **Recetas para tu reparto:** cada tiempo de comida con su color (desayuno ámbar, comida verde, colación rosa, posentreno naranja y cena índigo). Cada receta lleva:
+  - el dibujo de su tiempo;
+  - las kcal en grande y los minutos;
+  - la barra de proteína, carbohidratos y grasa.
+- El dibujo de las recetas se volvió una pieza compartida (`_receta_dibujo.html`), que usan Recetas y Mi plan.
+
+**Decisiones del dueño sobre los GIF (28 de diciembre):**
+- El dueño pidió copiar los GIF de FitCron con nuestra marca de agua. **No se hizo:** son obra de otros y ponerles nuestra marca los presentaría como propios. Eso expone a FitBase a reclamos y a que retiren la app.
+- También decidió **no comprar licencias** y crear los nuestros parecidos. Eso sí es legal: se usan nuestro modelo, nuestras máquinas y nuestro render, con detalles propios (paleta, ángulos y marca de agua «FitBase»).
+- El dueño considera que la técnica del modelo 3D del navegador no alcanza el nivel de Gymvisual.
+- **Referencia visual:** el catálogo de FitCron (752 ejercicios) se estudia solo con capturas en el área temporal, para ver ángulos, posturas inicial y final y músculos marcados, y como lista de ejercicios por agregar (los nombres no tienen dueño). La página de Gymvisual bloquea las visitas automáticas (403).
+
+**Piloto de render profesional en Blender (en curso):**
+- Se instaló Blender 5.3.1 como módulo de Python (`bpy`) en el área temporal.
+- **Camino:**
+  1. Cada cuadro sale del visor real de FitBase: la figura ya posada y la máquina, exportadas a GLB.
+  2. Blender lo renderiza con Cycles: luz de estudio de tres áreas, fondo blanco, sombra suave en el piso, oclusión ambiental en los surcos musculares y el rojo del músculo menos plano.
+  3. Se compone sobre blanco con la marca de agua «FitBase» y se codifica en mp4 y webp.
+- **Primera prueba (sentadilla):** la anatomía se marca y las sombras son suaves, al nivel de un render profesional; cerca de 11 s por cuadro de 480 px.
+- **Siguiente:** piloto de 3 ejercicios completos para que el dueño compare. Si lo aprueba, se rehacen los 156 y se amplía el catálogo.
+
+**Recorrido breve por módulo (nuevo, sin JavaScript):**
+- La primera vez que alguien entra a Hoy, Entrenar, Comer, Progreso, Yo o al modo profesional, arriba aparece una franja de 3 pasos con íconos y el color del módulo: qué es, qué puedes hacer y cómo se usa.
+- «Entendido» lo guarda en el perfil (`intro_vistos`) y regresa a la misma página.
+- El botón «?», junto a la ubicación, lo vuelve a mostrar.
+- También ofrece la guía completa.
+- Archivos: `servidor_go/intro.go`, la ruta `POST /intro-visto` y `base.html`.
+
+**Pruebas:**
+- estudio 38/0 (6 revisiones nuevas de la galería), ilustraciones 56/0, recorrido por módulo 16/0 (prueba nueva `qa/prueba_intro.js`);
+- Comer 23/0, Hoy 58/0, recetas 231/0, Entrenar 21/0, navegación 464/0 y máquinas 3D 1022/0;
+- diagnóstico 30 pruebas, 0 fallas y 2 avisos;
+- material de animaciones: 14.3 MB, bajo el límite de 15 MB.
+
 ## 28 de diciembre de 2026: versión 2.240.0, Comer y Hoy como en el rediseño aprobado
 Primer paso para aplicar el rediseño aprobado en toda la app (ver la comparación más abajo). No se quitó ninguna función.
 
