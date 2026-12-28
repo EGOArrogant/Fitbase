@@ -2,6 +2,41 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 28 de diciembre de 2026: versión 2.239.0, subida a escalón, remo a una mano, goblet, sumo, hip thrust y pies que no se deslizan
+
+Con el mismo método de medición se encontraron cinco poses que no correspondían a su ejercicio y se corrigieron:
+- **Subida a escalón:** usaba la pose de la zancada, sin escalón. Ahora el pie izquierdo queda fijo sobre un cajón de 45 cm (`pieY`). Desde el pie derecho en el piso, la pierna de adelante empuja hasta quedar de pie sobre el cajón y la rodilla derecha sube al frente. El visor, la figura y el generador de ilustraciones aceptan un pie de adelante sobre una altura.
+- **Remo con mancuerna a una mano:** usaba el remo con barra a dos brazos. Ahora la rodilla y la mano izquierdas apoyan sobre el banco (a 0.44 y 0.43 m), con el tronco paralelo al piso. El codo derecho sube junto al cuerpo hasta llevar la mancuerna a la cadera, con una sola mancuerna en la mano derecha (accesorio nuevo `mancuerna_der`).
+- **Sentadilla goblet (mancuerna y kettlebell):** heredaba los codos altos de la sentadilla frontal y la pesa quedaba a la altura de la cara. Ahora va al centro, pegada al pecho, con los codos abajo.
+- **Peso muerto sumo:** usaba la pose del convencional. Ahora la postura es abierta con las puntas afuera, el tronco más erguido y las manos por dentro de las rodillas. La barra arranca desde el piso (23 cm) y los pies quedan fijos (0.46 m de apertura arriba y abajo).
+- **Hip thrust (barra y Smith):** la barra flotaba 32 cm sobre la cadera, encima del abdomen. Ahora las manos la sostienen sobre el pliegue de la cadera.
+
+**Mejoras del motor:**
+- **Giro del muslo:** la figura y el generador de ilustraciones aceptan el giro del muslo (`hip[2]`). En la sentadilla (−10°) y el peso muerto (−9°), el muslo gira un poco hacia afuera al bajar. Antes el tobillo se cerraba 7 cm porque la espinilla se inclinaba hacia dentro; ahora el pie no se mueve y la rodilla queda sobre el tobillo.
+- **Pies centrados:** en las poses de pie, la figura se centra para que sus pies apoyados queden donde el maniquí tiene los suyos. Ninguna diferencia entre las articulaciones de la figura y las del maniquí puede deslizar los pies; medido: z = 0 en todo el recorrido.
+- Se rehízo el material de todos los ejercicios con esas poses.
+
+**Contenido:**
+- **20 desayunos nuevos** (lote 2.239.0, `scripts/recetas/recetas_aq.py`), en la categoría con menos recetas: shakshuka, tacos de tofu revuelto, sincronizada integral, tortilla española ligera, pan francés integral, tazones de yogur y de requesón, burrito de huevo, muffins de huevo, licuado, huevos a la mexicana, sope horneado, quesadillas integrales, huevo pochado y tostadas. Van de 266 a 429 kcal. Los macros y las etiquetas los calcula el constructor con los valores de la base. El constructor detectó y obligó a corregir cinco problemas antes de guardar: dos etiquetas de proteína que no llegaban al mínimo, un nombre repetido y dos ingredientes con valores distintos a la base. Ya son **1,090 recetas**.
+- **10 artículos de Suplementos** (bloque 48, `data/articulos_inv47.py`):
+  - preentrenos de varios ingredientes (Harty 2018);
+  - azafrán y ánimo (Marx 2019);
+  - vitamina D y testosterona (Lerchbaum 2017);
+  - CBD en el deporte (McCartney 2020);
+  - colágeno con vitamina C (Shaw 2017);
+  - zinc y testosterona (Te 2023);
+  - momento de la creatina (Ribeiro 2021);
+  - magnesio para los calambres (Garrison 2020);
+  - CLA con ejercicio (Liang 2023);
+  - arginina (Viribay 2020).
+  Se descartaron un estudio ya citado y uno que solo describía creencias. Las 10 citas se comprobaron en PubMed, sin avisos. Ya son **734 artículos**.
+
+**Pruebas:**
+- recetas 231/0, artículos 63/0, máquinas 3D 1022/0, estudio 32/0, ilustraciones 56/0, navegación 464/0 y Entrenar 21/0;
+- diagnóstico 30 pruebas, 0 fallas y 2 avisos;
+- material de animaciones dentro del límite de 15 MB;
+- **auditoría completa: 0 hallazgos** en 420 páginas (cliente, profesional y público), en computadora y celular, en tema claro y oscuro, con 344 enlaces revisados sin problemas. La anterior fue sobre la 2.232.
+
 ## 28 de diciembre de 2026: versión 2.238.0, lagartijas con las manos fijas, zancada estática y sentadilla búlgara con banco
 
 Se midieron con el mismo método (posición de manos, codos, cadera, rodillas y tobillos al inicio, a la mitad y al final):
