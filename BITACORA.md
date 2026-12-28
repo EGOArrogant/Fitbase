@@ -2,6 +2,14 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 28 de diciembre de 2026: versión 2.246.0, piernas correctas en los ejercicios acostados en banco
+Primera corrección de técnica después del piloto en Blender.
+- **Antes:** en el press de banca, las aperturas y el press francés, los muslos bajaban 35° y las rodillas se doblaban 95°. Los pies quedaban metidos bajo el final del banco y las piernas parecían colgar.
+- **Ahora:** los muslos van casi horizontales y abiertos a los lados (cadera −20° y 24° de apertura), con la rodilla a 72°. La espinilla baja casi vertical y los pies quedan **apoyados en el piso a los lados del banco**, como se enseña para tener base firme. Las medidas de la figura son muslo 48 cm y espinilla 45 cm, con la cadera a 60 cm del piso.
+- **Se regrabaron 6 animaciones:** press de banca (barra, mancuernas, cerrado y en máquina Smith), aperturas con mancuernas y press francés con barra.
+- El material de animaciones queda en 13.66 MB (límite: 15 MB).
+- Archivo: `static/js/visor3d.js` (press_banca, aperturas y press_francés).
+
 ## 28 de diciembre de 2026: versión 2.245.0, artículos con menos texto, y resultado del piloto de animaciones en Blender
 **Artículos:**
 - La lista mostraba los 527 artículos con su resumen completo: una página de más de 52 mil píxeles de alto, con 188 párrafos largos. Era la página con más texto de la app según una medición de todas las rutas: palabras, párrafos largos y altura.
