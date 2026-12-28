@@ -2,6 +2,22 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 28 de diciembre de 2026: versión 2.237.0, bancos dentro de la Smith, press inclinado en Smith y patada de glúteo en máquina
+
+**Banco en la máquina Smith (error que ya existía).** En el press de banca en Smith y en el press inclinado en Smith la figura quedaba en el aire: la escena de la máquina oculta el banco genérico de la pose y la Smith no traía uno propio. Ahora, si la figura va acostada o reclinada (cadera por debajo de 0.8 m), la Smith pone el banco según el ángulo del tronco:
+- banco plano de 1200 × 300 mm a 450 mm;
+- o banco inclinado a 35°, con respaldo y asiento.
+
+**Press inclinado en Smith.** Usaba la pose del press plano. Ahora tiene su propia variante del press inclinado. Como la barra de la Smith solo sube y baja en vertical, arriba las manos quedan sobre el mismo punto donde la barra toca la parte alta del pecho (hombro a 103°, medido).
+
+**Patada de glúteo en máquina (ejercicio y equipo nuevos):**
+- **Pose asimétrica:** tronco a 45° con los antebrazos horizontales sobre el cojín y la pierna izquierda de apoyo casi recta. La derecha empieza con la rodilla al frente y empuja hacia atrás y arriba hasta extender la cadera, sin arquear la espalda baja.
+- **Equipo:** base de 1730 mm, cojín para los antebrazos con agarraderas, plataforma para el pie de apoyo y una palanca con plataforma para el pie y disco, que sigue el tobillo de la pierna que trabaja. Medidas de Titan Fitness Plate-Loaded Kickback (1727 × 991 × 1689 mm) y Precor Glutebuilder Pendulum Kickback (1730 × 1520 × 1400 mm).
+- Ya son **46 equipos con modelo 3D**.
+- Se rehízo el material de la patada de glúteo y de los dos press en Smith.
+
+**Pruebas:** máquinas 3D 1022/0 (46 equipos), estudio 32/0, ilustraciones 56/0, navegación 464/0, entrenar 21/0 y diagnóstico 30/0.
+
 ## 28 de diciembre de 2026: versión 2.236.0, lote 3 de máquinas: sentadilla péndulo, belt squat, crunch en máquina y press declinado
 
 **Ejercicios nuevos** (`data/ejercicios.py` y `data/animaciones.py`), cada uno con su pose, imágenes, videos y animación:
