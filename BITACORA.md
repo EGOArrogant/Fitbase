@@ -2,6 +2,59 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 28 de diciembre de 2026: versión 2.243.0, Entrenar, Progreso, Yo, Clientes y Administración como en el rediseño aprobado
+Se siguen aplicando, pantalla por pantalla, el rediseño aprobado (prototipo «FitBase rediseño») y la regla de menos texto y filas parejas. No se quitó ninguna función.
+
+**Entrenar · Sesión de hoy:**
+- Arriba, en dos tarjetas:
+  - el modelo anatómico con los músculos de la sesión, su resumen («Pecho, espalda, hombro, bíceps y tríceps») y la duración estimada;
+  - la lista de ejercicios con palomitas redondas (meta, carga sugerida y series hechas), un anillo «N de M ejercicios» y el botón «Empezar» o «Continuar sesión», que lleva al primer ejercicio pendiente. Al terminar todo, el botón lleva a recuperación.
+- **Esta semana:** barras con las series de cada día.
+- **Menos texto:**
+  - el calentamiento y la técnica de cada ejercicio, y la explicación de RIR, e1RM y tempo, van detrás de «ⓘ»;
+  - el cambio de fecha y día queda plegado en «Cambiar día».
+- Archivos: `servidor_go/sesion_resumen.go`, `entrenamiento.go` y `sesion.html`.
+
+**Progreso, en filas parejas:**
+- Encabezado corto, con los dos PDF como botones.
+- Peso a todo lo ancho, con **selector de periodo** (1 semana, 1 mes, 6 semanas o 90 días) y la fórmula detrás de «ⓘ».
+- **Cuatro tarjetas iguales:**
+  - cintura, cadera y brazo con su cambio desde la primera medida (de las mediciones; la cintura también del registro diario);
+  - retos con anillo de completados y logros.
+  - Sin datos, cada tarjeta invita a medir o a ver retos; no se inventa nada.
+- Fuerza a todo lo ancho: 6 ejercicios a la vista y «Ver los N ejercicios».
+- Tonelaje y la gráfica de fuerza en dos tarjetas del mismo tamaño. Así desaparece la columna alta junto a una tarjeta corta.
+- Etiquetas de los días en fichas, con su explicación detrás de «ⓘ».
+- Archivos: `servidor_go/progreso_tarjetas.go`, `progreso.go` y `progreso.html`.
+
+**Yo:**
+- Tarjeta de perfil en una fila: avatar, «nivel · objetivo», lo que falta (con enlace) y un anillo «Perfil completo al X %».
+  - El porcentaje sale de 8 partes: datos básicos, objetivo, nivel, días, salud, medidas, alimentación y equipo.
+- **Tus datos:** filas con ícono de color, el valor actual (objetivo, nivel, días por semana, alimentación, sexo del modelo y sondeo) y una flecha para cambiarlo.
+- Archivos: `servidor_go/yo_resumen.go`, `navegacion.go` y `yo.html`.
+
+**Clientes (modo profesional):**
+- Tres indicadores arriba: clientes, por atender y en línea ahora.
+- **Prioridad de hoy:** hasta 5 clientes que necesitan atención. Cada uno muestra el motivo (alerta de salud, días sin registrar o aviso del plan) con un punto rojo o ámbar, la barra de adherencia y un botón «Escribir» que abre directamente el formulario para escribirle.
+- Los filtros, la búsqueda y las fichas de siempre quedan debajo, sin cambios.
+- Archivos: `servidor_go/coach_prioridad.go`, `coach_panel.go`, `coach.html` y `coach_cliente.html`.
+
+**Administración:**
+- Encabezado corto («Todo desbloqueado · versión X»), con la explicación detrás de «ⓘ».
+- **Estado en tres tarjetas:**
+  - el último diagnóstico con semáforo (verde, ámbar o rojo, y aviso si es de otra versión);
+  - los pendientes (transferencias, ARCO, comentarios, errores y datos legales), cada uno con enlace;
+  - la versión instalada, que lleva a Actualizaciones.
+- Las 11 herramientas pasan de una fila de botones a un **mosaico con ícono**.
+- Los 7 indicadores van en una sola fila.
+- Se corrigió el ícono del encabezado de Administración: salía un cuadro blanco.
+- Archivos: `servidor_go/admin_resumen.go`, `admin.go`, `navegacion.go` y `admin.html`.
+
+**Pruebas:**
+- Clientes y Administración: prueba nueva `qa/prueba_clientes_admin.js` con 15 revisiones. Revisa indicadores, prioridad con motivo, que «Escribir» llegue al formulario, estado, que las 11 herramientas abran, indicadores en una fila, ícono del encabezado y el celular sin desplazamiento.
+- Entrenar: 8 revisiones nuevas. Una fila por ejercicio; cada fila lleva a su ejercicio; barras de 7 días. Al completar las series del primer ejercicio, se marca su palomita, el anillo dice «1 de N» y «Continuar» salta al siguiente.
+- Progreso: prueba nueva `qa/prueba_progreso.js` con 14 revisiones, sin datos y con datos. Revisa periodo, medidas con su cambio (−3.5 cm y +1.0 cm), retos 1 de 1, fuerza plegable, tarjetas de la misma altura por fila y el celular sin desplazamiento.
+
 ## 28 de diciembre de 2026: versión 2.242.0, FitBase compacto, sin Python y con instalador .exe
 Pedido del dueño: entregar FitBase de forma compacta y limpia, con versiones sin tanto peso ni tantos archivos, sin lo que ya no depende de Python, sin la basura de versiones anteriores, y con un `.exe`.
 
