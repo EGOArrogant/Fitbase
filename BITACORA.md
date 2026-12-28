@@ -2,6 +2,29 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 28 de diciembre de 2026: versión 2.234.0, brazos medidos contra las referencias y 7 artículos de recuperación y sueño
+
+**Técnica 3D (con el método de la 2.233.0).** Medimos en la figura la posición del hombro, el codo, la muñeca y los nudillos al inicio y en el punto final, y la comparamos con las referencias:
+- **Curl con barra (y en polea):** la barra terminaba 8 cm por encima del hombro, a la altura de la barbilla. Ahora llega a la altura del hombro, con los codos junto al cuerpo.
+- **Elevación lateral (y en polea):** las manos subían 9 cm por encima del hombro. Ahora llegan justo a la altura del hombro.
+- **Press de hombro con mancuernas, barra o kettlebell:** al inicio la muñeca quedaba 17 cm por dentro del codo y, arriba, los brazos en «V». Ahora el antebrazo queda vertical abajo, con los codos un poco bajo el hombro, y arriba los brazos casi verticales, con las mancuernas juntas sobre la cabeza.
+- **Jalón al pecho (abierto, cerrado y con banda):** la barra se quedaba 23 cm sobre el hombro, a la altura de los ojos. Ahora baja a la barbilla y la parte alta del pecho, con los antebrazos verticales y los codos abajo y atrás. Más abajo el antebrazo tendría que inclinarse, por el largo del brazo de la figura.
+- **Ya estaban correctos:** la prensa (rodilla de 85° a 6°), la extensión de pierna (de 92° a 5°) y el hip thrust. El pie de atrás al inicio de la zancada se apoya en la punta, como en una postura abierta real.
+- Se rehízo el material de los 15 ejercicios afectados.
+
+**Artículos (bloque 47, Recuperación y sueño, la categoría con menos artículos).** Son 7 artículos nuevos y la app llega a 719:
+- pesas y sueño (Kovacevic 2018);
+- botas de compresión neumática (Overmayer 2018);
+- cafeína y sueño según la dosis y la hora (Gardiner 2025);
+- siestas en adultos mayores (Souabni 2022);
+- horario regular para dormir (Chaput 2020);
+- intervenciones de sueño en deportistas (Bonnar 2018);
+- crioterapia de cuerpo entero (Rose 2017).
+
+Se descartaron 13 estudios ya citados y 9 temas que repetían un artículo existente. Las 7 citas se comprobaron en PubMed con `scripts/articulos/revisar_articulos.py`, sin avisos.
+
+**Pruebas:** artículos 62/0, estudio 32/0, ilustraciones 56/0, máquinas 3D 912/0, navegación 464/0, entrenar 21/0 y diagnóstico 30/0.
+
 ## 27 de diciembre de 2026: versión 2.233.0, técnica 3D al nivel de las referencias (pies, cadera, ritmo y encuadre) y auditoría completa
 
 **Pedido del dueño:** analizar bien los modelos de FitCron y Kovo (pies, manos, cadera, movimientos suaves y realistas) para perfeccionar los nuestros. También: «verifica la posición de los pies, tiene los talones levantados en comparación con otros modelos».
