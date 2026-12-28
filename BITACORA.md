@@ -2,6 +2,114 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 28 de diciembre de 2026: versión 2.248.0, recetas con filtros combinados y pre-entreno, 26 recetas para entrenar, flecha «Atrás», primeros pasos guiados y técnica medida
+**Pedido del dueño:**
+- Las animaciones deben verse como las presenta Gymvisual, con FitCron como referencia visual porque Gymvisual bloquea el acceso: figura con volumen, pero sin acabado de render.
+- Por encima del modelo anatómico, la técnica debe ser correcta en todos los ejercicios. Lo que más pesa es dónde quedan los pies y las manos, y que el recorrido sea natural, como el de una persona con buena técnica.
+
+**Revisión de técnica medida** (`qa/tecnica_animaciones.js`, herramienta nueva):
+- **Qué mide:** cada animación en 24 instantes del ciclo, en el visor real. Registra manos, codos, hombros, cabeza, pecho, pelvis, caderas, rodillas y tobillos.
+- **Criterios por movimiento:**
+  - por dónde viaja la barra respecto al medio del pie;
+  - profundidad de la sentadilla;
+  - ángulo del tronco;
+  - codos fijos en el curl;
+  - recorrido recto en los press y la barra libre de la cara;
+  - agarre;
+  - en el jalón, la barra al pecho y por delante de la cara;
+  - rodilla de atrás en la zancada;
+  - cuerpo recto en la lagartija y la plancha;
+  - extensión de cadera en el hip thrust.
+- **Criterios generales:** ninguna parte del cuerpo atraviesa el piso, y simetría de los brazos.
+- **Resultados:** las medidas quedan en `qa/salida/tecnica/medidas.json` y el informe en `qa/salida/tecnica/informe.md`.
+- **Primera pasada:** 124 de 156 cumplen todo; 32 tienen fallas.
+
+**Corregido hasta ahora** (los 13 cumplen todos sus criterios):
+- **Peso muerto y peso muerto con kettlebell:**
+  - la barra bajaba 27 cm por delante del pie: las rodillas se doblaban 109° y se adelantaban;
+  - ahora las espinillas van casi verticales y la barra viaja pegada a las piernas, a no más de 10 cm del medio del pie en todo el recorrido;
+  - al bajar, la cadera va atrás primero; al subir, primero se extienden las rodillas con la espalda en el mismo ángulo.
+- **Peso muerto rumano:**
+  - el tronco se doblaba sin llevar la cadera atrás y la barra quedaba 50 cm por delante;
+  - ahora es una bisagra real: cadera atrás, rodillas suaves y brazos un poco atrás (dorsales activos), con la barra rozando los muslos hasta la rodilla.
+- **Peso muerto sumo:** espinillas casi verticales y barra pegada a las piernas al bajar y al subir.
+- **Press militar con mancuernas y press de hombro con kettlebell:**
+  - a media subida los codos se adelantaban y las manos pasaban 33 cm por delante de la cara;
+  - ahora suben en línea recta sobre el hombro (±6 cm) y terminan con los brazos extendidos sobre los hombros.
+- **Press militar con barra** (pose propia):
+  - usaba la pose de mancuernas, con las manos a 1.2 m;
+  - ahora el agarre va justo por fuera de los hombros (61 a 71 cm);
+  - la barra sale de la clavícula, pasa pegada a la cara y termina sobre los hombros;
+  - los ángulos se calcularon con una búsqueda numérica sobre el mismo esqueleto.
+- **Ejercicios en banco** (press de banca, cerrado, con mancuernas, en Smith, aperturas y press francés): en la 2.246.0 los pies quedaron 5 cm hundidos en el piso; ahora el tobillo queda a 9 cm, con la espinilla vertical y el pie plano.
+
+**Estilo de catálogo** (parámetros `fondo=blanco` y `exhibidor=0`; en el generador, `FONDO=blanco`):
+- fondo blanco puro;
+- solo la figura y el equipo que se usa, sin exhibidores de mancuernas, pesas rusas ni árbol de discos detrás;
+- el músculo trabajado en rojo y la marca FitBase.
+- Se envió al dueño un ejemplo de 6 ejercicios, y 3 en GIF, para su aprobación.
+
+**Pendiente** (fallas medidas):
+- **Alguna parte atraviesa el piso:** postura del niño y perro boca abajo (manos), gato-vaca, bird-dog, burpees, levantamiento turco, patada lateral, pelota de masaje, estiramiento de flexores de cadera, crunch en polea y respiración diafragmática.
+- **Detalles menores:** rodilla de atrás en la sentadilla búlgara y la barra arriba en el press inclinado en Smith.
+- Después de corregir, se regrabarán las 156 con el estilo aprobado.
+
+**Pedidos del dueño en esta versión (lista con 3 capturas) y cómo quedaron:**
+- **Agua sin recargar la página:** el vaso se suma al momento en Hoy, Nutrición e Hidratación; también los hábitos. Sale un aviso breve («Vaso registrado»). Mecanismo general: formularios con `data-sin-recarga` en `static/js/app.js`; si algo falla, se envía normal.
+- **Recetas:**
+  - **filtros combinables:** tiempo de comida + varias etiquetas a la vez (por ejemplo desayuno + alta proteína + económica). Antes «económica» y «alta proteína» estaban en la misma lista y solo se podía elegir una;
+  - **se aplican solos** al tocar una ficha o al escribir, sin botón «Filtrar», con una transición suave; la dirección se actualiza para poder compartirla;
+  - **categoría «Pre-entreno»:** recetas de 150–500 kcal con carbohidratos como fuente principal (≥ 25 g y ≥ 45 % de la energía) y poca grasa (≤ 12 g);
+  - al elegir Pre-entreno o Post-entreno aparece una **guía con cantidades según el peso del cliente**: antes, 0.5–1 g/kg de carbohidratos y unos 0.3 g/kg de proteína, de 1 a 3 h antes; después, 0.3–0.4 g/kg de proteína y 0.5–1 g/kg de carbohidratos en las 2 h siguientes, más agua;
+  - **etiquetas rediseñadas** con fondo de color sólido suave, borde y texto oscuro (o claro en tema oscuro), un color por etiqueta.
+- **26 recetas nuevas para entrenar** (lote 2.248.0, `scripts/recetas/recetas_ar.py` y `construir_ar.py`): 15 para antes y 11 para después.
+  - Criterios que se verifican solos (si una receta no cumple, no se guarda nada):
+    - antes: 180–450 kcal, carbohidratos ≥ 30 g y ≥ 55 % de la energía, proteína ≥ 8 g, grasa ≤ 10 g y fibra ≤ 7 g;
+    - después: proteína 25–45 g de fuentes completas, carbohidratos 40–95 g y al menos 1.2 veces la proteína, grasa ≤ 15 g.
+  - Base: lo que se resumió de los libros del dueño (colación de después de entrenar con hidratos rápidos y poca grasa, y unos 40 g de proteína por comida principal) y la postura de la ISSN sobre el momento de los nutrientes (Kerksick 2017).
+  - **No se encontró en el proyecto un documento aparte del dueño sobre pre y post entreno.** Si lo tiene, se puede volver a enviar para ajustar los criterios.
+  - Ejemplos: pan tostado con plátano, miel y yogur griego; licuado de plátano, dátil y whey; parfait de yogur griego, granola y mango; bowl de arroz, pollo y piña; picadillo de soya texturizada con arroz y elote (vegano).
+  - La app llega a **1,116 recetas**.
+- **Lista de compras del menú semanal, compacta:** sale de la dieta que el cliente tiene hoy (equivalentes por día × 7), con la cantidad aproximada por grupo y 2 a 4 ejemplos, más 5 compras extra recomendadas que respetan alergias y tipo de dieta. La lista por receta queda plegada (`servidor_go/compras_dieta.go`).
+- **Explicaciones de cada sección con más contraste:** texto más grande y más oscuro en el recorrido de cada sección, y un gris más legible en los textos de apoyo de toda la app (claro y oscuro).
+- **Flecha «Atrás» en todas las páginas** (menos en Hoy): regresa a la página anterior de FitBase; si se llegó desde fuera, va a la página principal de la sección.
+- **Primeros pasos guiados con bloqueo temporal:** la primera vez que hay que registrar algo, la pantalla se oscurece y queda iluminado solo lo que hay que tocar, con una explicación breve:
+  - en Hoy: «Registra tu primera comida» (paso 1 de 3) y después «Registra tu agua»;
+  - en Registrar: «Escríbelo aquí» (paso 2 de 3);
+  - en la sesión de entrenamiento: «Registra tu primera serie».
+  - «Entendido» cierra el aviso; «Saltar la guía» lo apaga para siempre. No se encima con la guía general de bienvenida (`servidor_go/primeros_pasos.go`).
+- **Orden y espacios vacíos en todas las secciones** (`qa/auditoria_espacios.js`, herramienta nueva): visita todas las páginas de cliente y profesional a 1440 px y busca huecos de 220 px o más junto a otra columna.
+  - Se pasó de 36 páginas con huecos a 14. La app reparte sola las tarjetas entre columnas cuando una queda mucho más alta, y la columna corta se queda fija al bajar.
+  - Las 14 que quedan se revisaron a ojo. Son huecos naturales del contenido: un día sin comidas en el diario, la lista de medidas de una sola categoría junto a la figura, y el formulario de calculadoras más alto que su resultado. No hay desorden.
+- **Ficha de ejercicio, pestañas nuevas:** se quitó «3D interactivo». La animación que había pasa a la pestaña «3D», y «Animación» queda reservada para los GIF nuevos, que se mostrarán cuando estén grabados.
+
+**Gymvisual, MoveKit y Exercise Animatic (consulta del dueño):**
+- **Gymvisual por medio de FitCron, gratis:** no se hace. Sus GIF tienen derechos de autor; la vía legal es comprar su licencia.
+- **Exercise Animatic:** solo 4 muestras gratis, sin una licencia clara para uso comercial. El catálogo de paga (1,650 a 2,000 videos) tiene licencia única que permite apps de paga, marca propia y no pide crédito; prohíbe que el usuario final descargue los archivos y el entrenamiento de IA. No publica el precio.
+- **MoveKit** (movekit.com):
+  - 711 ejercicios en su lista pública;
+  - paquete completo de 711 en oferta a 319 USD hasta el 30 de diciembre (precio normal 399); paquete de gimnasio de 484 por 263 USD;
+  - licencia: apps de paga, sin crédito, se puede editar y convertir; prohíbe que el usuario descargue los archivos originales y el entrenamiento de IA; una licencia por marca.
+  - **Comprar es legal y copiar no.** Se estudiaron sus 2 muestras gratuitas solo para la técnica (no se publican).
+- **Lo que se midió en las muestras de MoveKit:**
+  - aperturas: abre en unos 1.6 s, se queda 1 s en el estiramiento, cierra en 1.6 s y descansa 1 s arriba;
+  - dominadas: sube en unos 2.4 s, pausa breve arriba y baja en unos 2.8 s, con 1 s quieto al inicio y al final.
+  - Nuestro ritmo, con el factor general de 1.5, ya es parecido: dominada 1.9 s de subida y 2.5 s de bajada; aperturas 2.4 s de bajada. La diferencia grande está en la figura, no en el ritmo.
+
+**Figura realista nueva (en desarrollo, para la siguiente versión):**
+- Pedido del dueño: «logra algo igual de impresionante que MoveKit y después agrega cada ejercicio de su catálogo con la técnica y la animación nuestras».
+- Se encontró **MakeHuman**: malla humana, formas de cuerpo y esqueleto con pesos, todo con licencia **CC0** (uso comercial libre, sin crédito obligatorio).
+- `scripts/anatomia/figura_mh.py` (nuevo) arma un cuerpo masculino atlético con piel lisa y esqueleto de 163 huesos: 13,380 vértices, 1 MB. Ya se probó girando los brazos con su esqueleto.
+- **Falta:**
+  - más definición muscular;
+  - conectar sus huesos con las poses del visor;
+  - resaltar en rojo el músculo trabajado;
+  - corregir la técnica de cada ejercicio tomando MoveKit como referencia de manos, pies, torso, recorrido y ritmo, sin calcar sus cuadros;
+  - grabar de nuevo.
+- La grabación con el estilo de líneas se detuvo en 21 de 156 porque se va a rehacer con la figura nueva. Esas 21 no se publican.
+
+**Pruebas de esta versión:** ver HISTORIAL. `qa/prueba_recetas.js` usa ahora el programa indicado en FITAPP_BIN, y su revisión de la lista vegana lee el texto aunque la tarjeta esté fuera de la pantalla.
+
 ## 28 de diciembre de 2026: versión 2.247.0, revisión de las 156 animaciones, estación de dominadas y programa con menos texto
 **Revisión visual de las 156 animaciones:**
 - Se armaron 7 hojas con dos cuadros de cada animación (inicio y mitad del movimiento) para buscar fallas a simple vista.
