@@ -2,6 +2,28 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 28 de diciembre de 2026: versión 2.245.0, artículos con menos texto, y resultado del piloto de animaciones en Blender
+**Artículos:**
+- La lista mostraba los 527 artículos con su resumen completo: una página de más de 52 mil píxeles de alto, con 188 párrafos largos. Era la página con más texto de la app según una medición de todas las rutas: palabras, párrafos largos y altura.
+- Ahora muestra **24 a la vez** con el resumen en dos líneas. Un botón «Ver más artículos» agrega otros 24 y conserva la búsqueda, la categoría y el nivel de evidencia.
+- La página baja a unos 3,600 píxeles.
+- El encabezado se acorta a «527 artículos · con fuentes y en PDF».
+- Archivos: `articulos.go` y `articulos.html`.
+- Prueba: `qa/prueba_articulos.js` usa ahora el programa indicado en FITAPP_BIN y tiene una revisión nueva (24 a la vista y «Ver más»): 64/0.
+
+**Piloto de animaciones en Blender (3 ejercicios):**
+- Qué se hizo: cada cuadro de la animación del visor (figura con su pose y la máquina) se exporta a Blender y se renderiza con luz de estudio de tres lámparas, sombra suave en el piso, oclusión ambiental entre músculos y fondo blanco. Lleva la marca «FitBase» abajo a la derecha. Todo es material propio: no se usa ninguna imagen ni modelo de terceros.
+- **Cabeza clara, corregida.** Los huesos, los tendones y la cabeza del modelo comparten un material blanco que en el estudio claro se veía como una mancha. Ahora pasan a un gris oscuro (0.16), parejo con el cuerpo.
+- Resultado: sentadilla con barra, press de banca y jalón al pecho, a 480 px; de 40 a 80 KB cada uno en mp4 o webp. Se le enviaron al dueño junto con una lámina comparativa (actual contra nuevo).
+- **Evaluación honesta:**
+  - El render mejora la luz, las sombras y el volumen.
+  - La **técnica (las poses) es la misma del visor**, y es lo que el dueño criticó. Ejemplo: en el press de banca las piernas cuelgan al final del banco en vez de apoyar los pies a los lados.
+  - Para llegar al nivel de Gymvisual hay que corregir primero las poses, ejercicio por ejercicio (con capturas de FitCron solo como referencia visual), y después renderizar.
+- **Costo de rehacer los 156:**
+  - unos 7 a 8 minutos por ejercicio con 4 núcleos, es decir, unas 20 horas de cómputo;
+  - en tandas, sin pasar de 15 MB en total.
+- **Siguiente paso:** espera la opinión del dueño sobre el estilo. Mientras tanto se corrigen las poses con más fallas.
+
 ## 28 de diciembre de 2026: versión 2.244.0, tablero del gimnasio, último respaldo y «Cerrar FitBase»
 Con esta versión quedan aplicadas las 8 pantallas del rediseño aprobado.
 
