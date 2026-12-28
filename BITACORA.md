@@ -2,6 +2,83 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 28 de diciembre de 2026: versión 2.240.0, Comer y Hoy como en el rediseño aprobado
+Primer paso para aplicar el rediseño aprobado en toda la app (ver la comparación más abajo). No se quitó ninguna función.
+
+**Comer (Mi plan):** arriba de lo que ya tenía la página va la pantalla Comer del prototipo, con los datos reales del día:
+- **Hoy:**
+  - plato ilustrado y anillo grande con las kcal del día y la meta;
+  - «Te faltan…» o «Pasaste tu meta»;
+  - barras de proteína, carbohidratos y grasas consumidos contra su meta.
+- **Comidas:** los tiempos del plan (3, 4 o 5 comidas) y cualquier otro que ya tenga algo registrado.
+  - Con algo registrado: qué comiste y sus kcal.
+  - Sin registrar: una receta sugerida para tu reparto y el botón **«Registrar»**, que abre Registrar comida con ese tiempo ya elegido (nuevo parámetro `?tiempo=`).
+- **Agua:** los vasos de tu meta (con el tamaño de vaso que elegiste), los tomados en azul, **«+1 vaso»** sin salir de la página y un enlace a las demás opciones de agua.
+
+**Hoy:** debajo del modelo y los anillos van las cuatro tarjetas del prototipo, en lugar de las listas de texto «Comidas de hoy» y «Pendientes»:
+- **Agua:** vasos y «+1 vaso», que regresa a Hoy.
+- **Comer:** plato, kcal y lo que falta, las tres barras de macros y los tiempos del día como fichas (verdes los registrados), con «Registrar comida».
+- **Peso:** el último peso, el cambio en las últimas 6 semanas y su línea. Si no has registrado hoy, el botón «Registrar peso».
+- **Sueño:** lo dormido anoche y las barras de los últimos 7 días. Si falta, el último registro y «Registrar sueño».
+- Cada tarjeta muestra una palomita cuando lo del día ya está hecho.
+- Siguen abajo «Entrenamiento de hoy» y, si lo hay, el mensaje del entrenador con «Responder».
+
+**Archivos:**
+- `servidor_go/comer_hoy.go` y `servidor_go/hoy_tarjetas.go` (nuevos);
+- `nutricion.go`, `diario.go` y `hoy.go`;
+- plantillas `nutricion.html` y `dashboard.html`;
+- estilos en `escritorio.css`, en claro y oscuro, respetando «reducir movimiento» y sin imprimirse.
+
+**Pruebas:**
+- Comer: 6 revisiones nuevas (plato, anillo y macros; suma de kcal; comidas con sus kcal; «Registrar» con su tiempo; vasos; «+1 vaso»).
+- Hoy: se actualizó a las cuatro tarjetas y revisa que «+1 vaso» regrese a Hoy.
+- Resultados: Comer 23/0, Hoy 58/0, navegación 464/0, Entrenar 21/0, recetas 231/0 y diagnóstico 30 pruebas, 0 fallas y 2 avisos.
+
+## 28 de diciembre de 2026: comparación del rediseño aprobado con la app y nuevos pedidos del dueño
+**Rediseño aprobado (prototipo «FitBase rediseño», 2.96.0):** el dueño aclaró que el rediseño era para toda la app. Se compararon las 8 pantallas del prototipo con la app real (cuenta demo, computadora, tema claro).
+
+**Sí se aplicó en toda la app:**
+- barra lateral translúcida con cada sección en su color;
+- encabezados, transiciones y entrada de tarjetas;
+- inicio con el modelo anatómico, los cuatro anillos y el «% de tu día».
+
+**Lo que falta, pantalla por pantalla:**
+
+| Pantalla | Qué trae el prototipo y la app no tiene |
+|---|---|
+| Hoy | Debajo del modelo: tarjetas de agua (8 vasos y «+1 vaso»), comida (plato, kcal y macros), peso (línea de 6 semanas) y sueño (barras de 7 días). Hoy se ven listas de texto con «pendiente». |
+| Entrenar | El modelo con los músculos de la sesión, la lista de ejercicios con palomitas redondas y un anillo «3 de 5 ejercicios», «Continuar sesión» y las barras de la semana. Hoy la sesión es de tarjetas con mucho texto. |
+| Comer | Plato ilustrado, anillo grande de kcal, barras de proteína, carbohidratos y grasas, comidas del día con «Registrar» y vasos de agua. Hoy abre con números del plan y la dieta SMAE. |
+| Progreso | Selector de periodo (1 semana, 1 mes, 6 semanas o todo), tarjetas de cintura, cadera y brazo con su cambio, y retos con anillo y nivel. Hoy: indicadores y gráfica de peso. |
+| Yo | Tarjeta de perfil con «perfil completo al 80 %» en anillo y filas con ícono de color y el valor actual (objetivo, nivel, sondeo, alergias y sexo del modelo). Hoy: mosaico de botones sin valores. |
+| Clientes | Tres indicadores (clientes, por atender y activos hoy) y la lista «Prioridad de hoy», con punto de prioridad, motivo, barra de adherencia y botón «Escribir». Hoy: panel grande de filtros y tarjetas extensas. |
+| Gimnasio | Indicadores del mes (ingresos, socios vigentes, entradas de hoy, vencen esta semana) y gráfica de ingresos contra gastos de 6 meses. |
+| Administración | Tarjeta de estado: versión instalada, «al día», diagnóstico 30 de 30, último respaldo, usuarios nuevos y avisos legales. Hoy: botones e indicadores. |
+
+**Plan:** se aplica por versiones, sin quitar ninguna función:
+1. Comer y las tarjetas de Hoy.
+2. Ejercicios con el orden pedido.
+3. Paquete compacto y `.exe`.
+4. Entrenar, Progreso, Yo, Clientes, Gimnasio y Administración.
+
+**Ejercicios (pedido del dueño):** los ve amontonados y quiere el orden de FitCron (fitcron.com/exercises). Se estudiaron capturas de esa página sin guardar ni usar nada suyo:
+- rejilla de tarjetas iguales, 8 por fila en computadora y 4 en celular;
+- el GIF grande sobre fondo claro, con el músculo que trabaja en rojo;
+- una franja de color por dificultad, el grupo muscular arriba y solo el nombre abajo;
+- buscador y filtros.
+
+FitBase hará su versión con sus GIF propios. Copiar los GIF de FitCron, Kovo o Gymvisual no es legal sin licencia. Las opciones con licencia (de pago) se dejan a decisión del dueño: MoveKit, Envato Elements, WorkoutLabs (dibujos 2D) y Gymvisual.
+
+**Paquete compacto y `.exe` (pedido del dueño):**
+- **Python:** el programa ya no lo usa para funcionar desde la 2.75.0; todo lo atiende el servidor Go. Python solo queda como herramienta de desarrollo (generadores, constructores de recetas y artículos, pruebas), en el equipo de trabajo, no en el del dueño.
+- **Qué pesa el paquete 2.239.0:** 2,673 archivos y 41.7 MB.
+  - Animaciones e imágenes de ejercicios: 32 MB.
+  - Archivos de desarrollo que no hacen falta para usar FitBase: 217 de Python, plantillas viejas, scripts, pruebas, documentación y código fuente.
+- **Se hará:**
+  - un paquete solo con lo necesario;
+  - limpieza de esos archivos viejos al actualizar, sin tocar nunca la base de datos, las fotos ni la configuración;
+  - un `FitBase.exe` para Windows.
+
 ## 28 de diciembre de 2026: versión 2.239.0, subida a escalón, remo a una mano, goblet, sumo, hip thrust y pies que no se deslizan
 
 Con el mismo método de medición se encontraron cinco poses que no correspondían a su ejercicio y se corrigieron:
