@@ -2,6 +2,68 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 28 de diciembre de 2026: versión 2.250.0, 50 ejercicios más (256 en total), agarres corregidos y miniaturas más ligeras
+**Pedido del dueño:** continuar con los ejercicios de la lista de MoveKit.
+
+**Tandas 3 y 4 de la ampliación (50 ejercicios):** con ficha, técnica, pose y animación propias; de la lista solo se toma el nombre.
+- **Tanda 3 (polea, máquina Smith, kettlebell y variantes sentadas):**
+  - curl sentado, a una mano, martillo a una mano, con kettlebells, con agarre abierto y cerrado;
+  - extensión con barra en V, extensión sobre la cabeza con barra en polea y pull-over con cuerda;
+  - jalón con agarre neutro;
+  - remo con kettlebell a una mano, remo en Smith, remo Pendlay y remo Yates;
+  - encogimientos con kettlebells y sentado con mancuernas;
+  - elevación de talones con kettlebells y en prensa;
+  - elevación frontal con kettlebell y elevación lateral sentado;
+  - sentadilla frontal, press militar de pie y sentado, y press cerrado en Smith;
+  - press Arnold.
+- **Tanda 4 (peso corporal, barra alta, piso y pierna):**
+  - sentadilla frontal con mancuernas, dividida goblet, búlgara con barra y búlgara goblet;
+  - buenos días e hiperextensión con mancuerna;
+  - curl concentrado y curl de arrastre;
+  - lagartijas diamante, plancha alta y escalador;
+  - dominadas con agarre supino y abierto, dominada escapular, colgarse de la barra y elevación de rodillas colgado;
+  - saltos de tijera, superman y sentadilla isométrica en la pared;
+  - hidrante y patada de glúteo en cuadrupedia;
+  - giro ruso con mancuerna y paseo de maleta;
+  - fondos en banco y crunch inverso.
+- Se descartaron 4 de kettlebell (press de banca, inclinado, sentado y el curl predicador en máquina): el visor todavía no apoya la pesa sobre el antebrazo y la máquina de predicador solo tiene barra. Se cambiaron por variantes con técnica segura.
+- **Cobertura de la lista:** `data/ampliacion_cobertura.py` registra qué nombre de la lista equivale a qué ejercicio de FitBase. Van **219 de 711 (31 %)**.
+
+**Agarres corregidos** (la figura gira el antebrazo según el patrón):
+- curl martillo, martillo a una mano, inclinado martillo y martillo con cuerda: palmas enfrentadas;
+- curl inverso con barra y en polea: palmas abajo;
+- extensión de tríceps con barra recta (palmas abajo), con agarre inverso (palmas arriba) y con barra en V;
+- remo con agarre supino.
+
+**Equipo correcto:**
+- la sentadilla goblet, las variantes goblet, los buenos días y la hiperextensión con mancuerna usan una mancuerna vertical (antes se veía una kettlebell);
+- los ejercicios con disco usan un disco; en la sentadilla con disco al frente, el disco va a la altura del pecho.
+
+**Máquinas:** los ejercicios de polea, Smith y prensa de la ampliación se graban dentro de su máquina 3D (cruce de poleas, polea alta, polea baja, Smith y prensa).
+
+**Peso:** la miniatura del catálogo ahora es una imagen fija (el video se reproduce al estar a la vista). Pasa de ~35 KB a ~2 KB por ejercicio; las 256 animaciones pesan unos 10 MB.
+
+**Revisor de técnica:** si una animación no carga o tiene un error de JavaScript, ahora cuenta como falla. Antes reutilizaba la medida anterior. Así se encontró un comentario que rompía una línea del visor antes de grabar.
+
+**Medición:** los 75 ejercicios nuevos o cambiados de esta versión pasan sus criterios. Se corrigieron en el camino:
+- remo Pendlay: tronco más paralelo al piso;
+- press Arnold: inicio con las mancuernas frente a los hombros;
+- elevación frontal con kettlebell: manos juntas;
+- curl de arrastre: codos atrás;
+- fondos en banco: manos en el borde y codo a 90° abajo;
+- sentadilla con disco: disco a la altura del pecho y hombros sobre el pie;
+- escalador: la rodilla va al pecho con el pie en el aire.
+
+**Pruebas:**
+- **App (todas sin fallas):** Hoy 58, Comer 23, recetas 231, menú 12, navegación 464, recorrido 16, Entrenar 29, estudio 43, ilustraciones 56, artículos 64, guías 23, Clientes y Admin 16, cerrar 6, Progreso 14, alimentos 17, avisos 8, gimnasio 73, gestión 31, rechazos 12, IA 19 y máquinas 3D 1022.
+- **Diagnóstico:** 30 pruebas, 0 fallas y 2 avisos de siempre.
+- **Actualización:** la prueba desde la 2.249.0 y la del actualizador de Go salen correctas.
+- **Paquete:** 48.0 MB; antes, 49.8 MB. Pesa menos aunque tiene 50 ejercicios más, gracias a las miniaturas fijas.
+
+**Lo que sigue:**
+- más tandas, hasta completar la lista (faltan 492 nombres);
+- apoyar la kettlebell sobre el antebrazo para los press con kettlebell.
+
 ## 28 de diciembre de 2026: versión 2.249.0, figura realista en todas las animaciones, técnica revisada y 50 ejercicios nuevos
 **Resumen:**
 - Las **206 animaciones** se grabaron con la figura realista (MakeHuman, CC0) después de revisar la técnica de cada una: medición automática más revisión a ojo de 5 cuadros por ejercicio.
