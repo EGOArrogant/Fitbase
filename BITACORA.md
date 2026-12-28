@@ -2,6 +2,21 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 28 de diciembre de 2026: versión 2.235.0, press de banca hasta el pecho, press inclinado a la parte alta del pecho, aperturas y face pull
+
+**Cómo se midió.** Se midió la superficie real del pecho de la figura acostada (vértices del esternón ya deformados por la pose, `pecho.js` en el área temporal) y se comparó con la altura de la barra en el punto más bajo. Se midieron también el hombro, el codo y las manos en seis poses más.
+
+**Correcciones:**
+- **Press de banca (barra, mancuernas, cerrado, Smith):** el pecho de la figura acostada está a 0.78 m. Antes, en el punto más bajo, la barra se quedaba unos 15 cm arriba del pecho y sobre el cuello (media repetición). Ahora toca la parte baja del pecho (barra a 0.80 m), con los codos bajo la línea del hombro, como en la referencia.
+- **Press inclinado:** heredaba la pose del plano y, con el torso a 35°, la barra habría bajado al abdomen. Ahora tiene su propio punto bajo: la barra toca la parte alta del pecho, 5 cm bajo la línea de los hombros, a la misma altura sobre el torso que en el plano.
+- **Aperturas:** las mancuernas iban 17 cm hacia la cabeza, sobre la cara. Ahora suben sobre el pecho y bajan en arco hasta la altura del pecho, sobre la línea de los hombros.
+- **Face pull (polea y banda):** las manos terminaban 30 cm detrás del hombro. Ahora quedan junto a la cabeza, a la altura de los ojos, con los codos altos.
+- **Ya estaban correctos:** el remo sentado (agarre al abdomen y codos 10 cm detrás del torso), los fondos (bajan 27 cm hasta el brazo paralelo) y la extensión de tríceps (codos fijos al costado).
+- Se rehízo el material de los 10 ejercicios afectados.
+- **Pendiente detectado:** el «Press inclinado en máquina Smith» usa la pose del press plano. Necesita un banco inclinado dentro de la Smith.
+
+**Pruebas:** estudio 32/0, ilustraciones 56/0, máquinas 3D 912/0, navegación 464/0, entrenar 21/0 y diagnóstico 30/0.
+
 ## 28 de diciembre de 2026: versión 2.234.0, brazos medidos contra las referencias y 7 artículos de recuperación y sueño
 
 **Técnica 3D (con el método de la 2.233.0).** Medimos en la figura la posición del hombro, el codo, la muñeca y los nudillos al inicio y en el punto final, y la comparamos con las referencias:
