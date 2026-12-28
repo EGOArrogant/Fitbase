@@ -2,6 +2,36 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 28 de diciembre de 2026: versión 2.236.0, lote 3 de máquinas: sentadilla péndulo, belt squat, crunch en máquina y press declinado
+
+**Ejercicios nuevos** (`data/ejercicios.py` y `data/animaciones.py`), cada uno con su pose, imágenes, videos y animación:
+- **Sentadilla péndulo:** tronco recargado unos 20° y hombros que bajan casi en vertical, hasta pasar la paralela.
+- **Sentadilla con cinturón (belt squat):** la carga va en la cadera, así que el tronco queda más erguido que con barra (55 % de la inclinación). Las manos sujetan la correa.
+- **Crunch en máquina:** sentado, con las manos en las agarraderas junto a los hombros. La columna se enrolla y la cadera casi no se mueve.
+- **Press declinado en máquina:** sentado, empuja hacia el frente y abajo; los brazos terminan unos 25° bajo la horizontal.
+
+**Equipos en 3D**, con diseño propio y medidas de fichas públicas:
+
+| Equipo | Largo × ancho × alto (mm) | Fichas |
+|---|---|---|
+| Sentadilla péndulo | 2410–2634 × 1140–1420 × 1670–2060 | Hammer Strength Pendulum-X, Nautilus, Skelcore y AlphaFit |
+| Belt squat | 1100–1980 × 1250–1820 × 1030–1500 | Hammer Strength, Nautilus y Pro Series |
+| Crunch en máquina | 1260–1330 × 1170–1190 × 1480–1620 | Life Fitness Insignia y Signature, Precor Resolute |
+| Press declinado de palanca | 1000–1450 × 1630–1700 × 1680–1730 | Hammer Strength Iso-Lateral Decline y MTS |
+
+**Cómo se mueve cada uno:**
+- **Péndulo:** el brazo cuelga de un eje colocado a la misma distancia de la espalda arriba y abajo (mediatriz del recorrido), así que el respaldo y las hombreras acompañan la espalda en todo el arco. El visor ahora calcula también la posición de la espalda en el punto final (`espalda1`).
+  - La primera versión copiaba la pose de la hack, que baja en línea recta, y el respaldo se separaba de la espalda; se rehízo la pose.
+- **Belt squat:** la palanca sube y baja con la cadera y la correa llega al cinturón.
+- **Crunch:** los brazos giran a la altura de la espalda baja siguiendo las manos y la pila sube.
+- **Press declinado:** reutiliza el press de palanca con un eje más alto y una base más corta.
+
+Ya son **45 equipos con modelo 3D**.
+
+**Error atrapado por las pruebas:** al agregar el ancla de la espalda en el punto final, quedó en la misma línea que el ancla de la plataforma de la prensa de piernas y la anuló, así que la prensa no montaba. Se separaron las dos líneas antes de publicar.
+
+**Pruebas:** máquinas 3D 1000/0 (45 equipos), estudio 32/0, ilustraciones 56/0, navegación 464/0, entrenar 21/0 y diagnóstico 30/0.
+
 ## 28 de diciembre de 2026: versión 2.235.0, press de banca hasta el pecho, press inclinado a la parte alta del pecho, aperturas y face pull
 
 **Cómo se midió.** Se midió la superficie real del pecho de la figura acostada (vértices del esternón ya deformados por la pose, `pecho.js` en el área temporal) y se comparó con la altura de la barra en el punto más bajo. Se midieron también el hombro, el codo y las manos en seis poses más.
