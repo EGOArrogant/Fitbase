@@ -2,6 +2,43 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.265.0, tanda 19 (632 ejercicios animados)
+**Mejoras del visor**
+- **Levantamientos olímpicos** armados con posiciones clave enlazadas:
+  - salida del piso o de colgado;
+  - la barra pasa la rodilla pegada a la pierna;
+  - triple extensión de puntas con los hombros encogidos y un pequeño vuelo;
+  - recepción en media sentadilla o completa (barra en los hombros) o con los brazos arriba;
+  - bloqueo.
+- **Rodillo de muñeca:** el palo en las manos y la cuerda con el disco colgando.
+
+**Tanda 19 de la lista de MoveKit** (solo el nombre; la ficha, la técnica, la pose y la animación son propias): 25 ejercicios.
+- Con barra:
+  - cargada de potencia, de colgado y de potencia de colgado, y cargada con sentadilla;
+  - envión de empuje y con tijera;
+  - cargada y envión, y cargada y press;
+  - arranque, arranque de potencia, de colgado y de fuerza;
+  - jalón de arranque y jalón alto con agarre de arranque.
+- Con mancuerna o kettlebells: arranque a una mano, cargada y press a una mano, y cargada y press con dos kettlebells.
+- Otros:
+  - press tras nuca y press Bradford;
+  - bandera del dragón;
+  - rodillo de muñeca;
+  - remo con toalla en el marco de una puerta, curl isométrico con toalla y colgarse con toallas;
+  - lagartija inclinada con agarre invertido.
+- La cargada con sentadilla no está en la lista de MoveKit, pero completa la familia de cargadas.
+- Cobertura de la lista: **634 de 711 (89 %)**.
+
+**Revisión de técnica**
+- **Remo con toalla:** heredaba el cable alto del TRX y en la vuelta los brazos subían sobre la cabeza. Se rehízo con sus dos posiciones: brazos estirados al frente y codos atrás.
+- Los 25 pasan la medición automática.
+- Animaciones: 632, en unos 24 MB.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: estudio 43, ilustraciones 56, navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 58.8 MB. La actualización desde la 2.264.0 y el actualizador de Go salen correctos.
+
 ## 29 de diciembre de 2026: versión 2.264.0, tanda 18 (607 ejercicios animados)
 **Mejoras del visor**
 - **Lastre:** un disco colgado del cinturón, entre las piernas.
