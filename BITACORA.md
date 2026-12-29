@@ -2,6 +2,38 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.272.0, tanda 25 y corrección del ritmo de 20 ejercicios ya publicados
+**Error encontrado y corregido** (lo encontré yo, al revisar por qué un ejercicio nuevo se quedaba quieto)
+- El visor da a los ejercicios de fuerza un ritmo 1.5 veces más lento y sostiene la pose inicial 0.8 s, salvo a los que están en la lista de ejercicios rápidos o tienen la marca de cíclicos.
+- A 18 patrones les faltaba esa marca. La medición de técnica no revisa el ritmo, así que no lo detectó.
+- **Ejercicios afectados:**
+  - **Carrera** (2.262.0): Correr, intervalos de carrera, carrera a ritmo, carrera larga, enfriamiento trotando, carrera en sendero y repeticiones en subida. Se detenían 0.8 s en cada zancada.
+  - **Saltos de zancada** (2.270.0): tenían la misma pausa.
+  - **Cíclicos:** círculos de brazos, de hombros sentado, de cadera y de tobillo, y la caminata de puntas y talones. Se paraban en cada vuelta.
+  - **Zancada caminando** (2.269.0), en sus 4 variantes: la pausa larga caía solo en la primera zancada y el ritmo quedaba disparejo.
+  - **Explosivos:** devil press, lagartija pliométrica y salto al cajón se veían 1.5 veces más lentos.
+- **Corrección:** se agregaron a la lista de ritmo propio, como ya estaban los levantamientos olímpicos. Se volvieron a grabar los 20 ya publicados.
+- **Comprobación:** en las hojas de 5 cuadros, la carrera ya muestra 5 fases distintas; antes los 3 primeros cuadros eran iguales.
+
+**Ejercicios nuevos** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
+- **Elevación de tibial con mancuerna** (recuperada; se había dejado fuera en la 2.265.0 porque la pesa no seguía la punta del pie).
+  - Usa un objeto nuevo: una mancuerna sobre el empeine que sigue la orientación del tobillo.
+  - En la hoja se ve sobre el pie y sube con la punta.
+- **Saltos a una pierna con ciclo de carrera:** la pierna de apoyo hace el ciclo de la carrera y la otra va doblada al frente.
+  - Medido: apoyo del 25 % del ciclo y el pie sube hasta 68 cm en el vuelo.
+- **Zancada a sprint:** desde la zancada abajo, arranca subiendo la rodilla de atrás hasta que el muslo queda paralelo al piso, con un pequeño salto.
+  - La zancada base fija los dos pies con cinemática inversa y anulaba los ángulos de la pierna de adelante, así que este ejercicio usa la cadera en posición fija.
+  - Se agregó una pose intermedia de subida para que los dedos del pie de atrás no rocen el piso.
+- Los 3 pasan la medición de técnica, igual que los 20 regrabados (23 de 23).
+- **Cobertura:** 693 de 711 nombres (97 %); faltan 18. El catálogo llega a 688 ejercicios.
+
+**Pruebas**
+- En la corrida completa fallaron estudio (42 de 43) e ilustraciones (54 de 56). La elevación de tibial se grabó cuando esas pruebas ya habían corrido, porque al principio no estaba en la lista para grabar.
+- Repetidas, las dos pasan: 43 de 43 y 56 de 56.
+- Las demás pruebas pasan sin fallas: navegación 464, máquinas 3D 1022 y las otras.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 60.8 MB. La actualización desde la 2.271.0 y el actualizador de Go salen correctos.
+
 ## 29 de diciembre de 2026: versión 2.271.0, tanda 24 (4 ejercicios, dos de ellos recuperados)
 **Ejercicios nuevos** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
 - **Dominada asistida con los pies** (recuperada; se había dejado fuera en la 2.268.0).
