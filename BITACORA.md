@@ -2,6 +2,32 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.281.0, tanda 34 (salto largo con regreso caminando)
+**Ejercicio nuevo** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
+- **Salto largo:**
+  - contramovimiento con los brazos atrás;
+  - despegue con el cuerpo inclinado y los brazos lanzados al frente;
+  - vuelo con las rodillas al frente;
+  - caída en cuclilla a 1.05 m;
+  - de pie y regreso caminando hacia atrás.
+  - El regreso hace que el ciclo cierre sin que la figura brinque de vuelta a su lugar. Era el motivo por el que no se había hecho.
+  - **Primer intento:**
+    - en el contramovimiento los pies se hundían de 3 a 5 cm y se deslizaban 8 cm;
+    - en el despegue los pies se despegaban antes de tiempo;
+    - al ponerse de pie se deslizaban 8 cm.
+  - **Medido después de ajustar:**
+    - los pies quedan en su lugar en el contramovimiento y se despegan justo al saltar;
+    - en el vuelo suben a 55 cm;
+    - la caída y la llegada coinciden a 1.05 m;
+    - en cada paso hacia atrás el pie que se mueve se levanta de 13 a 24 cm.
+- Pasa la medición de técnica y la revisión de 5 cuadros.
+- **Cobertura:** 706 de 711 nombres (99 %); faltan 5. El catálogo llega a 701 ejercicios.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 61.2 MB. La actualización desde la 2.280.0 y el actualizador de Go salen correctos.
+
 ## 29 de diciembre de 2026: versión 2.280.0, tanda 33 (lagartija pliométrica con kettlebell)
 **Ejercicio nuevo** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
 - **Lagartija pliométrica con kettlebell:** una mano en el asa de la pesa rusa, fija en el piso, y la otra en el piso. De un impulso, el cuerpo pasa de lado sobre la pesa y cae con la otra mano en el asa.
