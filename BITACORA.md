@@ -2,6 +2,22 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.267.0, las mancuernas giran con la mano (97 ejercicios regrabados)
+**Corrección del visor** (pendiente técnico resuelto)
+- **Antes:** la mancuerna se ponía siempre de lado, alineada con el mundo y no con la mano. Con agarre neutro (curl martillo, press neutro, remos y elevaciones) se veía atravesada en la mano. Con el brazo extendido de lado, su dirección quedaba indefinida.
+- **Ahora:** la mancuerna sigue la línea de los nudillos de la figura (del índice al meñique), perpendicular al antebrazo de la figura, así que queda en el puño tal como se sostiene.
+- **Para hacerlo:** la figura informa la línea de sus nudillos y su agarre, y el antebrazo se mide con el codo de la figura y no con el del maniquí.
+- **Comparación medida:**
+  - curl martillo: antes, la mancuerna de lado; ahora, vertical al subir y hacia el frente abajo;
+  - curl normal y press: se mantienen de lado como deben.
+- **Se volvieron a grabar los 97 ejercicios con mancuerna** (una o dos). Todos pasan la medición de técnica.
+- **Diferencia que queda:** en el press de hombro con mancuernas, abajo, la mano izquierda de la figura queda más girada que la derecha y la mancuerna la sigue. Es la mano de la figura, no la mancuerna.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: estudio 43, ilustraciones 56, navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 59.5 MB. La actualización desde la 2.266.0 y el actualizador de Go salen correctos.
+
 ## 29 de diciembre de 2026: versión 2.266.0, tanda 20 (649 ejercicios animados)
 **Mejoras del visor**
 - **Palo** entre las manos para el pase de hombros y **banda** entre las manos para las dislocaciones.
