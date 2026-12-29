@@ -2,6 +2,48 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.257.0, tanda 11 (431 ejercicios animados)
+**Mejoras del visor**
+- Cables cruzados: en los pájaros en polea, cada mano toma el cable del lado contrario.
+- Tobillera: el cable puede ir al tobillo (abducción de cadera en polea).
+- Banco dentro de la máquina: en la sentadilla búlgara en Smith se ve el banco del pie de atrás. Antes la máquina escondía los cajones.
+- Piernas libres: la figura puede seguir los ángulos de las piernas sin la IK al tobillo. En el curl nórdico, esa IK levantaba las rodillas 9 cm del piso.
+
+**Tanda 11 de la lista de MoveKit** (solo el nombre; la ficha, la técnica, la pose y la animación son propias): 25 ejercicios.
+- Polea:
+  - encogimientos;
+  - press de hombro, press de pecho de pie, press de banca y press inclinado;
+  - aperturas de abajo arriba y en banco;
+  - pájaros de pie;
+  - face pull hincado y sentado;
+  - remo de pie con barra;
+  - pull-through;
+  - abducción de cadera;
+  - rotación externa;
+  - curl bayesiano.
+- Banda: pull-through, jalón con brazos rectos, jalón hincado y abducción de cadera de pie.
+- Otros: curl nórdico (sin ayuda y asistido con banda), remo foca con barra, remo gorila con kettlebells, sentadilla búlgara en Smith y rotación torácica en cuadrupedia.
+- Además, tres nombres de la lista que ya existían en FitBase con otro nombre (extensión con cuerda sobre la cabeza, aperturas en cruce de poleas y curl inverso en polea) y cuatro nombres repetidos que se registraron en su ejercicio.
+- Cobertura de la lista: **422 de 711 (59 %)**.
+
+**Revisión de técnica**
+- Medición automática:
+  - Curl nórdico: las rodillas se levantaban del piso; se corrigió con las piernas libres.
+  - Pull-through: las manos se separaban 19 cm de las piernas; se acercaron.
+  - Rotación torácica: el brazo de apoyo copiaba al de la mano en la cabeza; ahora sigue apoyado.
+  - Curl bayesiano: se mide con el criterio de una mano.
+- Revisión a ojo. Se corrigió:
+  - Búlgara en Smith: el pie de atrás quedaba en el aire porque no se veía el banco.
+  - Encogimientos en polea: la columna quedaba entre las piernas; ahora la cámara está en diagonal.
+- Animaciones: 431, en unos 17 MB.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: estudio 43, ilustraciones 56, navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 51.9 MB. La actualización desde la 2.256.0 y el actualizador de Go salen correctos.
+
+**Lo que sigue:** tanda 12 (faltan 289 nombres). Muchos de los que quedan son de máquinas de palanca, levantamientos olímpicos, saltos, cardio y pruebas de movilidad; se irán haciendo los que se puedan mostrar con técnica correcta.
+
 ## 29 de diciembre de 2026: versión 2.256.0, tanda 10 (406 ejercicios animados): tronco de lado y ejercicios a una mano
 **Dos mejoras del visor que destraban varios nombres de la lista**
 - **Inclinación lateral del tronco:** antes el tronco solo se doblaba al frente y giraba. Ahora también se inclina de lado, en el maniquí y en la figura realista. Solo cambian los ejercicios que la usan; las animaciones ya publicadas quedan igual.
