@@ -2,6 +2,36 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.254.0, tanda 8 (356 ejercicios animados)
+**Tanda 8 de la lista de MoveKit** (solo el nombre; la ficha, la técnica, la pose y la animación son propias): 25 ejercicios.
+- Barra: dominada en L y pies a la barra.
+- Pantorrilla: elevación de talones a una pierna, sin peso y con mancuerna.
+- Hombro: halo con mancuerna, push press con mancuernas, sostén sobre la cabeza, sentadilla con mancuernas sobre la cabeza y elevación lateral completa sentado.
+- Movilidad: balanceo de pierna adelante y atrás, balanceo lateral, círculos de brazos, abrazo de rodilla al pecho, balanceo del flexor de cadera y rotación en libro abierto.
+- Polea: elevación frontal y remo al mentón, con barra y con cuerda.
+- Banco: press de banca con agarre abierto y con agarre supino, en el banco con soportes.
+- Piso: abdominal en V, puente de rana, plancha lateral con mancuerna y con elevación lateral.
+- Brazo: curl araña con el pecho apoyado.
+- Cobertura de la lista: 336 de 711 (47 %). Dos nombres de la lista («open book rotation» y «open book rotations») son el mismo ejercicio.
+
+**Revisión de técnica**
+- Medición automática: al final, los 25 cumplen. El press supino bajaba la barra 33 cm hacia la cadera; se ajustó a la parte baja del pecho.
+- Revisión a ojo con cuadros grandes. Se corrigió:
+  - Abrazo de rodilla: las manos quedaban a la altura del pecho; ahora abrazan la rodilla.
+  - Pies a la barra: los pies no llegaban a la barra; ahora sí.
+  - Abdominal en V: arriba, los brazos apuntan a las espinillas.
+  - Ejercicios de polea: se quitaron de la estación de dos torres, donde el cable salía de un lado, y ahora tienen su columna con el cable atrás (elevación frontal) o al frente (remo al mentón).
+  - Puente de rana: cámara en diagonal para que se vean las rodillas abiertas.
+- **Defecto encontrado en una animación publicada:** en la «Almeja con banda» (2.251.0), la cámara de frente escondía las caderas y rodillas dobladas y parecía una patada lateral con las piernas rectas. Medí la figura y las rodillas sí estaban a 90°. Subí la cámara, y ahora se ven las rodillas al frente y cómo se abre la de arriba. Se volvió a grabar, igual que la rotación en libro abierto.
+- Animaciones: 356, en unos 14 MB.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: estudio 43, ilustraciones 56, navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 49.2 MB. La actualización desde la 2.253.0 y el actualizador de Go salen correctos.
+
+**Lo que sigue:** tanda 9 (faltan 375 nombres). Hay dos nombres de la lista que ya existen en FitBase y solo falta registrarlos: el rodillo de espuma en la espalda alta y el pase de pecho con balón.
+
 ## 28 de diciembre de 2026: versión 2.253.0, tanda 7 (331 ejercicios animados) y selector de hora más claro
 **Tanda 7 de la lista de MoveKit** (solo el nombre; la ficha, la técnica, la pose y la animación son propias): 25 ejercicios.
 - TRX: curl, curl inverso, press de pecho, aperturas, extensión de tríceps, face pull, aperturas en T y en W, elevación en I y sentadilla con remo.
