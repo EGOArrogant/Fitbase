@@ -2,6 +2,29 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.255.0, tanda 9 (381 ejercicios animados) y más de la mitad de la lista
+**Tanda 9 de la lista de MoveKit** (solo el nombre; la ficha, la técnica, la pose y la animación son propias): 25 ejercicios.
+- Peso muerto: rumano a una pierna (sin peso y con mancuernas), con pie de apoyo, cruzado con mancuerna, rumano rápido, rumano con déficit (barra y mancuernas), con déficit, sin peso y bisagra de cadera de práctica.
+- TRX asistido: zancada hacia atrás, sentadilla a una pierna, bisagra de cadera y peso muerto a una pierna; además, sentadilla pistola sujeto a un poste.
+- Otros: equilibrio a una pierna con alcance, pájaros sentado, elevación de talones de burro, levantamiento turco con mancuerna, curl de muñeca en polea, curl y extensión de muñeca excéntricos, squat thrust, hip thrust en posición B y curl femoral deslizando los talones.
+- Dos nombres de la lista que ya existían en FitBase y solo faltaba registrar: rodillo de espuma en la espalda alta y pase de pecho con balón.
+- Cobertura de la lista: **364 de 711 (51 %)**.
+
+**Revisión de técnica**
+- Medición automática: la elevación de talones de burro no cargaba por un error en la pose, y en el hip thrust en posición B el pie izquierdo quedaba 8 cm en el aire. Se corrigieron los dos. Al final, los 25 cumplen.
+- Revisión a ojo. Se corrigió:
+  - Peso muerto sin peso: la cámara quedaba por detrás; ahora es de lado.
+  - Sentadilla pistola asistida: las manos no llegaban al poste.
+  - Squat thrust: ahora pasa por las cuclillas con las manos en el piso; antes iba directo de plancha a de pie.
+- Animaciones: 381, en unos 15 MB.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: estudio 43, ilustraciones 56, navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 50.3 MB. La actualización desde la 2.254.0 y el actualizador de Go salen correctos.
+
+**Lo que sigue:** tanda 10 (faltan 347 nombres) y la zancada hacia adelante y caminando, que destrabaría unos 10 nombres.
+
 ## 29 de diciembre de 2026: versión 2.254.0, tanda 8 (356 ejercicios animados)
 **Tanda 8 de la lista de MoveKit** (solo el nombre; la ficha, la técnica, la pose y la animación son propias): 25 ejercicios.
 - Barra: dominada en L y pies a la barra.
