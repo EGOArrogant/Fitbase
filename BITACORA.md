@@ -2,6 +2,34 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 28 de diciembre de 2026: versión 2.253.0, tanda 7 (331 ejercicios animados) y selector de hora más claro
+**Tanda 7 de la lista de MoveKit** (solo el nombre; la ficha, la técnica, la pose y la animación son propias): 25 ejercicios.
+- TRX: curl, curl inverso, press de pecho, aperturas, extensión de tríceps, face pull, aperturas en T y en W, elevación en I y sentadilla con remo.
+- Piso y acostado de lado: superman con mancuernas, abdominal con mancuerna, dead bug con mancuernas, giro ruso sin peso, elevación lateral y pájaros acostado de lado.
+- Otros: remo para deltoide posterior con barra, extensión de muñeca, extensión de tríceps sobre la cabeza a una mano, paseo de maleta con kettlebell, curl goblet con kettlebell, zancada cruzada (goblet y con kettlebell), equilibrio a una pierna y sentadilla dividida isométrica.
+- Cobertura de la lista: 310 de 711 (44 %).
+
+**Revisión de técnica**
+- Medición automática: al principio el curl en TRX (normal e inverso) fallaba porque los codos se movían 10 cm. Se dejaron fijos arriba y ya pasa. Al final, los 25 cumplen.
+- Revisión a ojo de 5 cuadros por ejercicio. Se corrigió:
+  - Curl goblet: la kettlebell colgaba de una sola mano. Ahora las dos manos la sujetan juntas al frente.
+  - Equilibrio a una pierna: la rodilla casi no se levantaba y el pie quedaba junto al otro tobillo. Ahora sube al frente hasta la cadera.
+  - El mismo defecto estaba en el «Equilibrio a una pierna en bosu» ya publicado; se corrigió y se volvió a grabar.
+  - Zancada cruzada: se cambió la cámara para que se vea el cruce de la pierna.
+- Animaciones: 331, en unos 13 MB.
+
+**Selector de hora (mejora de la 2.252.0)**
+- El campo de hora ahora se ve como un botón con la hora escrita («10:30 p. m.») o «Elegir hora» si está vacío. Antes se veía «--:-- --».
+- «Otra hora» para una hora exacta quedó en su propia línea, junto a su etiqueta.
+- Revisado en el navegador: al elegir 10:30 p. m. el botón lo muestra y el formulario guarda 22:30.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: estudio 43, ilustraciones 56, navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 48.4 MB. La actualización desde la 2.252.0 y el actualizador de Go salen correctos.
+
+**Lo que sigue:** tanda 8 de la lista (faltan 401 nombres).
+
 ## 28 de diciembre de 2026: versión 2.252.0, cucharadas en las recetas y selector de hora con un clic
 Pedidos del dueño: «modifica los aceites, azúcares, haz la equivalencia a cucharadas ya que en gramos es difícil, más que nada para las recetas» y «los horarios también, una pequeña pestaña para ponerlos con el clic».
 
