@@ -2,6 +2,41 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.268.0, tanda 21 de la ampliación (16 ejercicios nuevos)
+**Ejercicios nuevos** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
+- **Estiramientos de abdomen:** boca abajo (cobra), de pie, de rodillas y acostado.
+- **Movilidad de tobillo:** círculos de tobillo sentado y caminata de puntas y talones.
+- **Máquinas:**
+  - pull-over;
+  - extensión de tríceps, con un agarre corto nuevo;
+  - fondos sentado, con manijas nuevas que siguen los nudillos;
+  - rotación de tronco;
+  - sentadilla sissy con mancuerna al pecho.
+- **TRX:** curl de bíceps invertido, aperturas divididas y press de reloj.
+- **Otros:**
+  - sentadilla frontal con los talones sobre una cuña y mancuernas;
+  - curl predicador a una mano.
+- Equivalencia nueva: la lagartija con los pies elevados queda cubierta por la lagartija declinada.
+- **Cobertura:** 668 de 711 nombres (94 %); faltan 43. El catálogo llega a 665 ejercicios.
+
+**Revisión**
+- Los 16 pasan la medición de técnica y la revisión de 5 cuadros.
+- Correcciones antes de grabar:
+  - las manijas salían como mancuernas, porque el kit de detalle cambia todo objeto de tipo mancuerna; ahora tienen un tipo propio;
+  - en la rotación de tronco los antebrazos apuntaban hacia arriba; ahora abrazan los cojines frente al pecho, a la altura de los hombros;
+  - el 90-90 metía el pie en el piso.
+
+**Se dejaron fuera** (no lograron una técnica correcta)
+- **Cambio de cadera 90-90:** las dos rodillas no caen juntas hacia el mismo lado y un pie atraviesa el piso.
+- **Dominada asistida con los pies:** con los pies en el piso, la barbilla no llega a la barra sin que los pies se despeguen 16 cm. Necesita los pies sobre un banco de unos 55 cm.
+- **Bicicleta de aire:** las manijas flotan sin las palancas de la máquina.
+- Sus poses siguen en el visor, sin usarse, por si se retoman.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: estudio 43, ilustraciones 56, navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 60.0 MB. La actualización desde la 2.267.0 y el actualizador de Go salen correctos.
+
 ## 29 de diciembre de 2026: versión 2.267.0, las mancuernas giran con la mano (97 ejercicios regrabados)
 **Corrección del visor** (pendiente técnico resuelto)
 - **Antes:** la mancuerna se ponía siempre de lado, alineada con el mundo y no con la mano. Con agarre neutro (curl martillo, press neutro, remos y elevaciones) se veía atravesada en la mano. Con el brazo extendido de lado, su dirección quedaba indefinida.
