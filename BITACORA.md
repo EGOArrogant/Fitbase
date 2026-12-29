@@ -2,6 +2,27 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.273.0, tanda 26 (2 ejercicios en máquina)
+**Ejercicios nuevos** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
+- **Fondos asistidos en máquina:** de rodillas en la plataforma, que sube y baja con el cuerpo, con las manos en las paralelas.
+  - Se ajustó la máquina de dominadas y fondos asistidos: cuando las manos quedan bajas, la barra de dominadas va arriba (2.15 m) y las paralelas se ponen donde quedan las manos.
+  - Las dominadas asistidas no cambian; se revisaron en la hoja de 5 cuadros.
+- **Encogimientos en máquina de pantorrilla de pie:** los hombros bajo los cojines; solo suben los hombros y el carro de la máquina sube con ellos.
+  - Al principio las manos flotaban 22 cm frente al pecho, porque la máquina no tiene agarraderas ahí. Ahora los brazos van sueltos a los lados.
+- Los 2 pasan la medición de técnica y la revisión de 5 cuadros.
+
+**Se dejó fuera otra vez: el cambio de cadera 90-90**
+- Con los pies libres, cada pie viajaba 70 cm por el piso de una pose a otra y se metía en él.
+- Con los pies fijos por cinemática inversa, las rodillas no bajan: la cinemática inversa no toma la rotación de la cadera.
+- La pose final 90-90 sí quedó bien: las dos rodillas abajo, a 16-18 cm del piso, una al frente y otra al lado. Falta resolver la transición.
+
+- **Cobertura:** 695 de 711 nombres (98 %); faltan 16. El catálogo llega a 690 ejercicios.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: navegación 464, máquinas 3D 1022 (con el cambio en la máquina asistida) y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 60.9 MB. La actualización desde la 2.272.0 y el actualizador de Go salen correctos.
+
 ## 29 de diciembre de 2026: versión 2.272.0, tanda 25 y corrección del ritmo de 20 ejercicios ya publicados
 **Error encontrado y corregido** (lo encontré yo, al revisar por qué un ejercicio nuevo se quedaba quieto)
 - El visor da a los ejercicios de fuerza un ritmo 1.5 veces más lento y sostiene la pose inicial 0.8 s, salvo a los que están en la lista de ejercicios rápidos o tienen la marca de cíclicos.
