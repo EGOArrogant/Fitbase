@@ -2,6 +2,51 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.261.0, tanda 15 (531 ejercicios animados)
+**Mejoras del visor**
+- **Landmine:** la barra va del anclaje en el piso a las manos (o a una mano) y el disco queda cerca del extremo.
+- **Barra hexagonal:** las agarraderas en las manos, a los lados del cuerpo, con el marco alrededor y los discos afuera.
+- **Barra en el pliegue de los codos** para la sentadilla Zercher. La figura ahora informa dónde están sus codos.
+- **Mancuerna sujeta entre los pies** para el curl femoral con mancuerna.
+- **Banda o polea al tobillo izquierdo**, no solo al derecho.
+- **Barra al frente o en la espalda** también en las subidas al cajón.
+
+**Tanda 15 de la lista de MoveKit** (solo el nombre; la ficha, la técnica, la pose y la animación son propias): 25 ejercicios.
+- Landmine: press, press a una mano, remo T (también cubre el remo landmine con barra) y remo a una mano.
+- Barra hexagonal: peso muerto, encogimientos y caminata.
+- Otros:
+  - sentadilla Zercher y press JM;
+  - subidas al cajón: alto con mancuernas, y con barra en la espalda o al frente con impulso de rodilla;
+  - bajada lenta de escalón a una pierna;
+  - sentadilla dividida con pie delantero elevado;
+  - sentadilla búlgara con kettlebell al frente;
+  - curl femoral acostado en polea a una pierna y curl femoral con mancuerna;
+  - extensión de tríceps cruzada en polea;
+  - remo en polea con supinación;
+  - remo alto a una mano sentado;
+  - elevación excéntrica de tibial y movilización de tobillo con banda;
+  - círculos de cadera de pie;
+  - prueba de rotación de cadera sentado;
+  - pájaros a una mano en máquina.
+- También se registró como equivalente el remo en banco con barra recta, que es el remo foca con barra que ya existía.
+- Cobertura de la lista: **526 de 711 (74 %)**.
+
+**Revisión de técnica**
+- **Cambios de ejercicio:**
+  - El remo Meadows se dejó fuera: con la barra de lado, el extremo chocaba con la pierna de adelante. En su lugar entraron los círculos de cadera.
+  - La elevación de tibial con mancuerna se dejó fuera: la pesa no sigue el movimiento de la punta del pie. En su lugar entró la prueba de rotación de cadera.
+- **Correcciones:**
+  - **Sentadilla Zercher:** la barra quedaba a la altura del cuello, porque usaba los codos del maniquí. Ahora usa los codos de la figura.
+  - **Rotación de cadera:** el pie no se movía, porque el maniquí no gira el muslo. Ahora la pierna la mueve la figura (se separa hasta unos 50 cm de lado a lado).
+  - **Subida a escalón alto:** el pie de atrás quedaba 7 cm sobre el piso; ahora apoya.
+  - **Barra hexagonal, landmine y mancuerna entre los pies:** se dibujaban blancos como un aparato; ahora se ven oscuros como las demás pesas.
+- Animaciones: 531, en unos 21 MB.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: estudio 43, ilustraciones 56, navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 55.6 MB. La actualización desde la 2.260.0 y el actualizador de Go salen correctos.
+
 ## 29 de diciembre de 2026: versión 2.260.0, tanda 14 (506 ejercicios animados)
 **Mejoras del visor**
 - **Kettlebell sobre el antebrazo** (pendiente técnico resuelto): en los press, la bola descansa por fuera del antebrazo con el asa en la mano. Antes colgaba de la mano aunque el brazo apuntara hacia arriba, así que los press con kettlebell no se podían mostrar bien.
