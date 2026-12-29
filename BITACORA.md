@@ -2,6 +2,24 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.282.0, tanda 35 (eversión de tobillo)
+**Ejercicio nuevo** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
+- **Eversión de tobillo con banda:** sentado con la pierna estirada y la banda alrededor del pie, anclada hacia adentro; la planta gira hacia afuera sin mover la rodilla.
+  - **La figura no tenía este movimiento.** Se agregó un giro nuevo del pie sobre su eje largo («ev»), solo en la figura realista.
+  - Toda pose lleva ahora ese valor en cero, así que los demás ejercicios no cambian. La sentadilla con barra y los círculos de tobillo se volvieron a medir y siguen pasando.
+  - **Comprobado en el video ampliado:** sin eversión la planta mira al frente; con eversión el pie rota sobre su eje largo y la planta se orienta hacia afuera.
+  - El ángulo quedó en 30°, un poco por arriba del rango típico (15° a 25°), para que se note en la animación. La cámara va cerca del pie.
+- Pasa la medición de técnica y la revisión de cuadros.
+- **Cobertura:** 707 de 711 nombres (99 %); faltan 4.
+  - Cambio de cadera 90-90 y balanceo de rana: intentados varias veces.
+  - Sentadilla hack inversa y press Smith a una mano de lado: necesitan girar la figura sobre el eje vertical.
+- El catálogo llega a 702 ejercicios.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 61.3 MB. La actualización desde la 2.281.0 y el actualizador de Go salen correctos.
+
 ## 29 de diciembre de 2026: versión 2.281.0, tanda 34 (salto largo con regreso caminando)
 **Ejercicio nuevo** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
 - **Salto largo:**
