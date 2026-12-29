@@ -2,6 +2,25 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.278.0, tanda 31 (remo Meadows y burpee en TRX)
+**Ejercicios nuevos** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
+- **Remo Meadows** (recuperado; se había dejado fuera en la 2.265.0 porque el extremo de la barra chocaba con la pierna de adelante).
+  - Ahora la persona queda de costado a la barra: el anclaje está a la derecha y el disco queda entre la mano y el anclaje, por fuera y lejos de la pierna.
+  - El pie izquierdo va adelante y el antebrazo izquierdo descansa sobre el muslo; la mano derecha rema el extremo de la barra.
+  - En el primer intento el pie de adelante flotaba 27 cm. Con la cadera y la rodilla de adelante a 30° y la pierna de atrás a −15°, los dos pies quedan en el piso.
+  - La cámara va en diagonal para que se vean la inclinación y la postura escalonada.
+- **Burpee en TRX:** el pie derecho en la correa, cuclilla con las manos al piso, salto a la plancha con los dos pies suspendidos y regreso.
+  - Medido: la cuclilla adelantaba el pie de apoyo 25 cm, y al saltar atrás ese pie barría el piso.
+  - Se agregaron una media cuclilla y una fase de salto. El pie de apoyo queda en su lugar (8 a 14 cm de altura del tobillo), pasa por el aire a 23-54 cm al saltar, y las manos llegan al piso.
+- **Balanceo de rana:** se intentó otra vez y se dejó fuera. Con el apoyo sobre antebrazos, la altura del cuerpo se reacomoda y las muñecas atraviesan el piso hasta 15 cm.
+- Los 2 pasan la medición de técnica y la revisión de 5 cuadros.
+- **Cobertura:** 703 de 711 nombres (99 %); faltan 8. El catálogo llega a 698 ejercicios.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 61.1 MB. La actualización desde la 2.277.0 y el actualizador de Go salen correctos.
+
 ## 29 de diciembre de 2026: resumen de la etapa «ampliación del catálogo con los nombres de MoveKit» (2.259.0 a 2.277.0)
 **Lo hecho**
 - El catálogo pasó de 481 a **696 ejercicios**, todos animados con la figura realista y con la técnica medida.
