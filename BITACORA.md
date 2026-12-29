@@ -2,6 +2,34 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.271.0, tanda 24 (4 ejercicios, dos de ellos recuperados)
+**Ejercicios nuevos** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
+- **Dominada asistida con los pies** (recuperada; se había dejado fuera en la 2.268.0).
+  - Ahora usa una barra baja, de 1.63 m. Abajo cuelga en cuclilla con los brazos estirados y arriba la cabeza pasa la barra con las piernas casi estiradas.
+  - Medido: los pies quedan en el piso todo el recorrido (arriba el talón sube 7 cm) y la cabeza llega 13 cm sobre la barra.
+- **Man maker con mancuernas:**
+  - en plancha sobre las mancuernas rema con cada brazo, y cada remo sube la mancuerna unos 25 cm;
+  - salta con los pies junto a las manos, sube las mancuernas a los hombros y las empuja arriba;
+  - usa las mismas fases del devil press, con la cargada a los hombros.
+- **Salto al cajón (50 cm):** contramovimiento, vuelo, caída en cuclilla sobre el cajón, de pie y bajada con un paso, sin saltar hacia abajo.
+  - Medido: en el vuelo los pies pasan 20 cm sobre el borde y caen sobre el cajón.
+  - Para bajar un paso desde 50 cm, la rodilla de apoyo se dobla unos 130°. El pie que baja llega al piso 25 cm frente al cajón, sin rozarlo.
+  - Se agregó una media cuclilla para que los pies no se hundan al volver al contramovimiento.
+- **Sentadilla a extensión de piernas** (recuperada; se había dejado fuera en la 2.266.0).
+  - La pose de arriba estaba mal: con la cadera a 92° y las rodillas estiradas, la figura quedaba sentada en el piso con las piernas al frente.
+  - Ahora es una flexión de pie, con las piernas casi verticales, el tronco doblado y las manos en los tobillos.
+- Los 4 pasan la medición de técnica y la revisión de 5 cuadros.
+- **Cobertura:** 690 de 711 nombres (97 %); faltan 21. El catálogo llega a 685 ejercicios.
+
+**Pruebas**
+- En la corrida completa fallaron dos pruebas que esta versión no toca:
+  - avisos del diario: 7 de 8;
+  - gestión de clientes: se detuvo al agotarse un tiempo de espera de 30 s, con 14 de 15.
+- Corridas solas, las dos pasan: avisos del diario 8 de 8 y gestión de clientes 31 de 31. Fue lentitud de la máquina con todas las pruebas juntas, no un error de la app.
+- Las demás pruebas pasan sin fallas: navegación 464, máquinas 3D 1022 y las otras.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 60.9 MB. La actualización desde la 2.270.0 y el actualizador de Go salen correctos.
+
 ## 29 de diciembre de 2026: versión 2.270.0, tanda 23 (4 ejercicios de potencia)
 **Ejercicios nuevos** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
 - **Muscle-up en barra:** colgado, jalón alto, el pecho pasa sobre la barra y termina arriba con los brazos estirados; baja por el mismo camino.
