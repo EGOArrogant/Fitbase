@@ -2,6 +2,40 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: resumen de la etapa «ampliación del catálogo con los nombres de MoveKit» (2.259.0 a 2.277.0)
+**Lo hecho**
+- El catálogo pasó de 481 a **696 ejercicios**, todos animados con la figura realista y con la técnica medida.
+- De los 711 nombres de la lista pública de MoveKit hay **701 cubiertos (99 %)**. Solo se tomó el nombre; la ficha, la técnica y la pose son propias.
+- **Recursos nuevos del visor:**
+  - palancas que siguen la mano, para la bicicleta de aire y las máquinas de palanca;
+  - cajas giradas de lado;
+  - mancuerna sobre el empeine;
+  - manijas y agarre corto;
+  - zancada caminando en el lugar;
+  - fondos en la máquina asistida;
+  - hip thrust en su máquina.
+- **Correcciones a ejercicios ya publicados:**
+  - giro de las mancuernas en 97 ejercicios;
+  - ritmo de 20 cíclicos y explosivos;
+  - agua translúcida en natación;
+  - carrera de verdad en «Correr».
+
+**Lo que falta (10 nombres, los más difíciles)**
+- Sin resolver después de varios intentos:
+  - **cambio de cadera 90-90:** la transición barre los pies o la IK no baja las rodillas;
+  - **balanceo de rana:** el apoyo sobre antebrazos reacomoda la altura y las muñecas atraviesan el piso; se intentó en la 2.264.0 y en la 2.278.0;
+  - **remo Meadows:** el extremo de la barra choca con la pierna.
+- Necesitan girar la figura sobre el eje vertical, algo que el visor no hace hoy: sentadilla hack inversa y press Smith a una mano de lado.
+- Otros pendientes:
+  - burpee en TRX;
+  - salto largo y depth jump desde lagartija inclinada, que piden desplazamiento;
+  - lagartija pliométrica con kettlebell, que pide cambiar de mano en el aire;
+  - eversión de tobillo, que el modelo no tiene como movimiento.
+
+**Lo que sigue**
+- Intentar los 10 que faltan cuando haya una forma correcta de mostrarlos; si no se logra, se quedan fuera, como dice la regla de técnica.
+- Volver a las tareas abiertas: máquinas de palanca (ya hay palancas en el visor) y menos texto con más equilibrio visual en la app.
+
 ## 29 de diciembre de 2026: versión 2.277.0, tanda 30 (hip thrust en figura cuatro, recuperado)
 **Ejercicio nuevo** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
 - **Hip thrust en figura cuatro con talones elevados y mancuerna** (recuperado; se había dejado fuera en la 2.266.0 porque la pierna cruzada no quedaba sobre la rodilla).
