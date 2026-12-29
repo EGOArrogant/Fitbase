@@ -2,6 +2,25 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.270.0, tanda 23 (4 ejercicios de potencia)
+**Ejercicios nuevos** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
+- **Muscle-up en barra:** colgado, jalón alto, el pecho pasa sobre la barra y termina arriba con los brazos estirados; baja por el mismo camino.
+  - Las manos quedan fijas en la barra.
+  - Las cifras del primer intento mostraron que a mitad de la subida el pecho cruzaba la barra. Se agregó un «jalón alto» con el cuerpo detrás de la barra y, en el paso, la cadera va atrás y el tronco se inclina 40°.
+  - Medido: el frente del cuerpo queda a unos 5 cm de la barra cuando la cruza, y arriba los hombros quedan 54 cm sobre las manos (brazos estirados).
+- **Devil press con mancuernas:** de la plancha sobre las mancuernas, salto con los pies junto a las manos y las mancuernas hasta arriba de la cabeza de un solo impulso.
+  - Abajo, las manos quedaban a 30 cm del piso. Se hizo la cuclilla más profunda y ahora las manos quedan sobre las mancuernas, en el mismo lugar que en la plancha.
+  - Al subir, los pies se deslizaban hasta 28 cm. Con las fases de rodilla y tirón el deslizamiento bajó a unos 8 cm.
+- **Lagartija pliométrica:** las manos despegan de 13 a 18 cm del piso y los pies no se mueven (el cuerpo gira sobre los tobillos). Cubre la prueba de lagartija pliométrica de la lista.
+- **Saltos de zancada (bounds):** carrera de zancadas largas, con más vuelo y rodilla alta.
+- Los 4 pasan la medición de técnica y la revisión de 5 cuadros.
+- **Cobertura:** 686 de 711 nombres (96 %); faltan 25. El catálogo llega a 681 ejercicios.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 60.7 MB. La actualización desde la 2.269.0 y el actualizador de Go salen correctos.
+
 ## 29 de diciembre de 2026: versión 2.269.0, tanda 22 y la zancada caminando (12 ejercicios nuevos)
 **Zancada caminando resuelta** (pendiente técnico desde hace varias versiones)
 - Se hace en el lugar, como la carrera, en cuatro fases: zancada con la izquierda adelante, la derecha pasa al frente, zancada con la derecha y vuelta.
