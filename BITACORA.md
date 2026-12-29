@@ -2,6 +2,45 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.263.0, tanda 17 (582 ejercicios animados)
+**Mejoras del visor**
+- **TRX con los pies en las asas:** una correa va del anclaje a cada tobillo, con su estribo. Era la idea pendiente de varias tandas.
+- **Zancada hacia adelante:** el pie de atrás queda fijo y el de adelante da el paso, baja y regresa. Era un pendiente técnico.
+- **Cuello:** la pose puede doblar el cuello hacia el pecho, hacia atrás o de lado.
+- **Corrección de dos ejercicios existentes:** en el estilo del catálogo, el agua se volvía un bloque blanco opaco que tapaba al nadador. Ahora es translúcida. Se volvieron a grabar «Natación» y «Caminata en agua (aquaeróbics)».
+
+**Tanda 17 de la lista de MoveKit** (solo el nombre; la ficha, la técnica, la pose y la animación son propias): 26 ejercicios.
+- TRX con los pies en las asas:
+  - plancha alta;
+  - rodillas al pecho;
+  - pica;
+  - escalador;
+  - lagartija;
+  - lagartija atómica;
+  - press de hombro invertido;
+  - sierra;
+  - plancha lateral;
+  - puente de cadera con talones.
+- TRX con las manos: zancada cruzada con equilibrio.
+- Piso: sierra con deslizadores.
+- Zancada hacia adelante: sin peso, con barra (también cubre la «zancada con barra»), alterna con mancuernas, goblet y con disco.
+- Cuello: flexión acostado, extensión boca abajo y flexión lateral sostenida.
+- Natación: espalda, pecho, mariposa, ejercicio de patada, ejercicio de brazada e intervalos de velocidad.
+- Cobertura de la lista: **578 de 711 (81 %)**.
+
+**Revisión de técnica**
+- **Sierra con deslizadores:** el antebrazo atravesaba el piso 2 a 3 cm al ir atrás. Se subió el cuerpo y se cerró un poco el hombro.
+- **Cuello, medido en la cabeza:**
+  - flexión acostado: sube 25 cm, de colgar atrás a la barbilla al pecho;
+  - extensión boca abajo: sube 23 cm;
+  - inclinación lateral: 11 cm hacia el lado.
+- Animaciones: 582, en unos 22 MB.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: estudio 43, ilustraciones 56, navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 56.9 MB. La actualización desde la 2.262.0 y el actualizador de Go salen correctos.
+
 ## 29 de diciembre de 2026: versión 2.262.0, tanda 16 (556 ejercicios animados)
 **Mejoras del visor**
 - **Saltos:** una pose puede llevar «vuelo». El cuerpo sube después de apoyar los pies, así que los dos pies dejan el piso. La figura realista también sube su piso de apoyo.
