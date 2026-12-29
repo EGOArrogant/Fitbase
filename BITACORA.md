@@ -2,6 +2,44 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.262.0, tanda 16 (556 ejercicios animados)
+**Mejoras del visor**
+- **Saltos:** una pose puede llevar «vuelo». El cuerpo sube después de apoyar los pies, así que los dos pies dejan el piso. La figura realista también sube su piso de apoyo.
+- **Carrera:** se hizo en cuatro fases (contacto y apoyo medio de cada pierna), con vuelo entre una pisada y la otra.
+- **Corrección de un ejercicio existente:** «Correr» usaba la animación de caminar. Ahora usa la de carrera y se volvió a grabar.
+
+**Tanda 16 de la lista de MoveKit** (solo el nombre; la ficha, la técnica, la pose y la animación son propias): 25 ejercicios.
+- Saltos y pliometría:
+  - sentadilla con salto;
+  - salto con rodillas al pecho;
+  - salto vertical;
+  - saltos de tobillo (pogo);
+  - saltos a una pierna;
+  - salto con caída a una pierna;
+  - caída rápida a posición atlética;
+  - sentadilla con salto asistida en TRX;
+  - prueba de saltos laterales;
+  - saltos de patinador.
+- Carrera: intervalos, carrera a ritmo, carrera larga, enfriamiento trotando, carrera en sendero, repeticiones en subida y senderismo.
+- Bicicleta: calentamiento, enfriamiento, sprint y pedaleo continuo.
+- Remo ergómetro: intervalos y sprint.
+- Otros: entrenador de arco y arranque de velocista en TRX.
+- Las sesiones de cardio usan el mismo movimiento, cambiando el ritmo. En la ficha se explica cómo hacer cada sesión (duración, intensidad y repeticiones).
+- Cobertura de la lista: **551 de 711 (77 %)**.
+
+**Revisión de técnica**
+- **Remo ergómetro rápido:** en los intervalos y el sprint, el talón rozaba el piso al estirar las piernas. Se subió la cadera 2 cm.
+- **Desplazamientos laterales medidos:**
+  - prueba de saltos laterales: el pie se mueve 30 cm de lado a lado;
+  - saltos de patinador: la cadera se mueve 90 cm y en el vuelo los pies suben 25 cm.
+- Animaciones: 556, en unos 21 MB.
+- **Error propio, corregido antes de publicar:** al agregar el vuelo se comentó por accidente la instrucción que centra el cuerpo sobre los pies, porque quedó en la misma línea después de un comentario. Se detuvieron las pruebas, se corrigió la línea, se revisó que no hubiera otros casos y se volvieron a medir y grabar los 26 ejercicios de la tanda.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: estudio 43, ilustraciones 56, navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 56.1 MB. La actualización desde la 2.261.0 y el actualizador de Go salen correctos.
+
 ## 29 de diciembre de 2026: versión 2.261.0, tanda 15 (531 ejercicios animados)
 **Mejoras del visor**
 - **Landmine:** la barra va del anclaje en el piso a las manos (o a una mano) y el disco queda cerca del extremo.
