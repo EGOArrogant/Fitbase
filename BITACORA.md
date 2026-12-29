@@ -2,6 +2,41 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.258.0, tanda 12 (456 ejercicios animados)
+**Mejora del visor**
+- Pie fijo de lado: en la zancada lateral y la sentadilla cosaca, el pie de apoyo no se mueve ni al frente ni de lado, la cadera va sobre él y el otro pie queda fijo con IK. Antes solo se podía fijar al frente.
+
+**Tanda 12 de la lista de MoveKit** (solo el nombre; la ficha, la técnica, la pose y la animación son propias): 25 ejercicios.
+- Pierna:
+  - sentadilla pistola;
+  - zancada lateral, sin peso, con mancuerna y asistida en TRX;
+  - sentadilla cosaca, sin peso y con mancuerna;
+  - zancada con el pie en el TRX;
+  - hip thrust a una pierna con mancuerna;
+  - patada de glúteo en polea;
+  - curl femoral boca abajo con banda.
+- Curl Jefferson (sin peso, mancuernas, barra y kettlebell), de pie sobre un escalón y con la columna enrollada. Va marcado como flexión cargada para quien tenga dolor lumbar.
+- Tronco y movilidad: extensión de columna boca abajo, enhebrar la aguja, teaser y sirena de pilates, abdominal con press de disco y estiramiento de flexor de cadera en TRX.
+- Otros: press de piso con barra, press Tate, rodillas altas, cuerdas de batalla y extensión de tríceps hincado en TRX.
+- Cobertura de la lista: **448 de 711 (63 %)**.
+
+**Revisión de técnica**
+- Medición automática:
+  - Curl Jefferson: las manos no bajaban del nivel de los pies; se dobló más la cadera y la columna.
+  - Press de piso: los codos no llegaban al piso.
+  - Hip thrust con mancuerna: el revisor pedía el pie derecho apoyado, pero esa pierna va estirada; se marcó como ejercicio a una pierna.
+- Revisión a ojo. Se corrigió:
+  - Sirena de pilates: con las piernas cruzadas, las rodillas quedaban bajo el piso y la figura se levantaba en cuclillas. Ahora va sentada con las piernas al frente.
+  - Hip thrust con mancuerna: arriba, la mancuerna se iba al pecho; ahora se queda en la cadera.
+- Animaciones: 456, en unos 18 MB.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: estudio 43, ilustraciones 56, navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 53.0 MB. La actualización desde la 2.257.0 y el actualizador de Go salen correctos.
+
+**Lo que sigue:** tanda 13 (faltan 263 nombres).
+
 ## 29 de diciembre de 2026: versión 2.257.0, tanda 11 (431 ejercicios animados)
 **Mejoras del visor**
 - Cables cruzados: en los pájaros en polea, cada mano toma el cable del lado contrario.
