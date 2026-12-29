@@ -2,6 +2,69 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.264.0, tanda 18 (607 ejercicios animados)
+**Mejoras del visor**
+- **Lastre:** un disco colgado del cinturón, entre las piernas.
+- **Banda de la barra a las rodillas** para la dominada asistida.
+- **Prensa a una pierna:** la plataforma sigue solo al pie que empuja.
+
+**Tanda 18 de la lista de MoveKit** (solo el nombre; la ficha, la técnica, la pose y la animación son propias): 25 ejercicios.
+- Máquinas de palanca y selectorizadas, cada una con su máquina 3D:
+  - press de pecho iso-lateral;
+  - press inclinado en máquina;
+  - press inclinado a una mano;
+  - remo iso-lateral (también a una mano);
+  - remo alto (también a una mano);
+  - jalón abierto;
+  - remo con agarre supino;
+  - remo T con apoyo de pecho;
+  - prensa a una pierna.
+- Otros:
+  - peso muerto rumano sumo en Smith;
+  - press declinado en polea;
+  - aperturas inclinadas con giro;
+  - dominadas con lastre y dominada asistida con banda;
+  - sentadilla con elevación de talones;
+  - sentadilla hack con barra;
+  - peso muerto rumano a una pierna en déficit con kettlebell;
+  - boxeo de sombra;
+  - ergómetro de esquí;
+  - escalador vertical;
+  - empuje de trineo;
+  - gateo de oso;
+  - prueba de rodilla a la pared.
+- **Equivalencias con ejercicios que ya existían** (mismo movimiento y misma máquina):
+  - jalón en máquina = jalón al pecho;
+  - prensa a una pierna;
+  - remo T con apoyo de pecho;
+  - press militar en máquina = press de hombro en máquina;
+  - face pull en máquina = face pulls;
+  - elevación de talones en prensa horizontal;
+  - prensa horizontal = prensa de piernas.
+- Cobertura de la lista: **610 de 711 (86 %)**.
+
+**Revisión de técnica**
+- **Cambio de ejercicio:** el hip thrust en máquina se dejó fuera. Esa máquina solo tiene ficha y no modelo para animar, así que se habría visto como un hip thrust en banco. En su lugar entró la prueba de rodilla a la pared.
+- **Correcciones medidas:**
+  - **Peso muerto rumano sumo:** los pies se movían de 3 a 6 cm. Ahora las rodillas quedan fijas y un poco dobladas, y la apertura es menor.
+  - **Empuje de trineo:** las puntas atravesaban el piso 10 cm; se subió la cadera.
+  - **Press inclinado:** el brazo subía casi hasta la vertical; se bajó.
+  - **Prueba de rodilla a la pared:** las manos atravesaban la pared. Ahora van en la cadera y la rodilla llega a la pared.
+- **Error propio, corregido antes de grabar:** otra vez un comentario en medio de una línea tapó código, ahora en la plataforma de la prensa. Lo detectó la revisión de sintaxis. Desde ahora cada paso del proceso se detiene si falla el anterior.
+- Animaciones: 607, en unos 23 MB.
+
+**Prueba del actualizador corregida**
+- La revisión «los datos del usuario no se tocan» falló por primera vez. Comparaba los bytes del archivo de la base.
+- Al arrancar, el servidor llena su biblioteca en la base: unos 4 MB, que crecen con cada tanda. Con esta versión se pasó el límite en que SQLite traslada ese diario al archivo principal, así que los bytes cambiaron aunque los datos del usuario seguían intactos.
+- Se comprobó con la 2.263.0 y la 2.264.0 sobre la misma base. Las filas de usuarios eran iguales; solo cambiaron la biblioteca y los sondeos que el servidor agrega.
+- Ahora la prueba compara los datos de cada usuario (sin la hora del último acceso, que cambia al iniciar sesión, que la prueba hace a propósito) y revisa que la base siga íntegra.
+- Si una actualización reemplazara la base por la del paquete, la prueba sigue fallando. Con el cambio, las dos versiones salen correctas.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: estudio 43, ilustraciones 56, navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 57.8 MB. La actualización desde la 2.263.0 sale correcta y el actualizador de Go también, con la revisión corregida.
+
 ## 29 de diciembre de 2026: versión 2.263.0, tanda 17 (582 ejercicios animados)
 **Mejoras del visor**
 - **TRX con los pies en las asas:** una correa va del anclaje a cada tobillo, con su estribo. Era la idea pendiente de varias tandas.
