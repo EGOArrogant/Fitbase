@@ -2,6 +2,20 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.275.0, tanda 28 (2 máquinas de palanca con discos)
+**Ejercicios nuevos** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
+- **Press de pecho acostado en máquina de palanca:** el press en banco con las manos en palancas que pivotan detrás de la cabeza.
+  - En el primer intento el pivote iba abajo y en la bajada la palanca parecía cruzar la cara y rozar los hombros. Se movió por fuera de los hombros y más alto.
+- **Peso muerto rumano en máquina de palanca:** la bisagra de cadera con las manos en palancas que pivotan en el piso, al frente.
+- Los dos usan las palancas del visor (varilla con agarradera que sigue la mano), igual que la bicicleta de aire.
+- Los 2 pasan la medición de técnica y la revisión de 5 cuadros.
+- **Cobertura:** 699 de 711 nombres (98 %); faltan 12. El catálogo llega a 694 ejercicios.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 61.0 MB. La actualización desde la 2.274.0 y el actualizador de Go salen correctos.
+
 ## 29 de diciembre de 2026: versión 2.274.0, tanda 27 (bicicleta de aire y silla romana lateral)
 **Ejercicios nuevos** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
 - **Bicicleta de aire** (recuperada; se había dejado fuera en la 2.268.0 porque las manijas flotaban).
