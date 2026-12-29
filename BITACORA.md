@@ -2,6 +2,45 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.259.0, tanda 13 (481 ejercicios animados)
+**Mejoras del visor**
+- El cuerpo se puede desplazar de lado, como en la lagartija arquero.
+- En la zancada hacia atrás con el pie de adelante sobre un escalón, el pie de atrás baja hasta el piso. Antes se quedaba a la altura del escalón.
+
+**Tanda 13 de la lista de MoveKit** (solo el nombre; la ficha, la técnica, la pose y la animación son propias): 25 ejercicios.
+- TRX: rollout hincado, espantapájaros, remo con giro a una mano, press de pecho a una pierna, estiramiento de pecho y rotación resistida.
+- Lagartijas y remos:
+  - lagartija declinada (pies en un banco);
+  - lagartija arquero;
+  - lagartija cerrada sobre mancuernas;
+  - remo invertido bajo una barra fija;
+  - remo renegado con kettlebells.
+- Movilidad y pruebas:
+  - estiramiento del hombre araña;
+  - zancada profunda con giro y brazo arriba;
+  - prueba de flexión de hombro boca arriba;
+  - rango de movimiento de rodilla;
+  - apertura de pecho, círculos de hombros e inclinación pélvica sentado;
+  - estiramientos de flexores y extensores de muñeca.
+- Otros: diagonal D2 y rotación interna con banda, elevaciones laterales boca abajo, hiperextensión inversa en banco y zancada hacia atrás con déficit.
+- También se registró la subida a escalón sin peso, que ya existía.
+- Cobertura de la lista: **474 de 711 (67 %)**.
+
+**Revisión de técnica**
+- Medición automática:
+  - **Balanceo de rana:** las rodillas se movían 12 cm y los dedos de los pies atravesaban el piso. Se dejó fuera de esta tanda y en su lugar entró la lagartija cerrada sobre mancuernas.
+  - **Hombre araña:** la rodilla de atrás atravesaba el piso. Se ajustó la profundidad hasta que las manos tocan el piso sin que nada lo atraviese.
+  - **Zancada con déficit:** no bajaba lo suficiente; ahora es más honda.
+  - **Rotación resistida en TRX:** el giro deja los brazos a distinta altura, así que se definen por separado.
+- Animaciones: 481, en unos 19 MB.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: estudio 43, ilustraciones 56, navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 53.8 MB. La actualización desde la 2.258.0 y el actualizador de Go salen correctos.
+
+**Lo que sigue:** tanda 14 (faltan 237 nombres). Una idea es el TRX con los pies en las asas (plancha, rodillas al pecho, pica y escalador), que necesita cables a los dos tobillos.
+
 ## 29 de diciembre de 2026: versión 2.258.0, tanda 12 (456 ejercicios animados)
 **Mejora del visor**
 - Pie fijo de lado: en la zancada lateral y la sentadilla cosaca, el pie de apoyo no se mueve ni al frente ni de lado, la cadera va sobre él y el otro pie queda fijo con IK. Antes solo se podía fijar al frente.
