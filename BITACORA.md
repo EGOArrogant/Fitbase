@@ -2,6 +2,25 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.280.0, tanda 33 (lagartija pliométrica con kettlebell)
+**Ejercicio nuevo** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
+- **Lagartija pliométrica con kettlebell:** una mano en el asa de la pesa rusa, fija en el piso, y la otra en el piso. De un impulso, el cuerpo pasa de lado sobre la pesa y cae con la otra mano en el asa.
+  - **Visor:** ahora acepta pesas rusas fijas en el piso, que no se mueven con la mano y llevan el color de pesa en el estilo de catálogo.
+  - **Ajustes medidos:**
+    - al principio la mano quedaba en el piso detrás de la pesa;
+    - inclinar solo el cuerpo hacia la pesa exigía rodar el tronco unos 40° y levantaba un pie;
+    - la combinación final es el cuerpo inclinado 14°, el codo del lado de la pesa doblado 64° y la pierna del lado alto acercada al centro.
+  - **Medido:** la mano queda sobre el asa a 25 cm y a 6 cm del centro, la otra en el piso y los pies a 4 cm de diferencia. Los dos lados son espejo.
+  - Tiene ritmo propio de ejercicio explosivo.
+  - Un valor negativo mal sustituido («--8») lo detectó la revisión de sintaxis antes de compilar.
+- Pasa la medición de técnica y la revisión de 5 cuadros.
+- **Cobertura:** 705 de 711 nombres (99 %); faltan 6. El catálogo llega a 700 ejercicios.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 61.2 MB. La actualización desde la 2.279.0 y el actualizador de Go salen correctos.
+
 ## 29 de diciembre de 2026: versión 2.279.0, tanda 32 (lagartija inclinada con caída)
 **Ejercicio nuevo** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
 - **Lagartija inclinada con caída (depth push-up):** arriba con las manos abiertas sobre dos cajones bajos; empuja, cae con las manos en el piso entre los cajones, baja el pecho y sube de un impulso de regreso a los cajones. Los pies quedan apoyados.
