@@ -2,6 +2,20 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.277.0, tanda 30 (hip thrust en figura cuatro, recuperado)
+**Ejercicio nuevo** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
+- **Hip thrust en figura cuatro con talones elevados y mancuerna** (recuperado; se había dejado fuera en la 2.266.0 porque la pierna cruzada no quedaba sobre la rodilla).
+  - **Medido en el primer intento:** la rodilla derecha iba hacia adentro y el tobillo colgaba 25 cm bajo la rodilla izquierda.
+  - **En figura cuatro,** la rodilla de la pierna cruzada se abre hacia afuera y la rotación externa lleva la espinilla sobre la otra rodilla. Se probaron 6 combinaciones.
+  - **La que funciona:** cadera derecha a +10°, 15° de abducción y 90° de rotación externa. El tobillo queda de 8 a 10 cm sobre la rodilla izquierda durante todo el recorrido, alineado de lado y a menos de 7 cm de profundidad.
+- Pasa la medición de técnica y la revisión de 5 cuadros.
+- **Cobertura:** 701 de 711 nombres (99 %); faltan 10. El catálogo llega a 696 ejercicios.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 61.1 MB. La actualización desde la 2.276.0 y el actualizador de Go salen correctos.
+
 ## 29 de diciembre de 2026: versión 2.276.0, tanda 29 (hip thrust en la máquina real)
 **Ejercicio nuevo** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
 - **Hip thrust en máquina** (recuperado; desde la 2.265.0 solo existía la ficha de la máquina).
