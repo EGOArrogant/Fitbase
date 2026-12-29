@@ -2,6 +2,20 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.276.0, tanda 29 (hip thrust en la máquina real)
+**Ejercicio nuevo** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
+- **Hip thrust en máquina** (recuperado; desde la 2.265.0 solo existía la ficha de la máquina).
+  - La máquina ya tenía modelo 3D: respaldo, plataforma, agarraderas y palanca con cojín y discos. No se grababa con ella porque su único ejercicio era «Hip thrust con barra», que lleva la barra.
+  - Ahora el ejercicio propio, «Hip thrust en máquina», se graba en la máquina, y el cojín sube y baja con la cadera.
+  - El hip thrust con barra no cambia; se revisó en la hoja de 5 cuadros.
+- Pasa la medición de técnica y la revisión de 5 cuadros.
+- **Cobertura:** 700 de 711 nombres (98 %); faltan 11. El catálogo llega a 695 ejercicios.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 61.0 MB. La actualización desde la 2.275.0 y el actualizador de Go salen correctos.
+
 ## 29 de diciembre de 2026: versión 2.275.0, tanda 28 (2 máquinas de palanca con discos)
 **Ejercicios nuevos** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
 - **Press de pecho acostado en máquina de palanca:** el press en banco con las manos en palancas que pivotan detrás de la cabeza.
