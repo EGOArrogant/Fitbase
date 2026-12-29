@@ -2,6 +2,24 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.279.0, tanda 32 (lagartija inclinada con caída)
+**Ejercicio nuevo** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
+- **Lagartija inclinada con caída (depth push-up):** arriba con las manos abiertas sobre dos cajones bajos; empuja, cae con las manos en el piso entre los cajones, baja el pecho y sube de un impulso de regreso a los cajones. Los pies quedan apoyados.
+  - **Primer intento:** un solo cajón al centro. Al bajar, el pecho habría chocado con él, así que se cambió por dos cajones a los lados.
+  - **Medido:**
+    - arriba, las manos quedan sobre la tapa de los cajones (28 cm);
+    - en el vuelo suben 16 cm más;
+    - abajo caen al piso a 18 cm del borde de los cajones y el pecho baja a 32 cm;
+    - al bajar y al subir, la mano pasa por fuera del borde interior.
+  - Tiene ritmo propio de ejercicio explosivo.
+- Pasa la medición de técnica y la revisión de 5 cuadros.
+- **Cobertura:** 704 de 711 nombres (99 %); faltan 7. El catálogo llega a 699 ejercicios.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 61.2 MB. La actualización desde la 2.278.0 y el actualizador de Go salen correctos.
+
 ## 29 de diciembre de 2026: versión 2.278.0, tanda 31 (remo Meadows y burpee en TRX)
 **Ejercicios nuevos** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
 - **Remo Meadows** (recuperado; se había dejado fuera en la 2.265.0 porque el extremo de la barra chocaba con la pierna de adelante).
