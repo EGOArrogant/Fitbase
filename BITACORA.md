@@ -2,6 +2,39 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.269.0, tanda 22 y la zancada caminando (12 ejercicios nuevos)
+**Zancada caminando resuelta** (pendiente técnico desde hace varias versiones)
+- Se hace en el lugar, como la carrera, en cuatro fases: zancada con la izquierda adelante, la derecha pasa al frente, zancada con la derecha y vuelta.
+- **Primer intento:** fijaba la altura de la cadera, pero a mitad del paso el cuerpo bajaba más rápido de lo que se doblaba la pierna de atrás y los dedos se metían 7 cm en el piso.
+- **Ahora:** el visor apoya los pies en cada instante.
+- **Medido:**
+  - el pie de apoyo queda en el piso todo el ciclo;
+  - abajo, la rodilla de atrás llega a 15 cm del piso y la de adelante a unos 90°.
+- Destraba 4 nombres: con peso corporal, con mancuernas, con kettlebells y con barra en la espalda.
+
+**Otros ejercicios nuevos**
+- **Con equipo:**
+  - patada de glúteo en polea sobre banco (pierna estirada);
+  - press antigravedad en banco inclinado, con una barra ligera: la barra olímpica tapaba a la figura con sus discos;
+  - elevación frontal a pull-over acostado;
+  - curl predicador en máquina, con las manijas nuevas.
+- **Sin equipo:**
+  - barridos de isquios;
+  - retracción de cuello sentado;
+  - bajada del escalón a equilibrio (termina con la rodilla arriba);
+  - estiramiento de aductores en zancada lateral.
+- **Equivalencias nuevas:**
+  - la elevación lateral inclinada a una mano cubre su variante en banco;
+  - la elevación de talones en prensa cubre la máquina horizontal de pantorrilla.
+- **Corrección antes de grabar:** en los barridos de isquios el pie de adelante flotaba a 28 cm. Se bajó la flexión de esa cadera y ahora los dos pies quedan en el piso, con la rodilla de adelante a 176°.
+- Los 12 pasan la medición de técnica y la revisión de 5 cuadros.
+- **Cobertura:** 682 de 711 nombres (96 %); faltan 29. El catálogo llega a 677 ejercicios.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 60.5 MB. La actualización desde la 2.268.0 y el actualizador de Go salen correctos.
+
 ## 29 de diciembre de 2026: versión 2.268.0, tanda 21 de la ampliación (16 ejercicios nuevos)
 **Ejercicios nuevos** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
 - **Estiramientos de abdomen:** boca abajo (cobra), de pie, de rodillas y acostado.
