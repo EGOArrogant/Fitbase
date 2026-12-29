@@ -2,6 +2,23 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.274.0, tanda 27 (bicicleta de aire y silla romana lateral)
+**Ejercicios nuevos** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
+- **Bicicleta de aire** (recuperada; se había dejado fuera en la 2.268.0 porque las manijas flotaban).
+  - Las manos ahora van en palancas que pivotan junto al ventilador. Es la misma varilla con agarradera que usan las máquinas de palanca.
+  - Pedalea mientras los brazos empujan y jalan alternados.
+- **Flexión lateral en silla romana a 45°:** de costado, con la cadera sobre el cojín y los pies trabados abajo; el tronco baja hacia el piso y sube un poco más allá de la línea del cuerpo.
+  - Medido: con el giro lateral a 45°, la cabeza va hacia la derecha de la figura y la cadera derecha queda abajo.
+  - El cojín y los apoyos de los pies se calcularon con esas cifras.
+  - Las cajas del visor ahora aceptan un giro de lado (octavo valor), para cojines inclinados hacia un costado.
+- Los 2 pasan la medición de técnica y la revisión de 5 cuadros.
+- **Cobertura:** 697 de 711 nombres (98 %); faltan 14. El catálogo llega a 692 ejercicios.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 60.9 MB. La actualización desde la 2.273.0 y el actualizador de Go salen correctos.
+
 ## 29 de diciembre de 2026: versión 2.273.0, tanda 26 (2 ejercicios en máquina)
 **Ejercicios nuevos** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
 - **Fondos asistidos en máquina:** de rodillas en la plataforma, que sube y baja con el cuerpo, con las manos en las paralelas.
