@@ -2,6 +2,44 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.256.0, tanda 10 (406 ejercicios animados): tronco de lado y ejercicios a una mano
+**Dos mejoras del visor que destraban varios nombres de la lista**
+- **Inclinación lateral del tronco:** antes el tronco solo se doblaba al frente y giraba. Ahora también se inclina de lado, en el maniquí y en la figura realista. Solo cambian los ejercicios que la usan; las animaciones ya publicadas quedan igual.
+- **Cable a una mano:** en polea o TRX, el cable y su agarre pueden ir a una sola mano. Antes siempre iban al punto medio entre las dos.
+
+**Tanda 10 de la lista de MoveKit** (solo el nombre; la ficha, la técnica, la pose y la animación son propias): 25 ejercicios.
+- Tronco: flexión lateral con mancuerna y en polea, molino con mancuerna y con kettlebell, abdominal bicicleta, leñador en polea de arriba abajo y de abajo arriba, corte diagonal semihincado, leñador con banda y zancada con giro de tronco.
+- A una mano en polea:
+  - extensión de tríceps con cuerda;
+  - remo sentado (agarre neutro y supino);
+  - jalón;
+  - extensión sobre la cabeza;
+  - patada de tríceps;
+  - elevación lateral inclinado;
+  - press de pecho;
+  - apertura;
+  - remo para deltoide posterior.
+- A una mano en TRX: remo, press de pecho y curl.
+- Otros: elevación lateral a una mano con banda y elevación lateral inclinado a una mano con mancuerna.
+- Cobertura de la lista: **391 de 711 (55 %)**. Dos nombres repetidos de la lista se registraron en el ejercicio que les corresponde («standing cable chop» y el remo a una mano con agarre neutro).
+
+**Revisión de técnica**
+- Molino: el brazo de la pesa quedaba 55 cm delante del hombro porque el tronco se doblaba al frente.
+  - Se rehízo con el tronco inclinado de lado y el brazo vertical.
+  - Ahora la pesa queda sobre el hombro y la mano libre baja de la rodilla.
+  - El revisor ahora dice hacia dónde se separa la pesa, para ajustarla más rápido.
+- Revisión a ojo. Se corrigió:
+  - Patada de tríceps en polea: la cámara quedaba del lado del brazo libre.
+  - Jalón a una mano: la máquina del jalón ponía su barra larga en una sola mano. Ahora lleva asiento y cojín propios, con el cable a la mano.
+- Animaciones: 406, en unos 16 MB.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: estudio 43, ilustraciones 56, navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 51.1 MB. La actualización desde la 2.255.0 y el actualizador de Go salen correctos.
+
+**Lo que sigue:** tanda 11 (faltan 320 nombres). Con el cable a una mano y la inclinación lateral se pueden hacer varios más de la lista (polea a una mano, giros y laterales).
+
 ## 29 de diciembre de 2026: versión 2.255.0, tanda 9 (381 ejercicios animados) y más de la mitad de la lista
 **Tanda 9 de la lista de MoveKit** (solo el nombre; la ficha, la técnica, la pose y la animación son propias): 25 ejercicios.
 - Peso muerto: rumano a una pierna (sin peso y con mancuernas), con pie de apoyo, cruzado con mancuerna, rumano rápido, rumano con déficit (barra y mancuernas), con déficit, sin peso y bisagra de cadera de práctica.
