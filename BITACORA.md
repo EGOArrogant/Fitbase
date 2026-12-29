@@ -2,6 +2,48 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.266.0, tanda 20 (649 ejercicios animados)
+**Mejoras del visor**
+- **Palo** entre las manos para el pase de hombros y **banda** entre las manos para las dislocaciones.
+- **Mochila** colgada de las manos.
+- **Balón de estabilidad** bajo los pies, que sigue a los talones.
+- **Bandas** del piso a los extremos de la barra.
+- **TRX en un solo pie.**
+
+**Tanda 20 de la lista de MoveKit** (solo el nombre; la ficha, la técnica, la pose y la animación son propias): 17 ejercicios.
+- Movilidad y pruebas:
+  - prueba de Thomas;
+  - apertura de hombro en la pared;
+  - pase de hombros con palo y dislocaciones con banda;
+  - estiramiento de isquios en TRX.
+- Balón: curl femoral con balón y lagartija con pies en balón.
+- Fuerza:
+  - pull-over con banda acostado;
+  - deslizamiento lateral de aductores;
+  - sentadilla con barra y bandas;
+  - sentadilla a una pierna con barra;
+  - hip thrust con talones elevados y mancuerna;
+  - press declinado en Smith;
+  - curl y remo con mochila;
+  - lagartija plus;
+  - jalar el trineo.
+- Cobertura de la lista: **651 de 711 (92 %)**.
+
+**Revisión de técnica**
+- **Tres ejercicios se dejaron fuera** porque no pasaron con técnica correcta. Quedan pendientes:
+  - **Mariposa sentado:** los pies atravesaban el piso con la cadera rotada; tres ajustes no lo corrigieron.
+  - **Sentadilla a extensión de piernas:** el antebrazo atravesaba el piso abajo.
+  - **Hip thrust en figura cuatro:** la pierna cruzada no quedaba sobre la rodilla.
+- **Hip thrust con talones elevados:** el disco quedaba 45 cm delante de los pies. Se midió el pie y se puso bajo los talones.
+- Animaciones: 649, en unos 25 MB.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: estudio 43, ilustraciones 56, navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 59.4 MB. La actualización desde la 2.265.0 y el actualizador de Go salen correctos.
+
+**Lo que sigue:** corregir el giro de las mancuernas en todos los ejercicios. La mancuerna seguirá el eje de los nudillos de la figura, así que con agarre neutro (curl martillo, elevaciones laterales y otros) ya no se verá atravesada. Después, volver a grabar los ejercicios con mancuerna.
+
 ## 29 de diciembre de 2026: versión 2.265.0, tanda 19 (632 ejercicios animados)
 **Mejoras del visor**
 - **Levantamientos olímpicos** armados con posiciones clave enlazadas:
