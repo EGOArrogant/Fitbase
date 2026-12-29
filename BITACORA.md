@@ -2,6 +2,45 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.260.0, tanda 14 (506 ejercicios animados)
+**Mejoras del visor**
+- **Kettlebell sobre el antebrazo** (pendiente técnico resuelto): en los press, la bola descansa por fuera del antebrazo con el asa en la mano. Antes colgaba de la mano aunque el brazo apuntara hacia arriba, así que los press con kettlebell no se podían mostrar bien.
+- **Agarre que cambia durante el movimiento:** una pose puede girar la muñeca (curl Zottman, pronación y supinación) y la mancuerna gira con la mano.
+- **Banco declinado e inclinado alto (60°):** medidos con la figura para que la espalda quede apoyada en el cojín.
+
+**Tanda 14 de la lista de MoveKit** (solo el nombre; la ficha, la técnica, la pose y la animación son propias): 25 ejercicios.
+- Kettlebell: press de banca, press de piso, press inclinado, press de hombro sentado, push press, thruster y press militar a una mano.
+- Banco declinado: press con barra, press con mancuernas, aperturas, press francés, crunch, abdominal completo y crunch con mancuerna tras la cabeza.
+- Banco inclinado alto: press con barra y press con mancuernas en agarre neutro.
+- Otros:
+  - dominadas con agarre neutro (con agarraderas paralelas);
+  - curl Zottman;
+  - lagartija pica;
+  - puente de glúteo con pies elevados y mancuerna;
+  - plancha Copenhague;
+  - sentadilla sissy;
+  - pronación y supinación de antebrazo;
+  - hiperextensión a una pierna;
+  - elevación de rodillas en silla del capitán.
+- Cobertura de la lista: **499 de 711 (70 %)**.
+
+**Revisión de técnica**
+- Medición automática y revisión de cuadros:
+  - **Banco declinado:** la espalda quedaba unos 15 cm sobre el cojín. Se midió la figura y se ajustó el banco.
+  - **Lagartija pica:** la cabeza rozaba el piso abajo; ahora queda justo encima.
+  - **Puente con pies elevados:** se subió la cadera arriba.
+  - **Silla del capitán:** los pies tocaban el piso; se subió el aparato.
+  - **Dominada neutra:** se agregaron las agarraderas paralelas a la anchura de los hombros.
+  - **Press inclinado alto neutro:** las mancuernas ahora giran con el agarre.
+- Animaciones: 506, en unos 20 MB.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: estudio 43, ilustraciones 56, navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 54.7 MB. La actualización desde la 2.259.0 y el actualizador de Go salen correctos.
+
+**Pendiente técnico nuevo:** las mancuernas de los demás ejercicios con agarre neutro (curl martillo, press neutro) todavía se dibujan atravesadas. Se puede corregir con el mismo giro y volver a grabar esos ejercicios.
+
 ## 29 de diciembre de 2026: versión 2.259.0, tanda 13 (481 ejercicios animados)
 **Mejoras del visor**
 - El cuerpo se puede desplazar de lado, como en la lagartija arquero.
