@@ -2,6 +2,45 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 30 de diciembre de 2026: versión 2.293.0, 22 recetas nuevas e intercambio entre desayuno y cena
+**Pedido del dueño:** más recetas (proteína con frutos rojos, helados nutritivos, pizzas saludables) y comidas que sirvan de desayuno o de cena.
+
+**22 recetas nuevas** (el catálogo pasa de 1,116 a 1,138):
+- **Proteína con frutos rojos (8):** avena cremosa con proteína, frutos rojos y chía, overnight oats, hot cakes de avena y proteína con zarzamoras, pudín de chía con frambuesas, licuado post-entreno, smoothie bowl de arándanos, cottage con fresas y almendras, y yogur griego con frutos rojos y chía.
+- **Helados nutritivos (7):** de plátano y cacao con proteína, de frutos rojos y yogur griego, paletas de yogur y fresa, de mango y proteína, de crema de cacahuate y plátano, sorbete de zarzamora y helado proteico de chocolate con requesón. Ninguno lleva azúcar añadida salvo una cucharadita de miel en algunos.
+- **Pizzas saludables (7):** base de coliflor con pollo, tortilla integral con pavo y champiñones, pan pita con atún, pizza de desayuno de avena y claras, pizzetas de calabacita, margarita en pan pita integral y camarón en tortilla integral.
+- Todas llevan medida casera, pasos y consejos, con ingredientes de la base de alimentos (fuentes USDA y SMAE). Las kcal y los macros se calculan solos. Ejemplo: la avena cremosa con proteína tiene 432 kcal y 39.6 g de proteína.
+- Etiquetas nuevas para buscarlas: «frutos rojos», «helado nutritivo» y «pizza saludable».
+
+**Intercambio entre desayuno y cena:**
+- Las recetas con la etiqueta «desayuno o cena» (8 de las nuevas) salen como opción en los dos tiempos: en el plan del día, en el menú semanal y en «Mi día».
+- Las demás siguen solo en su tiempo.
+- Prueba interna nueva del servidor `recetas_intercambio_test.go`: comprueba los dos sentidos y que las recetas sin la etiqueta no se mezclen.
+
+**Fotos realistas de los platillos (investigación, sin cambios en la app):**
+- **Generador gratuito sin registro (Pollinations):**
+  - funciona, pero pone una marca de agua «pollinations.ai» aunque se pida sin ella;
+  - permite una imagen cada 45 segundos por red;
+  - el realismo es medio; se le mostró al dueño una foto de prueba.
+- **Openverse (fotos con licencia libre):** pide registro.
+- **Wikimedia Commons:** responde, pero pocas fotos coinciden exactamente con cada platillo.
+- **Hugging Face:** pide una clave para generar.
+- **No se usó ninguna imagen en la app.** El dueño decide entre:
+  1. crear una cuenta gratuita en el generador para quitar la marca y el límite;
+  2. una clave de Hugging Face;
+  3. dejar la app sin fotos por ahora.
+- La clave se guardaría en el formulario seguro, nunca por chat.
+
+Revisión de diseño: la ficha de receta nueva se revisó en celular. Muestra la etiqueta «desayuno o cena», los alérgenos, las medidas caseras, la preparación y los consejos.
+
+**Pruebas**
+- **La prueba de recetas detectó 2 errores, ya corregidos:**
+  - un nombre repetido: ya existía «Avena proteica con frutos rojos» y la nueva se llama «Avena cremosa con proteína, frutos rojos y chía»;
+  - el sorbete de zarzamora estaba marcado «vegano» pero lleva miel: se quitó la etiqueta.
+- También se quitó «sin azúcar añadida» de las recetas que llevan miel.
+- Después de corregir: recetas 231/0, Mi día 37/0, comer y menú sin fallas, y prueba interna del servidor correcta. El resto de las pruebas pasó sin fallas (navegación 464, máquinas 3D 1022).
+- Diagnóstico: 30 pruebas, 0 fallas y 2 avisos. Paquete de 61.3 MB. La actualización desde la 2.292.0 y el actualizador de Go salen correctos.
+
 ## 30 de diciembre de 2026: versión 2.292.0, registro rápido de la sesión en el celular
 **Pedido del dueño** (diseño aprobado): algo fácil para registrar la sesión en el celular cuando uno está cansado entre series, sin aburrir.
 
