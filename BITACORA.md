@@ -2,6 +2,70 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 30 de diciembre de 2026: versión 2.288.0, revisión de diseño de toda la app
+**Revisor de diseño** (`qa/revisor_diseno.js`, ya en el repositorio)
+- Recorre todas las pantallas del buscador como cliente y como entrenador, a 1280 px (computadora) y a 390 px (celular). Busca:
+  - páginas que se desbordan a los lados;
+  - elementos que se salen de su tarjeta, celda o botón;
+  - textos recortados con «…»;
+  - textos encimados con otros textos o campos;
+  - elementos fuera de la ventana.
+- **Primera pasada:** 19 combinaciones de pantalla y ancho con hallazgos; las demás salieron limpias.
+
+**Errores reales corregidos:**
+- **Menú semanal:** en la lista de compras, la casilla quedaba encima del texto («jitomate, cala☐, espinaca»). Otra regla le quitaba su posición fija. Ahora tiene su propia columna a la derecha, centrada.
+- **Panel del entrenador, en celular:** el motivo «PAR-Q+ con respuesta «Sí»…» se cortaba en seco y quedaba tapado por el botón «Escribir». En un contenedor flexible el «…» no se dibuja. Ahora parte en renglones y se lee completo.
+- **Sesión, en celular:** «Elevaciones laterales con mancuernas» se cortaba con «…». Ahora el nombre se lee en hasta dos renglones.
+
+**Falsas alarmas descartadas** (el revisor ya no las cuenta):
+- textos solo para lectores de pantalla («Buscar», «pendiente»);
+- campos de texto, como el enlace de invitación, que por naturaleza se desplazan;
+- títulos de recetas recortados a propósito a dos renglones;
+- tarjetas de Alimentos y Recetas fuera de la vista: usan `content-visibility:auto`, el navegador no las dibuja y sus medidas son provisionales. El revisor ahora las obliga a dibujarse antes de medir.
+
+**Resultado:** segunda pasada completa con **0 hallazgos** en todas las pantallas, en computadora y en celular. Las capturas de las tres correcciones se revisaron a ojo.
+
+Archivos: `static/css/escritorio.css` y `qa/revisor_diseno.js`.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 61.3 MB. La actualización desde la 2.287.0 y el actualizador de Go salen correctos.
+
+## 30 de diciembre de 2026: pedidos nuevos del dueño y ejemplos de diseño
+**Pedidos (en orden de llegada):**
+1. **Revisar errores de diseño en cada cambio:** nombres bien puestos, nada fuera de su cuadro.
+   - Se creó un revisor automático que busca desbordes, elementos fuera de su cuadro, textos recortados y textos encimados. Se usa desde la 2.287.0.
+2. **Toda rutina con su estructura completa:**
+   - movilidad, calentamiento, sesión y vuelta a la calma;
+   - recomendaciones para preparar el cuerpo y para el final del día (meditación, movilidad, sueño);
+   - todo según el sondeo y las preferencias del cliente, para el progreso físico, alimenticio, emocional y psicológico;
+   - siempre como recomendación educativa, sin diagnóstico, y sugiriendo consultar a un profesional.
+3. **«Mi día» con los horarios del cliente:** desayuno, colaciones, pre-entreno, movilidad, calentamiento, sesión, descanso del cuerpo, post-entreno, Zen y cena. Debe registrar y adaptar la nutrición y la rutina.
+4. **Más recetas:** proteína con frutos rojos, helados nutritivos y pizzas saludables. También comidas que sirvan para el desayuno y viceversa.
+5. **Fotos realistas de los platillos,** no minimalistas.
+   - El dueño autoriza un generador de imágenes.
+   - Pendiente: falta un servicio gratuito o una clave. La clave la crea el dueño y se guarda en el formulario seguro; nunca por chat.
+6. **Registro rápido de la sesión en el celular:** fácil cuando uno está cansado entre series, sin aburrir.
+
+**Ejemplos de diseño entregados al dueño para su aprobación** (todavía no están en la app):
+- **«Mi día»** en computadora y en celular, con una clienta ficticia. Lleva:
+  - una línea de tiempo con sus horarios;
+  - el pre-entreno que evita la cafeína si quedan menos de 6 horas para dormir;
+  - la movilidad elegida según los músculos del día y el calentamiento RAMP con series de aproximación;
+  - la vuelta a la calma, la cena como post-entreno, Zen según el sondeo y la preparación del descanso;
+  - el panel «Mis horarios» y «Para descansar prefiero»;
+  - «¿Cómo te sientes hoy?» con un aviso legal y la Línea de la Vida (800 911 2000).
+- **Registro rápido en celular** (3 pantallas):
+  1. Un toque por serie, con el peso y las repeticiones sugeridos, ± grandes y 3 caras para el RIR.
+  2. Descanso automático con la siguiente serie y un consejo.
+  3. Resumen con récord y botón directo a la vuelta a la calma.
+- Los dos pasaron el revisor de diseño. Se corrigieron:
+  - un número partido en celular;
+  - «Serie 2 de 3» partido por la sugerencia;
+  - un atajo en dos renglones;
+  - una promesa que una app web no puede cumplir: el cronómetro en la pantalla bloqueada. Se cambió por mantener la pantalla encendida.
+
 ## 30 de diciembre de 2026: versión 2.287.0, la tabla de Mi programa cabe completa en computadora
 **Problema:** en computadora, a 1280 px y con la columna lateral, la tabla de cada día vive en un espacio de 541 px pero medía de 854 a 889 px.
 - Las columnas Reps máx, RIR, Descanso y los botones quedaban fuera de la vista y había que desplazar la tabla de lado.
