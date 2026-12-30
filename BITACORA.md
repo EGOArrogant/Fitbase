@@ -2,6 +2,43 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 30 de diciembre de 2026: versión 2.287.0, la tabla de Mi programa cabe completa en computadora
+**Problema:** en computadora, a 1280 px y con la columna lateral, la tabla de cada día vive en un espacio de 541 px pero medía de 854 a 889 px.
+- Las columnas Reps máx, RIR, Descanso y los botones quedaban fuera de la vista y había que desplazar la tabla de lado.
+- Cada columna numérica ocupaba 92 px para un número de 1 a 3 cifras.
+
+**Solución:** cuando el espacio de la tabla mide menos de 700 px, cada ejercicio queda en una fila compacta.
+- La fila lleva el nombre con su grupo muscular abajo, los cinco campos de 50 px y los botones de quitar y «Cambiar». Los encabezados van arriba.
+- Se usa una consulta de contenedor: se decide por el ancho real de la tabla, no por el de la pantalla. Con una pantalla más ancha, donde la tabla sí cabe, se ve igual que antes.
+- «Cambiar» se abre como una ventanita sobre la fila, sin empujar el resto.
+- El celular conserva su diseño de tarjetas.
+
+**Probado y descartado:** usar en computadora el diseño de tarjetas del celular. Todo cabía, pero la página crecía de unos 5,000 a 9,780 px.
+
+**Comprobado:**
+- A 1280 px las 4 tablas miden lo mismo que su espacio (541 px). La página mide 5,521 px y todos los campos quedan a la vista.
+- A 390 px (celular) siguen las tarjetas de 3 columnas, sin desbordar.
+- En el navegador: el menú «Cambiar» se ve, «Quitar» deja 27 de 28 filas y «Sustituir» cambia el ejercicio.
+- Las miniaturas que parecían vacías en las capturas sí cargan: lo hacen al bajar la página. Las 28 cargan.
+
+**Revisión de diseño (pedida por el dueño: nombres bien puestos, nada fuera de su cuadro):**
+- Se escribió un revisor automático de diseño. Busca:
+  - páginas que se desbordan a los lados;
+  - elementos que se salen de su tarjeta, celda o botón;
+  - textos recortados con «…»;
+  - textos encimados con otros textos o campos;
+  - elementos fuera de la ventana.
+- En la fila compacta encontró **13 nombres de ejercicio encimados con el primer campo**. La causa era una regla de `escritorio.css` que obligaba a la primera columna a medir 230 px. Se corrigió: los nombres largos parten en renglones dentro de su columna.
+- También se arregló:
+  - «Reps mín», «Reps máx» y «Descanso (s)» se veían pegados o partidos a media palabra; ahora van en dos renglones completos;
+  - la primera letra de «Ejercicio» quedaba tapada por la sombra de desplazamiento.
+- **Resultado:** 0 hallazgos en Mi programa a 1280 px y a 390 px. Entrenar 29/0 y navegación 464/0 después de estos ajustes.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- La actualización desde la 2.286.0 y el actualizador de Go salen correctos.
+
 ## 30 de diciembre de 2026: versión 2.286.0, hueco en Mi programa, fuentes plegadas en Zen y más cifras al día
 Sigue la revisión de menos texto y equilibrio visual. Se tomaron capturas de página completa de Mitos, Zen, Hábitos, Mi programa y Evaluación.
 
