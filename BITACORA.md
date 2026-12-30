@@ -2,6 +2,43 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 30 de diciembre de 2026: versión 2.294.0, «Cambiar» receta en Mi día, accesos en Inicio y ánimo en la ficha del entrenador
+**«Cambiar» en cada comida de «Mi día»:**
+- Cada comida tiene «Ver receta» y «Cambiar». «Cambiar» abre 3 o 4 opciones con sus kcal y proteína ya ajustadas a ese tiempo del plan. En desayuno y cena incluye una receta del otro tiempo marcada «de cena» o «de desayuno»; viene de la etiqueta «desayuno o cena» de la 2.293.0.
+- **La receta elegida:**
+  - reemplaza a la sugerida y queda marcada «elegida por ti»;
+  - se recuerda solo por hoy; mañana vuelve la sugerencia del plan;
+  - la primera opción del menú siempre es volver a la sugerida.
+- El servidor solo acepta recetas compatibles con ese tiempo y con las alergias y la dieta del cliente; cualquier otra se rechaza.
+- **El entrenador** ve en el día de su cliente la receta elegida, con la marca «elegida por el cliente», sin poder cambiarla.
+
+**Accesos en Inicio:**
+- Junto al botón principal («Empezar…» o «Registrar comida») hay un botón «Mi día».
+- En la tarjeta del entrenamiento de hoy, «Registro rápido» queda al lado de «Empezar sesión».
+
+**Ficha del entrenador, tarjeta nueva «Ánimo y descanso»:**
+- Ánimo de los últimos 7 días con caras y el promedio.
+- Si el ánimo estuvo bajo en 2 de los últimos 3 días, aparece un aviso amable: preguntarle cómo está y, si sigue así, sugerirle un profesional de salud mental (sin diagnosticar).
+- Muestra cómo prefiere descansar y avisa si todavía no elige.
+- Botón «Ver su día».
+
+**Revisión de diseño:**
+- Revisor: 0 hallazgos en /app, /mi-dia, /coach/cliente/2 y /coach/cliente/2/mi-dia, a 1280 y a 390 px.
+- **A ojo, en las capturas:**
+  - «Ver receta» y «Cambiar» no se veían como botones (blanco sobre blanco). Ahora tienen borde y fondo, y una flecha que indica si el menú está abierto;
+  - la etiqueta de descanso de la ficha ocupaba dos renglones y se acortó.
+- Comprobado en celular: el menú de opciones abierto y los botones de Inicio no se salen de la pantalla.
+
+**Pruebas:** `qa/prueba_mi_dia.js` sube de 37 a **59** comprobaciones: el cambio de receta, el acceso de Inicio y lo que ve el entrenador.
+- Todas las pruebas pasan sin fallas (navegación 464, máquinas 3D 1022). Diagnóstico: 30 pruebas, 0 fallas y 2 avisos. Paquete de 61.3 MB. La actualización desde la 2.293.0 y el actualizador de Go salen correctos.
+
+**Fotos de platillos:**
+- El dueño creó su cuenta gratuita y la clave se guardó en el formulario seguro.
+- La clave funciona, pero hoy no tiene permiso para imágenes. El dueño debe activarlo en su cuenta (Keys → permisos → Image).
+- El dueño activó el permiso de imágenes: el generador ya produce fotos realistas sin marca de agua. Se hicieron 4 de prueba (avena con frutos rojos, helado de plátano y cacao, pizza de coliflor y huevos con frijoles).
+- En la de huevos salió un huevo estrellado en lugar de revueltos: cada foto se revisará contra su receta antes de entrar a la app.
+- Todavía no se usa ninguna imagen en la app; se espera que el dueño apruebe el estilo.
+
 ## 30 de diciembre de 2026: versión 2.293.0, 22 recetas nuevas e intercambio entre desayuno y cena
 **Pedido del dueño:** más recetas (proteína con frutos rojos, helados nutritivos, pizzas saludables) y comidas que sirvan de desayuno o de cena.
 
