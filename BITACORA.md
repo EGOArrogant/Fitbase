@@ -2,6 +2,25 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 30 de diciembre de 2026: versión 2.284.0, brazos de palanca en 4 máquinas
+**Por qué:** es la tarea abierta de las máquinas de palanca. Revisé los 16 ejercicios de máquina o Smith sin modelo 3D propio.
+- **Los 8 de Smith ya estaban bien.** En sus videos se ve la Smith detallada y la barra va en las manos.
+  - La hoja de revisión rápida no carga la máquina y hacía parecer que la barra quedaba en el piso. No era un error de la app.
+- **En 4 de máquina las manos se movían sin nada que las sostuviera.** Ahora tienen brazo de palanca con agarradera, que gira en su eje y acompaña a la mano.
+  - Tomé las medidas del codo, la mano y el hombro de la figura para poner cada eje donde lo pone la máquina real.
+  - **Curl predicador en máquina:** eje junto al codo, a su altura. Tiene patrón propio, para no cambiar el curl predicador con barra ni el de mancuernas.
+  - **Extensión de tríceps en máquina:** eje junto al codo.
+  - **Pull-over en máquina:** eje a la altura del hombro; los brazos suben por encima de la cabeza y bajan al frente.
+  - **Fondos en máquina (sentado):** brazos cortos a los lados del asiento, con el eje a la altura de la cadera.
+    - El primer intento, con el eje abajo al frente, hacía que las barras parecieran bastones junto a las piernas y se descartó.
+- Los 4, y el curl predicador con barra, pasan la medición de técnica y se volvieron a grabar.
+- Siguen con accesorios genéricos, porque su forma sí corresponde: rotación de tronco, sentadilla sissy, press acostado y peso muerto rumano de palanca.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 61.3 MB. La actualización desde la 2.283.0 y el actualizador de Go salen correctos.
+
 ## 29 de diciembre de 2026: versión 2.283.0, revisión de accesorios en los ejercicios ya publicados
 **Revisión** (pendiente anotado en la 2.247.0: ejercicios sin su accesorio)
 - Revisé en hojas de cuadros los 46 ejercicios con banda, bosu, silla, pared o cuerda.
