@@ -2,6 +2,50 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 30 de diciembre de 2026: versión 2.292.0, registro rápido de la sesión en el celular
+**Pedido del dueño** (diseño aprobado): algo fácil para registrar la sesión en el celular cuando uno está cansado entre series, sin aburrir.
+
+**Pantalla nueva «Registro rápido»:** botón principal arriba en la sesión, o en `/sesion/rapido`.
+- **Un toque por serie:**
+  - la pantalla ya trae el peso que conviene cargar hoy según la progresión y las repeticiones mínimas del rango;
+  - si hizo otra cosa, corrige con botones grandes (−2.5, +2.5, −1, +1);
+  - dice cómo se sintió con 3 caras: fácil (RIR 3), justa (RIR 2) o al límite (RIR 0);
+  - atajos: «Repetir» guarda otra serie igual, «Otra cosa» lleva a la sesión normal y «Saltar» pasa al siguiente ejercicio.
+- **El descanso empieza solo:**
+  - cronómetro en anillo con el tiempo de descanso de cada ejercicio, ±30 s y «Ya estoy listo»;
+  - vibra 10 s antes de terminar, donde el celular lo permite;
+  - muestra la serie que sigue con un consejo: si fue fácil, sube 2.5 kg; si llegó al límite antes de su rango, mantener o bajar;
+  - un consejo corto de técnica y «Deshacer» por si se equivocó.
+- **Al terminar:** resumen con series, kg totales y minutos, la lista por ejercicio y un botón al cardio y la vuelta a la calma de la sesión completa.
+- **Pantalla encendida** con Wake Lock mientras registra, si el navegador lo permite.
+- **Dictado por voz** solo en los celulares compatibles («47.5 por 5, justa»). El botón no aparece donde no funciona.
+- **Mismo lugar que la sesión normal:** las series quedan en la misma tabla. La sesión normal, el progreso y el entrenador (actividad y ficha) las ven igual, y el día queda como entrenado.
+- **Nuevo dato del servidor:** el peso sugerido de cada ejercicio (subir, mantener, bajar 5 %, primera vez o semana de descarga). Antes solo existía el último peso cargado.
+
+**Revisión de diseño:**
+- Revisor: 0 hallazgos en /sesion/rapido y /sesion, a 1280 y a 390 px.
+- **A ojo, en las capturas:**
+  - el peso grande no coincidía con la sugerencia (102.5 contra «sube a 107.5»). Ahora se precarga el sugerido;
+  - «Serie 1 de 3» se partía junto a la sesión anterior. La sesión anterior va debajo y más corta;
+  - había dos botones de regresar y quedó uno;
+  - el consejo terminaba en punto y coma.
+- Comprobado: al bajar hasta el final, la barra inferior del celular no tapa nada en registro rápido, Mi día, chat y sesión. La barra de avance del resumen llega al 100 %.
+
+**Prueba nueva** `qa/prueba_registro_rapido.js`: **24/0**. Revisa:
+- el botón en la sesión, el peso sugerido precargado, ± y un toque;
+- que la serie se guarde con peso, repeticiones y RIR;
+- el descanso automático, deshacer, la cara «fácil» con su +2.5 kg, «Ya estoy listo», «Repetir» y «Saltar»;
+- el resumen con su botón, el día entrenado, que la sesión normal vea las series y las validaciones.
+
+Archivos:
+- `servidor_go/sesion_rapido.go`, `plantillas/sesion_rapido.html`, `static/js/rapido.js`, `static/css/rapido.css` y `modulos/sesion_rapido.py`;
+- cambios en `entrenamiento.go` (peso sugerido), `main.go`, `vistas.go` y `plantillas/sesion.html`.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: registro rápido 24, Mi día 37, sesión completa 24, chat 27, navegación 464 y máquinas 3D 1022.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 61.3 MB. La actualización desde la 2.291.0 y el actualizador de Go salen correctos.
+
 ## 30 de diciembre de 2026: versión 2.291.0, «Mi día» con los horarios del cliente
 **Pedido del dueño** (ejemplo aprobado): el día completo con los horarios del cliente. Incluye desayuno, colaciones, pre-entreno, movilidad, calentamiento, sesión, cardio, preparación para descansar, post-entreno, Zen y cena, adaptado con el sondeo y cuidando también lo emocional sin salir de lo legal.
 
