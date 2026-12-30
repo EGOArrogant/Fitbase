@@ -2,6 +2,25 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 29 de diciembre de 2026: versión 2.283.0, revisión de accesorios en los ejercicios ya publicados
+**Revisión** (pendiente anotado en la 2.247.0: ejercicios sin su accesorio)
+- Revisé en hojas de cuadros los 46 ejercicios con banda, bosu, silla, pared o cuerda.
+- **Ya estaban bien:**
+  - paredes, cuerda para saltar, balón del lanzamiento a la pared y cajón de la lagartija inclinada;
+  - bosu (lagartija, plancha, sentadilla y equilibrio);
+  - bandas de manos a pies, de rodillas y de tobillos, y bandas ancladas a un poste.
+- **Dos ejercicios no tenían banda** y se movían en el aire. Se corrigieron:
+  - **Press de pecho con banda:** las bandas salen de dos postes detrás de la persona, por fuera de los hombros, y pasan junto a la axila.
+    - El primer intento con un solo poste al centro hacía que la banda atravesara el pecho.
+    - Tiene patrón propio, para no cambiar el «Pase de pecho con balón», que usa el mismo movimiento.
+  - **Rotación externa de hombro con banda:** la banda va entre las dos manos, con los codos a 90°.
+- Los dos pasan la medición de técnica, igual que el pase de pecho con balón, y se volvieron a grabar.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 61.3 MB. La actualización desde la 2.282.0 y el actualizador de Go salen correctos.
+
 ## 29 de diciembre de 2026: versión 2.282.0, tanda 35 (eversión de tobillo)
 **Ejercicio nuevo** (de la lista pública de MoveKit se toma solo el nombre; la ficha, la técnica y la pose son propias)
 - **Eversión de tobillo con banda:** sentado con la pierna estirada y la banda alrededor del pie, anclada hacia adentro; la planta gira hacia afuera sin mover la rodilla.
