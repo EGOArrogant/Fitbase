@@ -2,6 +2,62 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 30 de diciembre de 2026: versión 2.289.0, chat entre entrenador y cliente con videollamada inmediata
+**Pedido del dueño:** chat de entrenador a cliente y videollamadas que funcionen. Además, que el entrenador vea todo lo del cliente.
+
+**Lo que ya existía:**
+- Videollamada 1 a 1 desde la Agenda, con WebRTC. FitBase solo conecta a los dos y el audio y el video van directo entre ellos.
+- Tiene un chat durante la llamada.
+
+**Lo que faltaba:**
+- Una conversación de ida y vuelta.
+- Antes, el entrenador mandaba avisos o comentarios y el cliente respondía desde «Mi equipo».
+
+**Chat nuevo** (menú Tu día › Chat):
+- **Cliente:** entra directo a la conversación con su entrenador.
+- **Entrenador:** ve la lista de sus clientes, ordenada por el último mensaje, con la vista previa y el número de mensajes sin leer.
+- **Funcionamiento:**
+  - los mensajes llegan sin recargar: se piden cada 3 segundos, o cada 15 si la pestaña está en segundo plano;
+  - ✓ enviado y ✓✓ leído;
+  - Enter envía y Shift+Enter hace un renglón nuevo;
+  - el otro recibe **un solo aviso** en la campana mientras tenga mensajes sin leer de esa persona, y al abrir la conversación el aviso se marca leído.
+- **«Videollamada ahora»:**
+  - crea una cita de video confirmada que empieza en ese momento, con la misma sala de la Agenda;
+  - lleva al que la pidió a la sala, y el otro ve en el chat el botón «Entrar a la videollamada» y recibe un aviso.
+- **Accesos:**
+  - botón «Chat» como acción principal en la ficha del cliente que ve el entrenador;
+  - en el inicio del cliente, «Mensaje de tu entrenador» muestra el último mensaje del chat, y «Responder» abre la conversación.
+- **Permisos:** solo el cliente y su entrenador (usuarios.coach_id) ven la conversación. Cualquier otra persona recibe «no encontrado», también en la ruta de mensajes nuevos.
+- **Datos:** tabla nueva `chat_mensajes`. Se crea sola en las instalaciones existentes, sin tocar otros datos.
+- **Sin servicios externos ni costos:** todo pasa por el servidor de FitBase.
+
+**Videollamada en redes difíciles:** en algunas redes corporativas o de ciertas compañías de celular hace falta un servidor de relevo (TURN). FitBase ya acepta uno configurado, pero instalarlo o contratarlo queda **pendiente del dueño**; no se simula.
+
+**Revisión de diseño:**
+- En celular el nombre del entrenador se cortaba junto a «Videollamada ahora». Ahora el botón dice «Video» con un ícono de cámara.
+- Los nombres de los clientes y las vistas previas se leen en hasta dos renglones.
+- Se dejó espacio para que el botón «+» de la barra inferior no tape la caja de escribir.
+- El revisor ahora solo mide la parte visible del texto en elementos que recortan lo que sobra.
+- Resultado: 0 hallazgos en /chat y en la conversación, a 1280 y a 390 px, como cliente y como entrenador.
+
+**Prueba nueva** `qa/prueba_chat.js`: **27/0**. Revisa:
+- envío y recepción sin recargar, guardado en la base y un solo aviso;
+- contador de sin leer y marcas de leído en los dos lados;
+- botón Chat en la ficha y «Responder» del inicio;
+- videollamada ahora (cita confirmada, sala para los dos);
+- permisos y que no haya errores de JavaScript.
+
+Archivos:
+- `servidor_go/chat.go`, `plantillas/chat.html` y `static/js/chat.js`;
+- cambios en `main.go`, `vistas.go`, `coach_cliente.go`, `hoy.go`, `dashboard.html`, `static/css/app.css`, `db.py`, `navegacion.py` y `modulos/chat.py` (solo declara las rutas).
+
+**Siguiente:** que el entrenador vea en la ficha del cliente cada función nueva («Mi día», cardio, ánimo), conforme se vayan construyendo.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas, con la nueva del chat (27/0), navegación 464 y máquinas 3D 1022.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 61.3 MB. La actualización desde la 2.288.0 y el actualizador de Go salen correctos.
+
 ## 30 de diciembre de 2026: versión 2.288.0, revisión de diseño de toda la app
 **Revisor de diseño** (`qa/revisor_diseno.js`, ya en el repositorio)
 - Recorre todas las pantallas del buscador como cliente y como entrenador, a 1280 px (computadora) y a 390 px (celular). Busca:
