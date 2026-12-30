@@ -2,6 +2,66 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 30 de diciembre de 2026: versión 2.291.0, «Mi día» con los horarios del cliente
+**Pedido del dueño** (ejemplo aprobado): el día completo con los horarios del cliente. Incluye desayuno, colaciones, pre-entreno, movilidad, calentamiento, sesión, cardio, preparación para descansar, post-entreno, Zen y cena, adaptado con el sondeo y cuidando también lo emocional sin salir de lo legal.
+
+**Pantalla nueva «Mi día»** (menú Tu día › Mi día). Arriba, tres contadores: comidas registradas, kcal de hoy y ejercicios hechos. Debajo, una línea de tiempo en orden de hora:
+- **Al despertar:** movilidad de 3 minutos y agua.
+- **Comidas del plan del día:** de 3 a 6 tiempos según su sondeo, con receta, kcal y proteína, y ✓ cuando ya está en el diario. La receta cambia cada día.
+  - Una nota arriba recuerda que cualquier receta se puede cambiar por otra del mismo tiempo o de otro.
+- **Pre-entreno:**
+  - la comida que cae 45 min a 3 h antes de entrenar hace de pre-entreno; si no hay, se agrega uno 75 min antes;
+  - si entrena al poco de despertar, va 10 min después de despertar y es algo ligero;
+  - **sin cafeína** si quedan menos de 6 h entre el entrenamiento y la hora de dormir.
+- **Entrenamiento (día que toca en su programa):** movilidad, calentamiento, sesión (con «Empezar» o «Continuar»), cardio final y vuelta a la calma. Sale de la sesión completa de la 2.290.0.
+- **Día de descanso:** descanso activo con caminata y enlace a Zen.
+- **Post-entreno:** si la cena cae hasta 2 h después de terminar, la cena es el post-entreno; si no, hay colación post-entreno cuando su reparto la tiene.
+- **Zen**, 50 min antes de dormir, según lo que prefiere para descansar (yoga suave, meditación, respiración, movilidad, caminar o lectura). Si su estrés de los últimos días está alto, se lo dice.
+- **Preparar el descanso** (30 min antes, con su meta de sueño) y **dormir**.
+
+**Panel lateral:**
+- **«Mis horarios»:**
+  - despertar, desayuno, colación, comida, colación de la tarde, entreno, cena y dormir;
+  - si no los ha ajustado, salen del sondeo (desayuno, comida y cena), de suplementación (hora de entrenar) y del registro de sueño;
+  - se guardan en `perfil.mi_dia`; **el sondeo original no se modifica**.
+- **«Para descansar prefiero»** (varias opciones).
+- **«¿Cómo te sientes hoy?»:**
+  - cinco caras;
+  - se guarda en `registros.animo`, la misma del registro diario;
+  - un consejo amable según la respuesta;
+  - el aviso legal y la Línea de la Vida (800 911 2000) siempre a la vista.
+
+**El entrenador lo ve:**
+- botón «Mi día» en la ficha del cliente;
+- abre el mismo día del cliente, sin poder editarlo, con sus horarios, su ánimo y su sesión;
+- solo su entrenador puede abrirlo.
+
+**Revisión de diseño:**
+- **El revisor encontró:** una proteína con decimales de sobra («P 39.400000000000006 g») que además se salía del recuadro. Se redondea a un decimal.
+- **A ojo, en las capturas:**
+  - en «Mis horarios» las etiquetas quedaban encima de los campos y la hora no cabía. Ahora son dos columnas parejas;
+  - en «Para descansar prefiero» y en «Tu cardio» de la sesión las casillas salían enormes por el estilo general de formularios. Ya se ven como las demás;
+  - en celular un título se partía a media palabra («Enfrijolada / s»). La etiqueta de kcal va debajo del título;
+  - la nota de cambiar recetas se repetía en cada comida. Ahora sale una sola vez;
+  - las kcal llevan separador de miles.
+- Resultado: 0 hallazgos en «Mi día» y en la vista del entrenador, a 1280 y a 390 px.
+
+**Prueba nueva** `qa/prueba_mi_dia.js`: **37/0**. Revisa:
+- día de entrenamiento con todas sus partes en orden, pre-entreno, cena post-entreno y sin cafeína;
+- cambio de horarios (el entrenamiento se mueve, la colación pasa a pre-entreno, se quita el aviso de cafeína y el pre-entreno no cae antes de despertar);
+- Zen según preferencia, ánimo guardado con consejo y aviso legal;
+- día de descanso;
+- la vista del entrenador y los permisos.
+
+Archivos:
+- `servidor_go/midia.go`, `plantillas/mi_dia.html` y `modulos/mi_dia.py` (solo declara las rutas);
+- cambios en `main.go`, `vistas.go`, `coach_cliente.go`, `navegacion.py` y `static/css/app.css`.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: Mi día 37, sesión completa 24, chat 27, navegación 464 y máquinas 3D 1022.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 61.3 MB. La actualización desde la 2.290.0 y el actualizador de Go salen correctos.
+
 ## 30 de diciembre de 2026: versión 2.290.0, sesión completa con cardio final elegido para cada cliente
 **Pedido del dueño:** toda rutina con movilidad, calentamiento, sesión y preparación del cuerpo para descansar. Al terminar las pesas, un cardio elegido según dolores, fracturas, dificultades, objetivo y tiempo.
 
