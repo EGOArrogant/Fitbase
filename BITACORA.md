@@ -2,6 +2,35 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 30 de diciembre de 2026: versión 2.286.0, hueco en Mi programa, fuentes plegadas en Zen y más cifras al día
+Sigue la revisión de menos texto y equilibrio visual. Se tomaron capturas de página completa de Mitos, Zen, Hábitos, Mi programa y Evaluación.
+
+**Mi programa: hueco de 900 px corregido**
+- Entre «Guardar cambios» y «Agregar ejercicio» había un espacio en blanco de unos 900 píxeles.
+- **Causa:** cada ejercicio tiene dos formularios ocultos (quitar y sustituir). La columna separa a sus elementos con 16 px, y con 28 ejercicios esos 56 formularios vacíos sumaban el hueco.
+- Ahora van todos en un solo contenedor oculto. La página baja de 5,895 a 4,999 píxeles de alto.
+- **Comprobado en el navegador:**
+  - «Quitar» deja 27 de 28 filas.
+  - «Sustituir» cambia «Remo con barra» por el sustituto elegido.
+  - La prueba de Entrenar pasa: 29/0.
+
+**Zen:** el aviso de seguridad («Muévete sin dolor…») sigue a la vista. La lista de fuentes, que ocupaba un párrafo largo al final, va plegada en «Fuentes». La página baja de 630 a 492 palabras.
+
+**Cifras al día:**
+- La bienvenida de Entrenar decía «más de 300 ejercicios animados»; ahora dice «más de 700».
+- La Guía decía «Más de 200 artículos»; hay 1,237 y ahora dice «Más de 1,000». También se cambió en inglés y francés.
+
+**Probado y descartado:**
+- Plegar el checklist de 16 reglas en Hábitos dejaba la columna derecha muy corta junto al formulario: quedaba peor que antes. Se dejó abierto, como estaba.
+- Mitos y Evaluación se quedan igual. En Mitos el texto es el contenido mismo, y Evaluación es un formulario de campos parejos.
+
+Archivos: `servidor_go/plantillas/programa.html`, `zen.html`, `servidor_go/intro.go`, `guia.py`, `idiomas/en.json`, `idiomas/fr.json` y `static/css/app.css`.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 61.3 MB. La actualización desde la 2.285.0 y el actualizador de Go salen correctos.
+
 ## 30 de diciembre de 2026: versión 2.285.0, menos texto en Suplementación y Planes, y cifras al día
 **Medición de todas las pantallas** (herramienta nueva `qa/medir_texto.js`)
 - Mide las 72 rutas del buscador como cliente y como entrenador: palabras visibles, párrafos largos y altura.
