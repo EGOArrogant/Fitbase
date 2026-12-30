@@ -2,6 +2,32 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 30 de diciembre de 2026: versión 2.285.0, menos texto en Suplementación y Planes, y cifras al día
+**Medición de todas las pantallas** (herramienta nueva `qa/medir_texto.js`)
+- Mide las 72 rutas del buscador como cliente y como entrenador: palabras visibles, párrafos largos y altura.
+- **Primera medición engañosa:** Dieta (12,366 palabras) y Diario (9,896) parecían las pantallas con más texto. En realidad eran las opciones de las listas desplegables de alimentos, que no se ven hasta abrirlas. Se corrigió la medición para no contarlas: las dos quedan en unas 550 palabras.
+- Con la medición corregida, las que más texto tienen son la Guía de uso (1,073) y Artículos (1,070), que por su contenido lo llevan. Siguen Planes (862) y Mi suplementación (814).
+
+**Mi suplementación:** de 814 a 665 palabras.
+- El aviso de las casillas («Leí las advertencias…») se repetía completo en cada tarjeta. Ahora se dice una vez arriba de las recomendaciones, y cada casilla dice solo «Leí las advertencias». El texto completo sigue al pasar el cursor.
+- El párrafo de detalle de cada suplemento va plegado en «Más detalles».
+- Las advertencias de seguridad de cada suplemento siguen a la vista. El encabezado y el aviso general se acortaron sin quitar lo esencial (no es prescripción y a quién consultar).
+
+**Planes:** de 862 a 547 palabras y de 3,892 a 2,335 píxeles de alto.
+- La comparación detallada (32 filas) queda plegada en «Comparación detallada · Ver función por función». Arriba quedan las tarjetas de cada plan y «¿En qué se diferencian?».
+
+**Cifras desactualizadas corregidas:**
+- Planes y la Guía decían «150 ejercicios» y «312 recetas». Hoy hay 702 ejercicios y 1,116 recetas.
+- Ahora dicen «más de 700 ejercicios» y «más de 1,100 recetas», en español, inglés y francés. Se usan cifras redondas para que el texto no quede viejo con cada ejercicio nuevo.
+- Archivos: `app.py`, `guia.py`, `servidor_go/guia.go`, `idiomas/en.json` e `idiomas/fr.json`.
+
+Archivos de pantalla: `servidor_go/plantillas/suplementacion.html`, `planes.html` y `static/css/app.css`.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: navegación 464, máquinas 3D 1022 y las demás.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 61.3 MB. La actualización desde la 2.284.0 y el actualizador de Go salen correctos.
+
 ## 30 de diciembre de 2026: versión 2.284.0, brazos de palanca en 4 máquinas
 **Por qué:** es la tarea abierta de las máquinas de palanca. Revisé los 16 ejercicios de máquina o Smith sin modelo 3D propio.
 - **Los 8 de Smith ya estaban bien.** En sus videos se ve la Smith detallada y la barra va en las manos.
