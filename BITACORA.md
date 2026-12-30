@@ -2,6 +2,68 @@
 
 Registro en español de todo lo hecho, decidido y pendiente. Se actualiza al terminar cada versión, análisis o decisión (regla del dueño). Lo más reciente va primero.
 
+## 30 de diciembre de 2026: versión 2.290.0, sesión completa con cardio final elegido para cada cliente
+**Pedido del dueño:** toda rutina con movilidad, calentamiento, sesión y preparación del cuerpo para descansar. Al terminar las pesas, un cardio elegido según dolores, fracturas, dificultades, objetivo y tiempo.
+
+**La sesión ahora tiene 5 fases**, con una franja arriba que lleva a cada una: Movilidad · Calentamiento · Pesas · Cardio · Vuelta a la calma.
+- **Antes de las pesas:**
+  - 3 ejercicios de movilidad elegidos por los músculos del día (cadera y tobillo en pierna; torácica y hombro en empuje; gato-vaca y colgarse en tirón), repartidos si el día mezcla grupos;
+  - el calentamiento, con enlace al calentamiento completo.
+- **Cardio final**, con enlace a la ficha del aparato (su animación 3D), minutos, intensidad, cómo hacerlo sin molestias, dos opciones más y «ⓘ Por qué este cardio».
+  - **Molestias** (del sondeo y de «Tu cardio»):
+    - rodilla: sin escaladora ni saltos;
+    - espalda baja: sin remo;
+    - hombro: sin remo ni golpes;
+    - cadera: sin escaladora;
+    - tobillo o pie: solo bicicleta;
+    - muñeca: sin remo ni golpes.
+  - **Fractura o cirugía reciente:** aviso de hacerlo solo con autorización del médico o fisioterapeuta.
+  - **Condiciones:**
+    - embarazo: moderado y sin saltos;
+    - hipertensión: sin intervalos;
+    - masa ósea baja: caminar y sin saltos;
+    - diabetes: aviso de llevar algo dulce;
+    - PAR-Q+ con «Sí»: moderado.
+  - **Si caminar 10 minutos le cuesta:** empieza sentado, en bicicleta.
+  - **Objetivo:**
+    - perder grasa: 20 min moderados; intervalos opcionales solo si es intermedio o avanzado, sin molestias ni condiciones;
+    - ganar músculo: 10 min suaves, para no frenar su progreso (Schumann 2022);
+    - otros: 12 min moderados.
+  - **Equipo:** en casa, caminata rápida, boxeo de sombra o saltos de tijera.
+  - **Tiempo:** toda sesión cierra con cardio. Si no cabe en su duración, se acorta hasta un mínimo de 10 min y se le dice cuánto se alarga; si no tiene tiempo, se sugiere una caminata en otro momento del día.
+- **Vuelta a la calma:** hasta 4 estiramientos suaves de lo que trabajó, respiración 4-6 durante 2 min y el botón «Terminé · recuperación».
+- **«Tu cardio»** (plegable): molestias extra (tobillo, muñeca y las del sondeo), fractura o cirugía reciente, lo que no puede o no quiere hacer y lo que prefiere.
+  - Se guarda en `perfil.cardio_pref`. **El sondeo original no se modifica.**
+- **El entrenador lo ve:** la ficha del cliente tiene una tarjeta «Cardio y molestias» con:
+  - el cardio que le toca;
+  - las molestias que reportó;
+  - fractura;
+  - lo que evita y lo que prefiere;
+  - el porqué.
+- Fuentes de los criterios: ACSM, Guidelines for Exercise Testing and Prescription, 11.ª ed. (2021); Schumann et al., Sports Med 2022;52:601-612. Se presenta como recomendación educativa que no sustituye la valoración médica.
+
+**Revisión de diseño:**
+- En celular, «Movilidad» y «Calentamiento» no cabían en la franja de fases y se encimaban. En celular ahora dicen Calentar y Calma.
+- El revisor tiene una regla nueva: **texto que se sale del recuadro que lo contiene**. Se comprobó que detecta el caso viejo.
+- Con esa regla, en toda la app apareció un error más: «Descanso» se salía 10 px de la celda del día en el calendario de Inicio. Se corrigió.
+- La ficha del entrenador decía 20 min cuando al cliente se le acortaba a 10. Ahora dice «hasta N min» y aclara que se acorta.
+- Resultado: 0 hallazgos en toda la app.
+
+**Prueba nueva** `qa/prueba_sesion_completa.js`: **24/0**. Revisa:
+- 5 fases, movilidad y vuelta a la calma;
+- rodilla, espalda, tobillo, fractura;
+- ganar músculo, en casa, embarazo;
+- el formulario «Tu cardio» (guarda y cambia el cardio, sin tocar el sondeo) y la ficha del entrenador.
+
+Archivos:
+- `servidor_go/sesion_fases.go` (nuevo);
+- cambios en `sesion_resumen.go`, `entrenamiento.go`, `coach_cliente.go`, `plantillas/sesion.html`, `plantillas/coach_cliente.html`, `static/css/app.css` y `qa/revisor_diseno.js`.
+
+**Pruebas**
+- Todas las pruebas de la app pasan sin fallas: sesión completa 24, chat 27, navegación 464 y máquinas 3D 1022.
+- Diagnóstico: 30 pruebas, 0 fallas y los 2 avisos de siempre.
+- Paquete de 61.3 MB. La actualización desde la 2.289.0 y el actualizador de Go salen correctos.
+
 ## 30 de diciembre de 2026: versión 2.289.0, chat entre entrenador y cliente con videollamada inmediata
 **Pedido del dueño:** chat de entrenador a cliente y videollamadas que funcionen. Además, que el entrenador vea todo lo del cliente.
 
